@@ -34,14 +34,14 @@
    "pentecostal church"
   ],
   "research_date": "2026-11-28",
-  "records_identified": 488,
-  "duplicates_removed": 190,
+  "records_identified": 484,
+  "duplicates_removed": 189,
   "organisations_excluded": 21,
   "research_phase": "A - Mass Discovery",
   "research_status": "Partially Completed",
-  "remaining_research": null,
-  "next_action": null,
-  "notes": null
+  "remaining_research": "Assemblies of God GB: official finder still behind bot protection; only churches whose charity objects mention AoG or that are tagged AoG on OpenStreetMap were found (about 160 of 500-650), many AoG churches registered under other names or held by AoG trusts remain missing; Church of God of Prophecy UK: site behind a captcha, local churches are not separate charities, only OpenStreetMap entries captured; NTCG: about 66 of 97 existing records still lack a street address/phone/email (no public source per congregation found; Wayback Machine not reachable); ChristCentral and New Ground: member lists behind bot checks, only a handful of member churches identified from charity objects; KICC satellite churches registered at the head-office address (The Lighthouse, The Solution Centre, Praise Tabernacle, Kingdom Harvest, Kings Praise Assembly) have no venue; Jesus House London satellite and Ruach City Church campuses other than Streatham not captured; Christ Embassy, Winners Chapel, Deeper Life and MFM branch lists are partial (OpenStreetMap and register only); Elim in the Republic of Ireland: no usable public list (Irish Charities Regulator download blocked with 403, Elim locator 403), so no ROI churches added; findachurch.co.uk blocks automated access (403).",
+  "next_action": "Retry the AoG GB and COGOP finders by manual browser review if allowed; cross-check the ~110 Assemblies of God churches without confirmed AoG GB membership; enrich OpenStreetMap-only records (phone, email, website) from church websites; check correspondence-only charity addresses for real meeting venues.",
+  "notes": "Sources are public bulk registers (Charity Commission for England and Wales extract, OSCR register download) and OpenStreetMap; town and region come from postcodes.io. Charity contact addresses that look like private or correspondence addresses (flats, c/o, offices, houses without a church name) were not put in street_address; they are quoted in notes. Records already in the CRM (any network) were removed by website, postcode, street and name/town matching. NTCG updates come from OpenStreetMap entries within 300 m of the official NTCG finder map pin; the original finder note is kept at the start of each update note."
  },
  "churches": [
   {
@@ -12627,110 +12627,6 @@
    "source_type": "OpenStreetMap",
    "data_confidence": "Medium",
    "notes": "Listed on OpenStreetMap as a place of worship (denomination tag: pentecostal). Pentecostal congregation; network affiliation not stated."
-  },
-  {
-   "church_name": "New Testament Church",
-   "denomination": "Church of God (Cleveland)",
-   "network_name": "New Testament Church of God (NTCG) England and Wales",
-   "country": "GB",
-   "region": "West Midlands",
-   "city": "Birmingham",
-   "street_address": "Goosemoor Lane",
-   "postal_code": "B23 5PN",
-   "website": null,
-   "general_email": null,
-   "office_email": null,
-   "phone": null,
-   "leadership_contact": null,
-   "facebook": null,
-   "instagram": null,
-   "number_of_campuses": null,
-   "verified_attendance": null,
-   "communion_frequency": null,
-   "communion_cup_usage": "Requires Verification",
-   "communion_usage_evidence": null,
-   "ecclesiastical_style": "Requires Verification",
-   "source_type": "OpenStreetMap",
-   "data_confidence": "Low",
-   "notes": "Listed on OpenStreetMap as a place of worship. Not matched to any NTCG finder pin (nearest is New Testament Church of God - Castle Vale, 4012 m away); may be a congregation missing from the finder or one that has moved."
-  },
-  {
-   "church_name": "NTCG Brixton Community Church",
-   "denomination": "Church of God (Cleveland)",
-   "network_name": "New Testament Church of God (NTCG) England and Wales",
-   "country": "GB",
-   "region": "London",
-   "city": "London",
-   "street_address": null,
-   "postal_code": "SW2 5BB",
-   "website": null,
-   "general_email": null,
-   "office_email": null,
-   "phone": null,
-   "leadership_contact": null,
-   "facebook": null,
-   "instagram": null,
-   "number_of_campuses": null,
-   "verified_attendance": null,
-   "communion_frequency": null,
-   "communion_cup_usage": "Requires Verification",
-   "communion_usage_evidence": null,
-   "ecclesiastical_style": "Requires Verification",
-   "source_type": "OpenStreetMap",
-   "data_confidence": "Low",
-   "notes": "Listed on OpenStreetMap as a place of worship. Not matched to any NTCG finder pin (nearest is New Testament Church of God - Clapham, 867 m away); may be a congregation missing from the finder or one that has moved."
-  },
-  {
-   "church_name": "New Testament Church of God",
-   "denomination": "Church of God (Cleveland)",
-   "network_name": "New Testament Church of God (NTCG) England and Wales",
-   "country": "GB",
-   "region": "West Midlands",
-   "city": "Wolverhampton",
-   "street_address": null,
-   "postal_code": "WV10 0EN",
-   "website": null,
-   "general_email": null,
-   "office_email": null,
-   "phone": null,
-   "leadership_contact": null,
-   "facebook": null,
-   "instagram": null,
-   "number_of_campuses": null,
-   "verified_attendance": null,
-   "communion_frequency": null,
-   "communion_cup_usage": "Requires Verification",
-   "communion_usage_evidence": null,
-   "ecclesiastical_style": "Requires Verification",
-   "source_type": "OpenStreetMap",
-   "data_confidence": "Low",
-   "notes": "Listed on OpenStreetMap as a place of worship. Not matched to any NTCG finder pin (nearest is New Testament Church of God - Low Hill, 1774 m away); may be a congregation missing from the finder or one that has moved."
-  },
-  {
-   "church_name": "New Testament Church of God",
-   "denomination": "Church of God (Cleveland)",
-   "network_name": "New Testament Church of God (NTCG) England and Wales",
-   "country": "GB",
-   "region": "London",
-   "city": "Romford",
-   "street_address": null,
-   "postal_code": "RM3 8AH",
-   "website": null,
-   "general_email": null,
-   "office_email": null,
-   "phone": null,
-   "leadership_contact": null,
-   "facebook": null,
-   "instagram": null,
-   "number_of_campuses": null,
-   "verified_attendance": null,
-   "communion_frequency": null,
-   "communion_cup_usage": "Requires Verification",
-   "communion_usage_evidence": null,
-   "ecclesiastical_style": "Requires Verification",
-   "source_type": "OpenStreetMap",
-   "data_confidence": "Low",
-   "notes": "Listed on OpenStreetMap as a place of worship. Not matched to any NTCG finder pin (nearest is New Testament Church of God - Ilford, 8986 m away); may be a congregation missing from the finder or one that has moved."
   }
  ],
  "networks": [
@@ -12994,6 +12890,42 @@
    "centralised_purchasing": "Unknown",
    "data_confidence": "Low",
    "notes": "Registered charity 264650; 37 Manor Park Road, London E12 5AB."
+  },
+  {
+   "network_name": "Universal Church of the Kingdom of God UK",
+   "denomination": "Neo-Pentecostal",
+   "hq_country": "GB",
+   "hq_city": null,
+   "countries_of_operation": [
+    "GB",
+    "BR"
+   ],
+   "verified_number_of_churches": null,
+   "website": null,
+   "general_email": null,
+   "phone": null,
+   "leadership_contact": null,
+   "centralised_purchasing": "Unknown",
+   "data_confidence": "Low",
+   "notes": "Brazilian-founded neo-Pentecostal church; UK branches run as \"UCKG HelpCentre\". Only OpenStreetMap entries used in this batch; HQ details not verified here."
+  },
+  {
+   "network_name": "Christ Apostolic Church UK",
+   "denomination": "Pentecostal",
+   "hq_country": "GB",
+   "hq_city": null,
+   "countries_of_operation": [
+    "GB",
+    "NG"
+   ],
+   "verified_number_of_churches": null,
+   "website": null,
+   "general_email": null,
+   "phone": null,
+   "leadership_contact": null,
+   "centralised_purchasing": "Unknown",
+   "data_confidence": "Low",
+   "notes": "Nigerian-founded Pentecostal (Aladura-origin) denomination with several UK assemblies; only OpenStreetMap entries used in this batch; HQ details not verified here."
   }
  ],
  "distributors": [],
@@ -13110,14 +13042,14 @@
    "postal_code": "WS1 2DT",
    "region": "West Midlands",
    "source_type": "OpenStreetMap",
-   "notes": "Address/contact details from an OpenStreetMap place-of-worship entry located within 80 m of the NTCG finder map pin."
+   "notes": "NTCG official locations finder lists this congregation by location only (\"Walsall\", Bilston District; map pin 52.5824503, -1.9682319). Church name is network name plus location label; street address, phone and email not shown in finder and require verification.  Address/contact details from an OpenStreetMap place-of-worship entry located within 80 m of the NTCG finder map pin."
   },
   {
    "id": "GB-CH-000597",
    "website": "https://www.ntcg-aylesbury.org.uk/",
    "region": "South East",
    "source_type": "OpenStreetMap",
-   "notes": "Address/contact details from an OpenStreetMap place-of-worship entry located within 17 m of the NTCG finder map pin."
+   "notes": "NTCG official locations finder lists this congregation by location only (\"Aylesbury\", Reading District; map pin 51.8160965, -0.8147444). Church name is network name plus location label; street address, phone and email not shown in finder and require verification.  Address/contact details from an OpenStreetMap place-of-worship entry located within 17 m of the NTCG finder map pin."
   },
   {
    "id": "GB-CH-000581",
@@ -13125,7 +13057,7 @@
    "postal_code": "NN1 2QP",
    "region": "East Midlands",
    "source_type": "OpenStreetMap",
-   "notes": "Address/contact details from an OpenStreetMap place-of-worship entry located within 25 m of the NTCG finder map pin."
+   "notes": "NTCG official locations finder lists this congregation by location only (\"Northampton\", Leicester District; map pin 52.2378181, -0.8983245). Church name is network name plus location label; street address, phone and email not shown in finder and require verification.  Address/contact details from an OpenStreetMap place-of-worship entry located within 25 m of the NTCG finder map pin."
   },
   {
    "id": "GB-CH-000610",
@@ -13134,14 +13066,14 @@
    "phone": "+44 1633 223576",
    "region": "Wales",
    "source_type": "OpenStreetMap",
-   "notes": "Address/contact details from an OpenStreetMap place-of-worship entry located within 7 m of the NTCG finder map pin."
+   "notes": "NTCG official locations finder lists this congregation by location only (\"Newport\", South West & Wales; map pin 51.5799595, -2.9909241). Church name is network name plus location label; street address, phone and email not shown in finder and require verification.  Address/contact details from an OpenStreetMap place-of-worship entry located within 7 m of the NTCG finder map pin."
   },
   {
    "id": "GB-CH-000553",
    "street_address": "Lichfield Road",
    "postal_code": "E3 5AT",
    "region": "London",
-   "notes": "Local name on OpenStreetMap: \"Epainos Ministries – New Testament Church of God\". Address/contact details from an OpenStreetMap place-of-worship entry located within 89 m of the NTCG finder map pin.",
+   "notes": "NTCG official locations finder lists this congregation by location only (\"Mile End\", Clapton District; map pin 51.5278161, -0.0355076). Church name is network name plus location label; street address, phone and email not shown in finder and require verification. Local name on OpenStreetMap: \"Epainos Ministries – New Testament Church of God\". Address/contact details from an OpenStreetMap place-of-worship entry located within 89 m of the NTCG finder map pin.",
    "source_type": "OpenStreetMap"
   },
   {
@@ -13151,7 +13083,7 @@
    "website": "http://www.cathedralofpraise.org.uk/",
    "region": "London",
    "source_type": "OpenStreetMap",
-   "notes": "Address/contact details from an OpenStreetMap place-of-worship entry located within 17 m of the NTCG finder map pin."
+   "notes": "NTCG official locations finder lists this congregation by location only (\"Wood Green\", Wood Green District; map pin 51.60645, -0.11099). Church name is network name plus location label; street address, phone and email not shown in finder and require verification.  Address/contact details from an OpenStreetMap place-of-worship entry located within 17 m of the NTCG finder map pin."
   },
   {
    "id": "GB-CH-000621",
@@ -13159,14 +13091,14 @@
    "website": "https://ntcghammersmith.org.uk/",
    "region": "London",
    "source_type": "OpenStreetMap",
-   "notes": "Address/contact details from an OpenStreetMap place-of-worship entry located within 28 m of the NTCG finder map pin."
+   "notes": "NTCG official locations finder lists this congregation by location only (\"Hammersmith\", Willesden District; map pin 51.5065748, -0.2305992). Church name is network name plus location label; street address, phone and email not shown in finder and require verification.  Address/contact details from an OpenStreetMap place-of-worship entry located within 28 m of the NTCG finder map pin."
   },
   {
    "id": "GB-CH-000600",
    "postal_code": "RG4 8AU",
    "region": "South East",
    "source_type": "OpenStreetMap",
-   "notes": "Address/contact details from an OpenStreetMap place-of-worship entry located within 9 m of the NTCG finder map pin."
+   "notes": "NTCG official locations finder lists this congregation by location only (\"Reading\", Reading District; map pin 51.4677314, -0.9739184). Church name is network name plus location label; street address, phone and email not shown in finder and require verification.  Address/contact details from an OpenStreetMap place-of-worship entry located within 9 m of the NTCG finder map pin."
   },
   {
    "id": "GB-CH-000541",
@@ -13174,7 +13106,7 @@
    "postal_code": "SO17 2JP",
    "region": "South East",
    "source_type": "OpenStreetMap",
-   "notes": "Address/contact details from an OpenStreetMap place-of-worship entry located within 140 m of the NTCG finder map pin."
+   "notes": "NTCG official locations finder lists this congregation by location only (\"Southampton\", Aldershot District; map pin 50.9227637, -1.3851836). Church name is network name plus location label; street address, phone and email not shown in finder and require verification.  Address/contact details from an OpenStreetMap place-of-worship entry located within 140 m of the NTCG finder map pin."
   },
   {
    "id": "GB-CH-000561",
@@ -13184,7 +13116,7 @@
    "phone": "+44 121 544 4977",
    "general_email": "oldburyntcg@gmail.com",
    "region": "West Midlands",
-   "notes": "Local name on OpenStreetMap: \"Oldbury New Testament Church of God\". Address/contact details from an OpenStreetMap place-of-worship entry located within 14 m of the NTCG finder map pin.",
+   "notes": "NTCG official locations finder lists this congregation by location only (\"Oldbury\", Dudley District; map pin 52.5052491, -2.0156578). Church name is network name plus location label; street address, phone and email not shown in finder and require verification. Local name on OpenStreetMap: \"Oldbury New Testament Church of God\". Address/contact details from an OpenStreetMap place-of-worship entry located within 14 m of the NTCG finder map pin.",
    "source_type": "OpenStreetMap"
   },
   {
@@ -13193,7 +13125,7 @@
    "postal_code": "WV13 1PB",
    "region": "West Midlands",
    "source_type": "OpenStreetMap",
-   "notes": "Address/contact details from an OpenStreetMap place-of-worship entry located within 24 m of the NTCG finder map pin."
+   "notes": "NTCG official locations finder lists this congregation by location only (\"Willenhall\", Bilston District; map pin 52.584738, -2.0544369). Church name is network name plus location label; street address, phone and email not shown in finder and require verification.  Address/contact details from an OpenStreetMap place-of-worship entry located within 24 m of the NTCG finder map pin."
   },
   {
    "id": "GB-CH-000616",
@@ -13201,7 +13133,7 @@
    "postal_code": "SE24 9DE",
    "region": "London",
    "source_type": "OpenStreetMap",
-   "notes": "Address/contact details from an OpenStreetMap place-of-worship entry located within 102 m of the NTCG finder map pin."
+   "notes": "NTCG official locations finder lists this congregation by location only (\"Herne Hill\", West Croydon District; map pin 51.4490941, -0.1002668). Church name is network name plus location label; street address, phone and email not shown in finder and require verification.  Address/contact details from an OpenStreetMap place-of-worship entry located within 102 m of the NTCG finder map pin."
   },
   {
    "id": "GB-CH-000606",
@@ -13209,7 +13141,7 @@
    "postal_code": "BS5 6PR",
    "region": "South West",
    "source_type": "OpenStreetMap",
-   "notes": "Address/contact details from an OpenStreetMap place-of-worship entry located within 26 m of the NTCG finder map pin."
+   "notes": "NTCG official locations finder lists this congregation by location only (\"Bristol\", South West & Wales; map pin 51.4729398, -2.5583517). Church name is network name plus location label; street address, phone and email not shown in finder and require verification.  Address/contact details from an OpenStreetMap place-of-worship entry located within 26 m of the NTCG finder map pin."
   },
   {
    "id": "GB-CH-000550",
@@ -13217,7 +13149,7 @@
    "postal_code": "E5 8NS",
    "region": "London",
    "source_type": "OpenStreetMap",
-   "notes": "Address/contact details from an OpenStreetMap place-of-worship entry located within 154 m of the NTCG finder map pin."
+   "notes": "NTCG official locations finder lists this congregation by location only (\"Clapton\", Clapton District; map pin 51.5543029, -0.0568349). Church name is network name plus location label; street address, phone and email not shown in finder and require verification.  Address/contact details from an OpenStreetMap place-of-worship entry located within 154 m of the NTCG finder map pin."
   },
   {
    "id": "GB-CH-000596",
@@ -13225,7 +13157,7 @@
    "postal_code": "NG3 2FX",
    "phone": "+44 115 845 0669",
    "region": "East Midlands",
-   "notes": "Local name on OpenStreetMap: \"New Testament Church of God Deliverance Centre\". Address/contact details from an OpenStreetMap place-of-worship entry located within 8 m of the NTCG finder map pin.",
+   "notes": "NTCG official locations finder lists this congregation by location only (\"Nottingham\", Nottingham District; map pin 52.9580376, -1.1281337). Church name is network name plus location label; street address, phone and email not shown in finder and require verification. Local name on OpenStreetMap: \"New Testament Church of God Deliverance Centre\". Address/contact details from an OpenStreetMap place-of-worship entry located within 8 m of the NTCG finder map pin.",
    "source_type": "OpenStreetMap"
   },
   {
@@ -13234,7 +13166,7 @@
    "postal_code": "NG10 1BX",
    "region": "East Midlands",
    "source_type": "OpenStreetMap",
-   "notes": "Address/contact details from an OpenStreetMap place-of-worship entry located within 22 m of the NTCG finder map pin."
+   "notes": "NTCG official locations finder lists this congregation by location only (\"Long Eaton\", Nottingham District; map pin 52.8927047, -1.2749994). Church name is network name plus location label; street address, phone and email not shown in finder and require verification.  Address/contact details from an OpenStreetMap place-of-worship entry located within 22 m of the NTCG finder map pin."
   },
   {
    "id": "GB-CH-000594",
@@ -13244,7 +13176,7 @@
    "phone": "+44 1332 726031",
    "region": "East Midlands",
    "source_type": "OpenStreetMap",
-   "notes": "Address/contact details from an OpenStreetMap place-of-worship entry located within 26 m of the NTCG finder map pin."
+   "notes": "NTCG official locations finder lists this congregation by location only (\"Derby\", Nottingham District; map pin 52.901783, -1.4421122). Church name is network name plus location label; street address, phone and email not shown in finder and require verification.  Address/contact details from an OpenStreetMap place-of-worship entry located within 26 m of the NTCG finder map pin."
   },
   {
    "id": "GB-CH-000575",
@@ -13252,7 +13184,7 @@
    "postal_code": "LS8 2TN",
    "region": "Yorkshire and The Humber",
    "source_type": "OpenStreetMap",
-   "notes": "Address/contact details from an OpenStreetMap place-of-worship entry located within 7 m of the NTCG finder map pin."
+   "notes": "NTCG official locations finder lists this congregation by location only (\"Leeds\", Leeds District; map pin 53.8180876, -1.5127562). Church name is network name plus location label; street address, phone and email not shown in finder and require verification.  Address/contact details from an OpenStreetMap place-of-worship entry located within 7 m of the NTCG finder map pin."
   },
   {
    "id": "GB-CH-000590",
@@ -13260,7 +13192,7 @@
    "postal_code": "BL3 4AN",
    "region": "North West",
    "source_type": "OpenStreetMap",
-   "notes": "Address/contact details from an OpenStreetMap place-of-worship entry located within 2 m of the NTCG finder map pin."
+   "notes": "NTCG official locations finder lists this congregation by location only (\"Bolton\", Manchester District; map pin 53.5655175, -2.4478229). Church name is network name plus location label; street address, phone and email not shown in finder and require verification.  Address/contact details from an OpenStreetMap place-of-worship entry located within 2 m of the NTCG finder map pin."
   },
   {
    "id": "GB-CH-000592",
@@ -13268,7 +13200,7 @@
    "postal_code": "M16 7RN",
    "region": "North West",
    "source_type": "OpenStreetMap",
-   "notes": "Address/contact details from an OpenStreetMap place-of-worship entry located within 5 m of the NTCG finder map pin."
+   "notes": "NTCG official locations finder lists this congregation by location only (\"Manchester\", Manchester District; map pin 53.458374, -2.259846). Church name is network name plus location label; street address, phone and email not shown in finder and require verification.  Address/contact details from an OpenStreetMap place-of-worship entry located within 5 m of the NTCG finder map pin."
   },
   {
    "id": "GB-CH-000609",
@@ -13276,13 +13208,13 @@
    "postal_code": "GL1 5AH",
    "region": "South West",
    "source_type": "OpenStreetMap",
-   "notes": "Address/contact details from an OpenStreetMap place-of-worship entry located within 119 m of the NTCG finder map pin."
+   "notes": "NTCG official locations finder lists this congregation by location only (\"Gloucester\", South West & Wales; map pin 51.8549962, -2.2471146). Church name is network name plus location label; street address, phone and email not shown in finder and require verification.  Address/contact details from an OpenStreetMap place-of-worship entry located within 119 m of the NTCG finder map pin."
   },
   {
    "id": "GB-CH-000577",
    "postal_code": "SE12 8RS",
    "region": "London",
-   "notes": "Local name on OpenStreetMap: \"Lee New Testament Church of God\". Address/contact details from an OpenStreetMap place-of-worship entry located within 2 m of the NTCG finder map pin.",
+   "notes": "NTCG official locations finder lists this congregation by location only (\"Lee\", Lee District; map pin 51.4575811, 0.0080028). Church name is network name plus location label; street address, phone and email not shown in finder and require verification. Local name on OpenStreetMap: \"Lee New Testament Church of God\". Address/contact details from an OpenStreetMap place-of-worship entry located within 2 m of the NTCG finder map pin.",
    "source_type": "OpenStreetMap"
   },
   {
@@ -13290,7 +13222,7 @@
    "postal_code": "DY2 0TP",
    "region": "West Midlands",
    "source_type": "OpenStreetMap",
-   "notes": "Address/contact details from an OpenStreetMap place-of-worship entry located within 295 m of the NTCG finder map pin."
+   "notes": "NTCG official locations finder lists this congregation by location only (\"Dudley\", Dudley District; map pin 52.4992518, -2.1023764). Church name is network name plus location label; street address, phone and email not shown in finder and require verification.  Address/contact details from an OpenStreetMap place-of-worship entry located within 295 m of the NTCG finder map pin."
   },
   {
    "id": "GB-CH-000611",
@@ -13298,14 +13230,14 @@
    "postal_code": "BA14 0DE",
    "region": "South West",
    "source_type": "OpenStreetMap",
-   "notes": "Address/contact details from an OpenStreetMap place-of-worship entry located within 2 m of the NTCG finder map pin."
+   "notes": "NTCG official locations finder lists this congregation by location only (\"Trowbridge\", South West & Wales; map pin 51.3140113, -2.2132865). Church name is network name plus location label; street address, phone and email not shown in finder and require verification.  Address/contact details from an OpenStreetMap place-of-worship entry located within 2 m of the NTCG finder map pin."
   },
   {
    "id": "GB-CH-000589",
    "postal_code": "SG2 8JS",
    "region": "East of England",
    "source_type": "OpenStreetMap",
-   "notes": "Address/contact details from an OpenStreetMap place-of-worship entry located within 99 m of the NTCG finder map pin."
+   "notes": "NTCG official locations finder lists this congregation by location only (\"Stevenage\", Luton District; map pin 51.8829567, -0.1690521). Church name is network name plus location label; street address, phone and email not shown in finder and require verification.  Address/contact details from an OpenStreetMap place-of-worship entry located within 99 m of the NTCG finder map pin."
   },
   {
    "id": "GB-CH-000602",
@@ -13315,7 +13247,43 @@
    "phone": "+44 1484 543519",
    "region": "Yorkshire and The Humber",
    "source_type": "OpenStreetMap",
-   "notes": "Address/contact details from an OpenStreetMap place-of-worship entry located within 21 m of the NTCG finder map pin."
+   "notes": "NTCG official locations finder lists this congregation by location only (\"Huddersfield\", Sheffield District; map pin 53.6510112, -1.7785451). Church name is network name plus location label; street address, phone and email not shown in finder and require verification.  Address/contact details from an OpenStreetMap place-of-worship entry located within 21 m of the NTCG finder map pin."
+  },
+  {
+   "id": "GB-CH-000569",
+   "website": "https://ntcgmuntzst.org.uk/",
+   "region": "West Midlands",
+   "source_type": "OpenStreetMap",
+   "notes": "NTCG official locations finder lists this congregation by location only (\"Muntz Street\", Highgate District; map pin 52.4701672, -1.8572594). Church name is network name plus location label; street address, phone and email not shown in finder and require verification.  Address/contact details from an OpenStreetMap place-of-worship entry located within 30 m of the NTCG finder map pin."
+  },
+  {
+   "id": "GB-CH-000564",
+   "street_address": "Goosemoor Lane",
+   "postal_code": "B23 5PN",
+   "region": "West Midlands",
+   "notes": "NTCG official locations finder lists this congregation by location only (\"Erdington\", Handsworth District; map pin 52.5331124, -1.8406489). Church name is network name plus location label; street address, phone and email not shown in finder and require verification. Local name on OpenStreetMap: \"New Testament Church\". Address/contact details from an OpenStreetMap place-of-worship entry located within 2 m of the NTCG finder map pin.",
+   "source_type": "OpenStreetMap"
+  },
+  {
+   "id": "GB-CH-000546",
+   "postal_code": "SW2 5BB",
+   "region": "London",
+   "notes": "NTCG official locations finder lists this congregation by location only (\"Brixton\", Brixton District; map pin 51.4555326, -0.1228302). Church name is network name plus location label; street address, phone and email not shown in finder and require verification. Local name on OpenStreetMap: \"NTCG Brixton Community Church\". Address/contact details from an OpenStreetMap place-of-worship entry located within 30 m of the NTCG finder map pin.",
+   "source_type": "OpenStreetMap"
+  },
+  {
+   "id": "GB-CH-000630",
+   "postal_code": "WV10 0EN",
+   "region": "West Midlands",
+   "source_type": "OpenStreetMap",
+   "notes": "NTCG official locations finder lists this congregation by location only (\"Wolverhampton\", Wolverhampton District; map pin 52.5919718, -2.1105157). Church name is network name plus location label; street address, phone and email not shown in finder and require verification.  Address/contact details from an OpenStreetMap place-of-worship entry located within 7 m of the NTCG finder map pin."
+  },
+  {
+   "id": "GB-CH-000554",
+   "postal_code": "RM3 8AH",
+   "region": "London",
+   "source_type": "OpenStreetMap",
+   "notes": "NTCG official locations finder lists this congregation by location only (\"Romford\", Clapton District; map pin 51.6003089, 0.2125782). Church name is network name plus location label; street address, phone and email not shown in finder and require verification.  Address/contact details from an OpenStreetMap place-of-worship entry located within 39 m of the NTCG finder map pin."
   }
  ]
 }
