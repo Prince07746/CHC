@@ -1894,7 +1894,7 @@
   "n|holstebro pinsekirke|DK|holstebro": "DK-CH-000052",
   "n|horsens frikirke|DK|horsens": "DK-CH-000053",
   "n|international|DK|k benhavn": "DK-CH-000054",
-  "n|jakobskirken esbjerg|DK|esbjerg": "DK-CH-000140",
+  "n|jakobskirken esbjerg|DK|esbjerg": "DK-CH-000141",
   "n|jyderup frikirke|DK|jyderup": "DK-CH-000056",
   "n|kirkeibyen fredericia|DK|fredericia": "DK-CH-000057",
   "n|kirkeibyen kolding|DK|kolding": "DK-CH-000058",
@@ -8967,7 +8967,7 @@
   "n|eglise evangelique armenienne|BE|laeken|rue du heysel 205": "BE-CH-000458",
   "n|authentic word ministries zion temple charleroi|BE|jumet|4ieme rue 33": "BE-CH-000301",
   "n|authentic word ministries zion temple charleroi|BE|jumet|rue emile vandervelde 16": "BE-CH-000460",
-  "n|jakobskirken esbjerg|DK|esbjerg|n rrebrogade 67": "DK-CH-000139",
+  "n|jakobskirken esbjerg|DK|esbjerg|n rrebrogade 67": "DK-CH-000140",
   "n|asambleas dios ronda|ES|ronda|calle infantes 51": "ES-CH-000017",
   "n|el buen pastor el puerto|ES|puerto santa maria el|calle carpinteria 14": "ES-CH-000021",
   "n|jesus salva|ES|linares|calle pintor pablo picaso s n": "ES-CH-000030",
@@ -10955,7 +10955,7 @@
   "n|good word ministries|GB|durham": "GB-CH-001729",
   "n|fountain life|GB|derby": "GB-CH-001730",
   "n|rccg living seed|GB|derby": "GB-CH-001731",
-  "n|god prophecy|GB|birmingham|alum rock road": "GB-CH-001976",
+  "n|god prophecy|GB|birmingham|alum rock road": "GB-CH-001977",
   "n|first born god|GB|london": "GB-CH-001733",
   "n|god prophecy|GB|derby": "GB-CH-001734",
   "n|potters house|GB|derby": "GB-CH-001735",
@@ -10975,7 +10975,7 @@
   "n|god|GB|london": "GB-CH-001749",
   "n|cornerstone centre|GB|oxford": "GB-CH-001750",
   "n|unity god|GB|birmingham": "GB-CH-001751",
-  "n|god prophecy|GB|birmingham": "GB-CH-001977",
+  "n|god prophecy|GB|birmingham": "GB-CH-001978",
   "n|rhema|GB|edinburgh": "GB-CH-001753",
   "n|shiloh pentecostal|GB|london": "GB-CH-001754",
   "n|hackney pentecostal apostolic|GB|london": "GB-CH-001755",
@@ -12053,7 +12053,9 @@
   "n|associacao ipnj pentecostal em nome jesus|PT|odivelas": "PT-CH-000454",
   "n|associacao ministerio pentecostal jesus cristo salvador|PT|porto": "PT-CH-000455",
   "n|associacao ministerio pentecostal luz para o mundo|PT|lagos": "PT-CH-000456",
-  "n|filadelfia|PT|": "PT-CH-000457"
+  "n|filadelfia|PT|": "PT-CH-000457",
+  "n|batista central brasilia|BR|brasilia": "BR-CH-000001",
+  "n|memorial batista brasilia|BR|brasilia": "BR-CH-000002"
  },
  "networks": {
   "hillsong": "NW-000001",
@@ -12294,7 +12296,19 @@
   "vanpoulles limited|GB": "GB-DS-000005",
   "charles farris ltd|GB": "GB-DS-000006",
   "3 16 europe distributors|NL": "NL-DS-000001",
-  "ichthus boekhandel|NL": "NL-DS-000002"
+  "ichthus boekhandel|NL": "NL-DS-000002",
+  "calice nova alianca calice nova alianca comercio sucos ltda|BR": "BR-DS-000001",
+  "calice dos peregrinos peregrinos|BR": "BR-DS-000002",
+  "calice brasil|BR": "BR-DS-000003",
+  "king calices|BR": "BR-DS-000004",
+  "calices vinho novo a l constancio artigos religiosos|BR": "BR-DS-000005",
+  "calice santa ceia|BR": "BR-DS-000006",
+  "calice precioso sangue|BR": "BR-DS-000007",
+  "glorificai|BR": "BR-DS-000008",
+  "casa pastor|BR": "BR-DS-000009",
+  "central best comercio e servicos ltda|BR": "BR-DS-000010",
+  "livraria e papelaria adonai|BR": "BR-DS-000011",
+  "shekinah distribuidora|BR": "BR-DS-000012"
  },
  "counters": {
   "IT-CH": 774,
@@ -12306,11 +12320,11 @@
   "CZ-CH": 87,
   "DE-CH": 255,
   "DE-DS": 1,
-  "DK-CH": 140,
+  "DK-CH": 141,
   "ES-CH": 4538,
   "FI-CH": 386,
   "FR-CH": 667,
-  "GB-CH": 1977,
+  "GB-CH": 1978,
   "IE-CH": 69,
   "GB-DS": 6,
   "HU-CH": 174,
@@ -12326,6 +12340,8 @@
   "SE-CH": 349,
   "SK-CH": 56,
   "GR-CH": 76,
-  "BG-CH": 29
+  "BG-CH": 29,
+  "BR-CH": 2,
+  "BR-DS": 12
  }
 }
