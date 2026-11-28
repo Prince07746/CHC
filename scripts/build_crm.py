@@ -139,7 +139,13 @@ def strip_accents(s):
 
 def norm(s):
     s = strip_accents(str(s or "")).lower()
-    s = re.sub(r"[^a-z0-9 ]", " ", s)
+    if re.search(r"[Ͱ-ϿЀ-ԯ֐-ۿ]", s):
+        # Greek / Cyrillic / Hebrew / Arabic names: keep those letters, or every such name
+        # would collapse to an empty key and be merged as a duplicate
+        s = re.sub(r"[^\w ]|_", " ", s)
+    else:
+        # Latin script: unchanged rule (keeps existing permanent IDs stable)
+        s = re.sub(r"[^a-z0-9 ]", " ", s)
     return " ".join(w for w in s.split() if w not in STOP)
 
 
