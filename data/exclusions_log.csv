@@ -651,6 +651,10 @@ GB-B003,Researcher exclusion,United Church Of God,Manchester,Sabbatarian (Church
 GB-B003,Researcher exclusion,Elim,Powys,Sabbatarian (Church of God Seventh Day / United Church of God) or historic-denomination church (OSM denomination tag: presbyterian); out of scope.
 GB-B003,Researcher exclusion,Church of God in Swindon,Swindon,"""Church of God in <town>"" naming used by the Churches of God (Needed Truth, Brethren-type assemblies); traditional Brethren, excluded."
 GB-B003,Researcher exclusion,Church of God,Leigh,"""Church of God in <town>"" naming used by the Churches of God (Needed Truth, Brethren-type assemblies); traditional Brethren, excluded."
+IE-B002,Network,Apostolic Church,,Mandatory exclusion rule matched: 'apostolic church'
+IE-B002,Researcher exclusion,Fairview Hall,Dublin,Gospel hall (traditional Brethren style).
+IE-B002,Researcher exclusion,Knocklyon Church of Christ,Dublin,"Church of Christ (a cappella, traditional) – not in target style."
+IE-B002,Researcher exclusion,Apostolic Work Killaloe Diocese,Killaloe,Catholic.
 IT-B001,Researcher exclusion,Betel - Chiesa Evangelica di Risveglio,Lugano (Switzerland),Listed in Chiese Elim in Italia directory but located in Switzerland (outside Italy scope)
 IT-B001,Researcher exclusion,The Lord's Vineyard: Evangelical Pentecostal church,Milano,Name contains 'Vineyard' but no evidence of affiliation with the Vineyard movement (self-described Pentecostal church on Facebook); not added
 IT-B002,Researcher exclusion,ICF Palermo (former),Palermo,Left ICF Movement end of 2021; now works with Chiesa Apostolica in Italia (mandatory exclusion).
@@ -905,6 +909,9 @@ IT-E014,Researcher exclusion,Chiesa Cristiana Evangelica (Via Passalacqua 12),To
 LU-B001,Researcher exclusion,Les Témoins de Jéhovah Asbl,Luxembourg,Jehovah's Witnesses (excluded per brief)
 LU-B001,Researcher exclusion,Eglise de Jésus-Christ des Saints des Derniers Jours,Luxembourg,LDS (excluded per brief)
 LU-B001,Researcher exclusion,Anglican Church of Luxembourg,Luxembourg,"Anglican parish (historic Protestant, excluded per brief)"
+PL-B002,Researcher exclusion,Kościół Wolnych Chrześcijan congregations,various,Free Brethren (traditional Brethren assemblies).
+PL-B002,Researcher exclusion,Kościół Chrześcijan Dnia Sobotniego congregations,various,Sabbatarian (Adventist-type).
+PL-B002,Researcher exclusion,Świecki Ruch Misyjny 'Epifania',Poznań / Dąbrowa Chełmińska,Bible Student movement (not evangelical/Pentecostal).
 RO-B001,Church,Biserica Adventistă de ziua a șaptea,Podu Turcului,Mandatory exclusion rule matched: 'advent'
 RO-B002,Researcher exclusion,Biserica Izvor Mediaș,Mediaș,Adventist church
 RO-B002,Researcher exclusion,Maranatha Ploiești,Ploiești,Adventist church
