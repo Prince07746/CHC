@@ -1,0 +1,348 @@
+{
+  "batch": {
+    "batch_id": "IT-E002",
+    "country": "IT",
+    "region": null,
+    "city_area": null,
+    "denomination_network": "Enrichment part 2 (IT-CH-000142..000280)",
+    "source_names": [
+      "Google search",
+      "Church official websites",
+      "Network websites (Hillsong, VIVE, Celebration, ICF, Sabaoth, Acts 29, Calvary Chapel, Commission)",
+      "Online church/business directories",
+      "Wanted in Rome directory",
+      "Mission agency pages"
+    ],
+    "keywords": [
+      "chiesa evangelica",
+      "Santa Cena",
+      "cena del Signore",
+      "comunione",
+      "church Italy"
+    ],
+    "research_date": "2026-11-28",
+    "records_identified": 40,
+    "duplicates_removed": 0,
+    "organisations_excluded": 2,
+    "research_phase": "C - Commercial Qualification",
+    "research_status": "Partially Completed",
+    "remaining_research": [
+      "IT-CH-000187",
+      "IT-CH-000190",
+      "IT-CH-000192",
+      "IT-CH-000193",
+      "IT-CH-000194",
+      "IT-CH-000197"
+    ],
+    "next_action": "Search the 6 unreached IDs; verify duplicates 182/257 (Avivamento Italia Piacenza), 220/221/222 (Sabaoth Modena/Ferrara shared phone); check ADI affiliation of IT-CH-000248 (ICF Padova, Assemblies of God); check whether 181 Agape Piacenza is Methodist; manual Facebook/Instagram checks for communion evidence (none found online).",
+    "notes": "Quick pass (1-3 searches per church). Most small/migrant churches have no indexable web presence; Facebook/Instagram content largely not accessible. No communion cup evidence found for any church. Removals: 253 and 266 as Waldensian-affiliated (based on historic statute/agreement documents)."
+  },
+  "churches": [],
+  "networks": [],
+  "distributors": [],
+  "excluded": [],
+  "updates": [
+    {
+      "id": "IT-CH-000142",
+      "source_type": "Online business directory (search snippet)",
+      "data_confidence": "Low",
+      "notes": "Directory lists \"Chiesa Evangelica Friulana\" at Viale Palmanova 464/3, 33100 Udine, phones 0432 807462 and 0432 285302 (latter matches CRM); differs from CRM address Via Croazia 14. Not confirmed on an official site."
+    },
+    {
+      "id": "IT-CH-000146",
+      "website": "https://forterocca-next.vercel.app/",
+      "general_email": "chiesaevangelicaforterocca@gmail.com",
+      "network_name": "SMG (Serenissima Ministry Group)",
+      "source_type": "Official website",
+      "data_confidence": "Medium",
+      "notes": "Church site (hosted on a vercel.app address) confirms Chiesa Evangelica Forte Rocca, Martignacco (UD), phone +39 333 525 0511 matches. Describes itself as gospel-centred with Baptist and Reformed roots, working with SMG network; UCEBI not mentioned (not excluded). Site links to Instagram, Facebook, YouTube, TikTok, Spotify (handles not captured). No communion info seen."
+    },
+    {
+      "id": "IT-CH-000151",
+      "network_name": "Acts 29",
+      "source_type": "Network article (Acts 29) / mission blog",
+      "data_confidence": "Medium",
+      "notes": "Acts 29 church plant in central Bologna, planted 2021 by a team led by Marco as a foundation project of the Nuova Vita church (IT-CH-000152). No website/address found."
+    },
+    {
+      "id": "IT-CH-000152",
+      "network_name": "Acts 29",
+      "source_type": "Mission blog / network article",
+      "data_confidence": "Medium",
+      "notes": "Chiesa Evangelica Nuova Vita Bologna hosted a 2024 joint Acts 29 Emilia-Romagna/Tuscany service; mother church of Nuova Vita Downtown (IT-CH-000151). No official website found."
+    },
+    {
+      "id": "IT-CH-000153",
+      "leadership_contact": "Mike D'Anna (founder and pastor)",
+      "source_type": "Google search snippet (podcast listing)",
+      "data_confidence": "Low",
+      "notes": "Podcast listing (Sept 2025) describes Mike D'Anna as founder and pastor of Gospel Forum Bologna, evangelical church founded Nov 2001. Possibly same network as Gospel Forum Palermo / Fano (IT-CH-000274/000275) - not confirmed. A site 'DNA Gospel Forum Italia - Formazione e Leadership' exists but page content was empty."
+    },
+    {
+      "id": "IT-CH-000154",
+      "website": "https://fortetorre.org",
+      "facebook": "https://www.facebook.com/chiesafortetorre",
+      "instagram": "https://www.instagram.com/chiesafortetorre",
+      "leadership_contact": "Pastor Gian Paolo (JP) Aranzulla",
+      "street_address": "Via Castiglione 65",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "notes": "Chiesa Cristiana Evangelica Forte Torre, Bologna. Sunday service 10:30 with children's space; small groups, after-school club, internship programme, online Bible training. A directory lists phone +39 051 411 1667 (differs from CSV phone). Mission partner Crosslinks supports pastors JP and Sue Aranzulla. No communion info seen; style not determinable from site."
+    },
+    {
+      "id": "IT-CH-000161",
+      "source_type": "Mission blog",
+      "data_confidence": "Low",
+      "notes": "Listed (Jan 2026) as 'Nuova Speranza' / New Hope Church, Casalecchio di Reno, among Bologna-area evangelical churches (with Forte Torre, Nuova Vita) holding a joint service - indicates active. No website or socials found."
+    },
+    {
+      "id": "IT-CH-000166",
+      "street_address": "Via Toscanini 8",
+      "leadership_contact": "Pastor Alessia Lauriero and Pastor Fabio Giuliano (campus pastors)",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "notes": "VIVE Church Modena location page: Sunday 10:30, ~90-minute service. No email/phone/communion info on page."
+    },
+    {
+      "id": "IT-CH-000167",
+      "source_type": "Mission agency page (Crosslinks)",
+      "data_confidence": "Low",
+      "notes": "Stupenda Grazia Church, Modena, described as a smaller church plant linked to Forte Torre Bologna (IT-CH-000154); Crosslinks missionaries Jonny and Ruth serve there. No website/socials found."
+    },
+    {
+      "id": "IT-CH-000168",
+      "source_type": "Online business directory",
+      "data_confidence": "Low",
+      "notes": "Directory listings give two addresses: Viale Monte Kosica 194, Modena (+39 059 9789967) and Viale Storchi 179 B (+39 059 225950, matches CSV phone). No website/socials found."
+    },
+    {
+      "id": "IT-CH-000198",
+      "facebook": "https://facebook.com/HillsongMilan",
+      "street_address": "Via Feltre 32 (Hillsong Milan Center)",
+      "notes": "Official campus page: Sunday 10:00 service in Italian with Spanish translation and Kids programme; 12:00 service in Italian with English translation; online at 12:00 on YouTube (@HillsongItaly). No communion info on page.",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "IT-CH-000199",
+      "facebook": "https://facebook.com/hillsongturin",
+      "street_address": "Teatro San Giuseppe, Via Andrea Doria 18",
+      "notes": "Official campus page: Sunday service 11:00. No communion info on page.",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "IT-CH-000200",
+      "street_address": "Teatro Don Bosco, Via Don Bosco 8",
+      "notes": "Official campus page: gathers every Sunday at 11:00 in Teatro Don Bosco. No communion info on page.",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "IT-CH-000201",
+      "street_address": "Via Giacomo Peroni 130",
+      "notes": "Official VIVE location page: Sunday service 10:30; sermons on YouTube. No communion info on page.",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "IT-CH-000202",
+      "street_address": "Via Guido Monaco 12",
+      "notes": "Official VIVE location page: Sunday service 17:00. No communion info on page.",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "IT-CH-000203",
+      "street_address": "Via Santa Chiara 16",
+      "postal_code": "81100",
+      "notes": "Official site lists also mobile +39 351 502 4409; office hours Mon-Thu 9:00-17:00, Sun 8:00-14:00; YouTube channel; Small Groups and events. No communion info on site.",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "IT-CH-000204",
+      "street_address": "Via Antonio Clarelli snc",
+      "phone": "+39 0823 1490053",
+      "facebook": "https://www.facebook.com/celebrationchurchitalia/",
+      "notes": "Official Napoli campus page: Italian-language service every Sunday at 18:30. Phone/email shared with Celebration Italia (Caserta). No communion info on page.",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "IT-CH-000207",
+      "notes": "Official 'Visita' page: Sunday doors open 10:00 with Sunday school for children, breakfast 10:30, Celebration 11:00 (about 1.5 h); programmes for Bimbi, Teens, Giovani (young adults) and Donne. No communion info on page.",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "IT-CH-000210",
+      "street_address": "Via Privata Rosalba Carriera 11",
+      "notes": "Official site: Sunday services 10:00 and 16:00; 'Yous Night' youth (14-29) Saturdays 18:00; weekly home Life Groups; church music on Spotify, YouTube SabaothTV; network states 'more than 50 churches and missions' in Italy. Branch list page on site not readable. No communion info seen.",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "IT-CH-000213",
+      "street_address": "Via Arcangelo Tadini 49",
+      "source_type": "Church directory (search snippet)",
+      "data_confidence": "Low",
+      "notes": "Address seen only in a third-party church directory listing; not confirmed on official site."
+    },
+    {
+      "id": "IT-CH-000214",
+      "street_address": "Via I Maggio 7c",
+      "postal_code": "46030",
+      "phone": "+39 345 453 5222",
+      "source_type": "Church directory (search snippet)",
+      "data_confidence": "Low",
+      "notes": "Listed as 'Chiesa Evangelica Mantova | Sabaoth Church Mantova' (Mottella, San Giorgio Bigarello) in a third-party directory; page itself blocked to fetch."
+    },
+    {
+      "id": "IT-CH-000216",
+      "street_address": "Via Benedetto Dalmastro 13",
+      "postal_code": "12100",
+      "phone": "+39 333 162 2405",
+      "source_type": "Church directory (search snippet)",
+      "data_confidence": "Low",
+      "notes": "Directory lists category Pentecostal church; meetings Tuesday 18:15-19:30 and Sunday 10:00-12:30. Directory page blocked to direct fetch; not confirmed on official site."
+    },
+    {
+      "id": "IT-CH-000218",
+      "source_type": "Local news article",
+      "data_confidence": "Low",
+      "notes": "Sabaoth Church Genova named among the evangelical churches contributing to the Gospel Village event in Busalla (MenteLocale Genova). Confirms activity; no address/contacts found."
+    },
+    {
+      "id": "IT-CH-000219",
+      "street_address": "Fondamenta Cannaregio 969",
+      "postal_code": "30121",
+      "phone": "+39 339 868 6362",
+      "source_type": "Church directory (search snippet)",
+      "data_confidence": "Low",
+      "notes": "Address/phone seen only in a third-party directory listing for 'Sabaoth Church Venezia'; not confirmed on official site."
+    },
+    {
+      "id": "IT-CH-000229",
+      "street_address": "Viale Mediterraneo 25, 00055 Ladispoli (RM)",
+      "network_name": "Commission (church planting network)",
+      "ecclesiastical_style": "Moderately Contemporary",
+      "source_type": "Network event page / blog",
+      "data_confidence": "Low",
+      "notes": "Host church of the Commission 'Insieme 2026' conference. Network blog mentions a worship team, English thematic workshops for children and a planned Alpha course. Contact named in blog: Debora (church member, role not stated)."
+    },
+    {
+      "id": "IT-CH-000230",
+      "network_name": "Commission (church planting network)",
+      "source_type": "Network blog",
+      "data_confidence": "Low",
+      "notes": "Porta della Speranza (Cerveteri) took part in Commission Insieme 2026; worship team combined with Ladispoli church. Patrick and Tabatha Ng'etich shared the church's year (role not stated)."
+    },
+    {
+      "id": "IT-CH-000231",
+      "network_name": "Commission (church planting network)",
+      "source_type": "Network blog",
+      "data_confidence": "Low",
+      "notes": "Described by Commission blog as a young group of believers recently recognised as a small church in the mountains of Valle Camonica; hosts 'Insieme Nord' at Darfo Boario Terme (30 Oct-1 Nov 2026). Musicians took part in worship at Insieme 2026."
+    },
+    {
+      "id": "IT-CH-000232",
+      "leadership_contact": "David Downs (pastor, with wife Denae)",
+      "verified_attendance": 60,
+      "network_name": "Calvary Chapel",
+      "source_type": "Calvary Chapel missions page (search snippet)",
+      "data_confidence": "Medium",
+      "notes": "Missions page: since February 2019 David Downs has led Calvary Torino, a church of about 60 adults meeting weekly. Attendance figure refers to adults."
+    },
+    {
+      "id": "IT-CH-000233",
+      "street_address": "Via Ciriaco Anconitano 1, 35124 Padova",
+      "network_name": "Calvary Chapel",
+      "source_type": "Online evangelical church directory (search snippet)",
+      "data_confidence": "Low",
+      "notes": "Directory listing 'Chiesa Calvary Chapel Padova' with same phone as CRM (+39 327 059 6445)."
+    },
+    {
+      "id": "IT-CH-000236",
+      "street_address": "Via Giambattista Unterveger 84 (first floor), 38121 Trento",
+      "network_name": "Redeemed Christian Church of God (RCCG)",
+      "source_type": "Online church directory (search snippet)",
+      "data_confidence": "Low",
+      "notes": "Directory confirms the CRM website and phone +39 351 204 3800; official site blocked automated access (verification screen)."
+    },
+    {
+      "id": "IT-CH-000239",
+      "street_address": "Via XX Settembre 88, Roma",
+      "network_name": "International Central Gospel Church (ICGC)",
+      "source_type": "Wanted in Rome directory of religious services",
+      "data_confidence": "Low",
+      "notes": "Listed in Wanted in Rome directory with phone 06 55282695 (matches CRM); no service times; currency of listing not confirmed."
+    },
+    {
+      "id": "IT-CH-000245",
+      "street_address": "Via de' Benci 9, 50122 Firenze",
+      "website": "https://fgfint.blogspot.com",
+      "ecclesiastical_style": "Contemporary",
+      "source_type": "Church's own blog site",
+      "data_confidence": "Medium",
+      "notes": "Own site advertises a 'dynamic & contemporary' worship celebration, Sundays 18:30; English-speaking fellowship serving international students. First official meeting December 2006, origins in Christian Associates 'Renaissance Firenze' (2004); led by the Secondi couple (Maurizio and Tuula)."
+    },
+    {
+      "id": "IT-CH-000248",
+      "network_name": "Assemblies of God (US missionaries)",
+      "source_type": "Partner church page (Mercy Hill Church, USA)",
+      "data_confidence": "Low",
+      "notes": "US partner church page lists ICF Padova as an Assemblies of God congregation with over twenty nationalities; US team runs a yearly children's Bible school there. Check whether it is affiliated with ADI (exclusion) or only AG World Missions."
+    },
+    {
+      "id": "IT-CH-000250",
+      "street_address": "Via Guido Castelnuovo 28, Roma",
+      "source_type": "Wanted in Rome directory",
+      "data_confidence": "Low",
+      "notes": "Wanted in Rome lists International Christian Fellowship at Via Guido Castelnuovo 28, tel. 06 5594266 (matches CRM). Another directory snippet gives Via dei Santi Quattro 1, tel. 06 772631, Sunday service 10:00, so the address may have changed."
+    },
+    {
+      "id": "IT-CH-000252",
+      "notes": "Wanted in Rome directory lists it both as 'Footsteps Inter-Denominational Christian' and 'Footsteps Non-denominational Christian Group', with separate South Rome and North Rome contact numbers (North Rome +39 06 30894371; South Rome mobile +39 333 2284093). An Anglican diocesan blog (2010) describes it as a 'Fresh Expression of Church'; it ran an Alpha course in South Rome with support of All Saints Anglican and Rome Baptist churches. Listings are old; current activity not confirmed.",
+      "source_type": "Online directory / blog",
+      "data_confidence": "Low"
+    },
+    {
+      "id": "IT-CH-000253",
+      "remove": true,
+      "remove_reason": "Waldensian-affiliated: the Comunità Protestante Interdenominazionale di lingua inglese di Torino joined the Waldensian Church ordinamento (1968 request, 1969 convention with Tavola valdese)"
+    },
+    {
+      "id": "IT-CH-000254",
+      "general_email": "mbc.ichurch@gmail.com",
+      "street_address": "Via Isimbardi 4",
+      "postal_code": "20141",
+      "notes": "English-speaking, non-denominational evangelical church; meets at premises listed on the buzzer as 'Chiesa Stadera U.C.B.C.'. Pastoral leadership historically supplied by UFM International/Crossworld. Church site is hosted on a Squarespace subdomain (no own domain seen).",
+      "source_type": "Official website",
+      "data_confidence": "Medium"
+    },
+    {
+      "id": "IT-CH-000266",
+      "remove": true,
+      "remove_reason": "Waldensian-affiliated: Iglesia Evangelica Hispano-Americana (I.E.H.A.) of Genoa operates within the Waldensian church of Genoa and is a member of the Chiesa Evangelica Valdese (statute/convention 1995-1998)"
+    },
+    {
+      "id": "IT-CH-000271",
+      "leadership_contact": "Brent Harrell (Lead Pastor from January 2026)",
+      "street_address": "Piazzale Donatello 18 (1st floor), Casa Mosaico",
+      "notes": "International church ('One Church, Many Nations'). Sunday gathering 11:00 with kids class; Wednesday 19:30 Discipleship Institute. Site has Italian and English versions. Lead pastor trained at Calvary Chapel Bible College (no formal network affiliation stated). No communion information seen.",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "IT-CH-000279",
+      "leadership_contact": "Mila Palozzi (Interim Senior Pastor; founding pastor René Breuel stepped down June 2026)",
+      "street_address": "Via Forlì 43",
+      "postal_code": "00161",
+      "ecclesiastical_style": "Moderately Contemporary",
+      "notes": "Founded 2012 by René and Sarah Breuel near Rome's main university. Sunday gathering 11:00 at Teatro delle Muse, Hopera Kids, small groups, own online channel (Hopera.TV) plus YouTube/Facebook/Instagram; bilingual IT/EN site. Pastoral succession in progress (2026). Style judged from modern venue/media/communication; no explicit worship band info seen. No communion information seen.",
+      "source_type": "Official website / Evangelical Focus news",
+      "data_confidence": "Medium"
+    }
+  ]
+}

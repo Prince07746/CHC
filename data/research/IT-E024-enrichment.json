@@ -1,0 +1,199 @@
+{
+  "batch": {
+    "batch_id": "IT-E024",
+    "country": "IT",
+    "region": "Puglia, Sicilia, Sardegna, Piemonte",
+    "research_phase": "B - Contact Enrichment",
+    "research_date": "2026-11-28",
+    "source_names": [
+      "PagineGialle city listings and detail pages",
+      "PagineBianche (listing and reverse phone lookup; reverse lookup returned nothing for privacy reasons)",
+      "WebSearch restricted to facebook.com / instagram.com (20 calls used)",
+      "Facebook page titles"
+    ],
+    "keywords": ["chiesa evangelica", "chiesa cristiana", "chiesa pentecostale", "chiesa cristiana evangelica"],
+    "records_identified": 25,
+    "duplicates_removed": 0,
+    "organisations_excluded": 1,
+    "research_status": "Partially Completed",
+    "remaining_research": "Not checked on any source beyond a city-level scan (no city listing or targeted search done): IT-CH-000085, IT-CH-000642, IT-CH-000281, IT-CH-000488, IT-CH-000513, IT-CH-000530, IT-CH-000532, IT-CH-000652, IT-CH-000384, IT-CH-000443, IT-CH-000468, IT-CH-000448, IT-CH-000522, IT-CH-000486. All other records were covered by PagineGialle city listings (Taranto, Palermo, Catania, Messina, Cagliari, Lecce, Foggia, Bari, Siracusa, Trapani, Caltanissetta, Enna, Sassari, Manfredonia, Oristano) and/or Facebook-restricted searches without a match unless listed in updates.",
+    "next_action": "Run Facebook/Instagram-restricted searches for the unchecked towns (Verbania, Andria, Barletta, Bisceglie, Cerignola, Torricella, Altavilla Milicia, Altofonte, Gela, Pachino, Porto Empedocle, Villabate, Belpasso) and for remaining Messina/Palermo names (Kabod, Efraim, Vite Cambiate, Fiumi di Acqua Viva, Dunamis, Roccia Eterna, Bereshit, Oltre le Mura, Jesus, Jeshua). Verify Rinascere Cagliari vs Baptist temple on Viale Regina Elena.",
+    "notes": "PagineGialle coverage of these small independent churches is very thin (mostly ADI, Jehovah's Witnesses, LDS and Catholic entries). Facebook-restricted WebSearch was the only productive source. Facebook URLs are recorded from search results where page title matched church name and city; Facebook pages themselves expose almost nothing when fetched. viaglauco.it (formerly linked from the Via Glauco Catania church) now hosts a gambling site and was NOT recorded."
+  },
+  "updates": [
+    {
+      "id": "IT-CH-000653",
+      "remove": true,
+      "remove_reason": "ADI-affiliated: Facebook page 'Chiesa ADI Palermo Noce' gives address Via Giuseppe Savagnone 13, Palermo (same address as this record); Sunday 10:00 and Thursday 19:00 services."
+    },
+    {
+      "id": "IT-CH-000378",
+      "postal_code": "90145",
+      "source_type": "Business directory (PagineGialle)",
+      "data_confidence": "High",
+      "notes": "PagineGialle listing confirms name, address Via Badia 259 and phone 091 201781. No website, email or description listed."
+    },
+    {
+      "id": "IT-CH-000383",
+      "facebook": "https://www.facebook.com/p/Chiesa-Cristiana-evangelica-Salvati-per-Grazia-CCPI-100064605165580/",
+      "source_type": "Facebook page (search result)",
+      "data_confidence": "Medium",
+      "notes": "Facebook page with matching name and address Via Giovanni Benincasa 4. Weekly meetings include Monday 18:30 intercession and Wednesday 18:30 Bible study. A second older Facebook page with the same name also exists."
+    },
+    {
+      "id": "IT-CH-000380",
+      "facebook": "https://www.facebook.com/Chiesashalom2006/",
+      "leadership_contact": "Pastor Francesco Conigliaro",
+      "source_type": "Facebook page (search result)",
+      "data_confidence": "Medium",
+      "notes": "Facebook page 'Chiesa Cristiana Pentecostale Shalom' at Via Corradino di Svevia 8, Palermo (address matches). Pentecostal."
+    },
+    {
+      "id": "IT-CH-000385",
+      "facebook": "https://www.facebook.com/HosannaChiesaCristianaEvangelica/",
+      "leadership_contact": "Pastor Romeo Francesco (name order as listed)",
+      "source_type": "Facebook page (search result)",
+      "data_confidence": "Medium",
+      "notes": "Facebook page title 'Hosanna Chiesa Cristiana Evangelica Pentecostale, Catania, Via Galati 85' matches name and address. Pentecostal."
+    },
+    {
+      "id": "IT-CH-000389",
+      "facebook": "https://www.facebook.com/viaglauco/",
+      "number_of_campuses": 2,
+      "source_type": "Facebook page (search result)",
+      "data_confidence": "Medium",
+      "notes": "Facebook page 'Via Glauco - Chiesa Cristiana Evangelica Catania' at Via Glauco 8 (address matches; page name differs from CRM name 'Gesu Speranza Viva'). Page lists a second site at Via Masotto 37, Adrano. The website it links (viaglauco.it) now hosts an unrelated gambling site, so no website recorded."
+    },
+    {
+      "id": "IT-CH-000499",
+      "facebook": "https://www.facebook.com/p/Parola-della-Salvezza-61553715793489/",
+      "source_type": "Facebook page (search result)",
+      "data_confidence": "Low",
+      "notes": "Facebook page belongs to the main 'Parola della Salvezza' church at Viale Grimaldi 16/C, Catania, which states it is associated with Chiese Elim in Italia. This Adrano record shares its email, so it is likely a branch; page not specific to Adrano."
+    },
+    {
+      "id": "IT-CH-000500",
+      "facebook": "https://www.facebook.com/p/Parola-della-Salvezza-61553715793489/",
+      "source_type": "Facebook page (search result)",
+      "data_confidence": "Low",
+      "notes": "Facebook page belongs to the main 'Parola della Salvezza' church at Viale Grimaldi 16/C, Catania (Elim-associated). This Collina Primo Sole record shares its email, so it is likely a branch; page not specific to this site."
+    },
+    {
+      "id": "IT-CH-000502",
+      "facebook": "https://www.facebook.com/p/Parola-della-Salvezza-61553715793489/",
+      "source_type": "Facebook page (search result)",
+      "data_confidence": "Low",
+      "notes": "Facebook page belongs to the main 'Parola della Salvezza' church at Viale Grimaldi 16/C, Catania (Elim-associated). This Mascalucia record shares its email, so it is likely a branch; page not specific to this site."
+    },
+    {
+      "id": "IT-CH-000398",
+      "facebook": "https://www.facebook.com/p/Chiesa-Cristiana-Evangelica-Ges%C3%B9-%C3%A8-il-Re-100078903903574/",
+      "source_type": "Facebook page (search result)",
+      "data_confidence": "Medium",
+      "notes": "Facebook page 'Chiesa Cristiana Evangelica Gesu e il Re', Messina, gives address Via Marco Polo 232 (CRM has 236; check). Services: Thursday 18:00, youth meeting 'K-Youth' Saturday 18:30, Sunday 17:30. Active youth ministry suggests a contemporary style but not confirmed."
+    },
+    {
+      "id": "IT-CH-000477",
+      "facebook": "https://www.facebook.com/people/Centro-di-Vita-Cristiana-Messina/100072079564873/",
+      "source_type": "Facebook page (search result)",
+      "data_confidence": "Medium",
+      "notes": "Facebook page 'Centro di Vita Cristiana - Messina' describes a Pentecostal evangelical community affiliated with Chiese Elim in Italia (matches CRM network)."
+    },
+    {
+      "id": "IT-CH-000331",
+      "facebook": "https://www.facebook.com/nptaranto/",
+      "leadership_contact": "Pastor Luigi D'Angelo",
+      "source_type": "Facebook page (search result)",
+      "data_confidence": "Medium",
+      "notes": "Sermon video on the 'nptaranto' Facebook page identifies Chiesa Cristiana Evangelica Nuova Pentecoste Taranto, Via Elio 21, 74121 Taranto, preacher Pastor Luigi D'Angelo. Page handle taken from the video URL in the search result."
+    },
+    {
+      "id": "IT-CH-000329",
+      "facebook": "https://www.facebook.com/NuoviOrizzonti.Taranto/",
+      "source_type": "Facebook page (search result)",
+      "data_confidence": "Medium",
+      "notes": "Facebook page 'Chiesa Cristiana nuovi orizzonti' gives Via Garibaldi 85, Talsano (Taranto); address matches."
+    },
+    {
+      "id": "IT-CH-000370",
+      "facebook": "https://www.facebook.com/chiesacristorisorto/",
+      "source_type": "Facebook page (search result)",
+      "data_confidence": "Medium",
+      "notes": "Facebook page 'Chiesa Cristo Risorto' at Via Carlo del Prete 6, Palermo (address matches), categorised as Pentecostal evangelical church."
+    },
+    {
+      "id": "IT-CH-000381",
+      "facebook": "https://www.facebook.com/people/Chiesa-Cristiana-il-Vangelo-del-Regno-Church-of-God-Italia-Palermo/100067659276209/",
+      "source_type": "Facebook page (search result)",
+      "data_confidence": "Medium",
+      "notes": "Facebook page 'Chiesa Cristiana il Vangelo del Regno Church of God Italia, Palermo'; name and city match, address not shown. Appears linked to Church of God (Pentecostal)."
+    },
+    {
+      "id": "IT-CH-000480",
+      "facebook": "https://www.facebook.com/PastoreMimmoPatricola/",
+      "leadership_contact": "Pastor Mimmo Patricola",
+      "source_type": "Facebook page (search result)",
+      "data_confidence": "Medium",
+      "notes": "Facebook page 'Chiesa Cristiana Evangelica Pentecostale Elim DIO E AMORE', Palermo, led by Pastor Mimmo Patricola; name, city and Elim network match. Street address not shown."
+    },
+    {
+      "id": "IT-CH-000415",
+      "facebook": "https://www.facebook.com/ChiesaCristianaEvangelicaAmes/",
+      "source_type": "Facebook page (search result)",
+      "data_confidence": "Medium",
+      "notes": "Facebook page 'Chiesa Cristiana Evangelica Ames Cagliari' gives address Via Fratelli Cervi 46, Sestu (matches)."
+    },
+    {
+      "id": "IT-CH-000655",
+      "facebook": "https://www.facebook.com/p/Chiesa-Evangelica-Olbia-100070620573031/",
+      "source_type": "Facebook page (search result)",
+      "data_confidence": "Low",
+      "notes": "Facebook page 'Chiesa Evangelica Olbia' appears linked to the Associazione Cristiana Gesu Cristo e la Via; address not shown, so match to Via Antonelli 24 not confirmed."
+    },
+    {
+      "id": "IT-CH-000393",
+      "facebook": "https://www.facebook.com/Gesuelavialaveritalavita/",
+      "source_type": "Facebook page (search result)",
+      "data_confidence": "Medium",
+      "notes": "Facebook page 'Chiesa Gesu e la via la verita e la vita' gives Via Basilicata angolo Via Calabria 2, Serra, Misterbianco (matches)."
+    },
+    {
+      "id": "IT-CH-000394",
+      "facebook": "https://www.facebook.com/p/Chiesa-Cristiana-Evangelica-Ges%C3%B9-%C3%A8-il-nostro-Signore-Montepalma-100071686785987/",
+      "source_type": "Facebook page (search result)",
+      "data_confidence": "High",
+      "notes": "Facebook page with matching name, address Via Pisa 4 Misterbianco and phone +39 349 058 0620."
+    },
+    {
+      "id": "IT-CH-000392",
+      "facebook": "https://www.facebook.com/ChiesaEvangelicaPentecostaleLineri/",
+      "source_type": "Facebook page (search result)",
+      "data_confidence": "Low",
+      "notes": "Facebook page 'Come Tralci - Catania' is a Pentecostal church at the same address (Via Comunita Economica Europea 19, Misterbianco); services Tuesday 19:00, Thursday 19:00, Sunday 10:30. Name differs from CRM 'Tempio di Lode' - may be a rename or a different congregation sharing the venue."
+    },
+    {
+      "id": "IT-CH-000388",
+      "facebook": "https://www.facebook.com/Chiesacristianaevengelica/",
+      "leadership_contact": "Pastor Alessandro Motta",
+      "source_type": "Facebook page (search result)",
+      "data_confidence": "Medium",
+      "notes": "Facebook page 'Chiesa Jeshua Nissi', Catania; worship and preaching by Pastor Alessandro Motta. Street address not shown."
+    },
+    {
+      "id": "IT-CH-000651",
+      "facebook": "https://www.facebook.com/chiesaebenezer/",
+      "source_type": "Facebook page (search result)",
+      "data_confidence": "Low",
+      "notes": "Facebook page 'Chiesa Eben Ezer' (about 6,400 followers) surfaced in a Ficarazzi-area search; address not shown, and Palermo record IT-CH-000377 has the same name, so attribution to Ficarazzi needs checking."
+    },
+    {
+      "id": "IT-CH-000414",
+      "data_confidence": "Low",
+      "notes": "Doubt: the Baptist church of Cagliari (Chiesa Evangelica Battista) has its temple on Viale Regina Elena, Cagliari (2022 press report, no street number). This record is at Viale Regina Elena 1. No source found for 'Rinascere'. Verify it is not the Baptist church before outreach; not removed."
+    },
+    {
+      "id": "IT-CH-000400",
+      "notes": "PagineGialle lists a generic 'Chiesa Cristiana Evangelica Pentecostale' at Vicolo Minissale Alto, 98100 Contesse (Messina), phone 090 7386163. Possibly the same venue as Centro Cristiano Efraim (Via Minissale) but name not confirmed, so phone not recorded."
+    }
+  ]
+}

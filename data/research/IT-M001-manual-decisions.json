@@ -1,0 +1,31 @@
+{
+  "batch": {
+    "batch_id": "IT-M001",
+    "country": "IT",
+    "region": null,
+    "city_area": null,
+    "denomination_network": "Manual review decisions",
+    "source_names": ["Review of enrichment batches"],
+    "keywords": [],
+    "research_date": "2026-11-28",
+    "records_identified": 0,
+    "duplicates_removed": 0,
+    "organisations_excluded": 1,
+    "research_phase": "C - Commercial Qualification",
+    "research_status": "Completed",
+    "remaining_research": "Owner to confirm: Breccia di Roma (Reformed Baptist) exclusion; ICF Padova possible ADI link (IT-CH-000248).",
+    "next_action": null,
+    "notes": "Decisions applied on top of research batches. Delete an entry here to reverse it."
+  },
+  "churches": [],
+  "networks": [],
+  "distributors": [],
+  "excluded": [],
+  "updates": [
+    {
+      "id": "IT-CH-000299",
+      "remove": true,
+      "remove_reason": "Italian Baptist church (Reformed Baptist, 1689 Confession) - brief §6 excludes Chiese Battiste italiane; consistent with its sister congregations Prati and San Paolo"
+    }
+  ]
+}

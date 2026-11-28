@@ -1,0 +1,155 @@
+{
+  "batch": {
+    "batch_id": "IT-E014",
+    "country": "IT",
+    "region": "Lombardia, Marche, Piemonte, Puglia",
+    "city_area": "Sesto San Giovanni to Taranto (enrich2_IT_4 export)",
+    "source_names": [
+      "Official church websites (VIVE Church, Hillsong, Paz Church, Sorgente di Vita, Chiesa Levante, Chiesa Pietra Vivente)",
+      "Local press (VareseNews, Il Giorno, Salentolive24) via search snippets",
+      "Comunita Evangelica Luterana di Torino newsletter (search snippet)",
+      "Reteimprese church listing"
+    ],
+    "keywords": ["chiesa evangelica", "pentecostale", "Elim", "Sorgente di Vita", "Torino", "Bari", "Varese"],
+    "research_date": "2026-11-28",
+    "records_identified": 10,
+    "duplicates_removed": 1,
+    "organisations_excluded": 1,
+    "research_phase": "B - Contact Enrichment",
+    "research_status": "Partially Completed",
+    "remaining_research": [
+      "IT-CH-000025", "IT-CH-000564", "IT-CH-000558", "IT-CH-000505", "IT-CH-000539", "IT-CH-000423", "IT-CH-000420", "IT-CH-000231",
+      "IT-CH-000038", "IT-CH-000040", "IT-CH-000565", "IT-CH-000265", "IT-CH-000360", "IT-CH-000361", "IT-CH-000614",
+      "IT-CH-000524", "IT-CH-000275", "IT-CH-000613", "IT-CH-000607", "IT-CH-000608", "IT-CH-000609", "IT-CH-000610", "IT-CH-000611",
+      "IT-CH-000612", "IT-CH-000615", "IT-CH-000079", "IT-CH-000080", "IT-CH-000071", "IT-CH-000082", "IT-CH-000083", "IT-CH-000084",
+      "IT-CH-000554", "IT-CH-000506", "IT-CH-000566", "IT-CH-000525", "IT-CH-000484", "IT-CH-000427", "IT-CH-000081", "IT-CH-000457",
+      "IT-CH-000582", "IT-CH-000580", "IT-CH-000063", "IT-CH-000064", "IT-CH-000065", "IT-CH-000066", "IT-CH-000067", "IT-CH-000068",
+      "IT-CH-000069", "IT-CH-000070", "IT-CH-000072", "IT-CH-000074", "IT-CH-000075", "IT-CH-000076", "IT-CH-000232", "IT-CH-000260",
+      "IT-CH-000421", "IT-CH-000526", "IT-CH-000546", "IT-CH-000567", "IT-CH-000568", "IT-CH-000569", "IT-CH-000570", "IT-CH-000571",
+      "IT-CH-000572", "IT-CH-000573", "IT-CH-000574", "IT-CH-000575", "IT-CH-000576", "IT-CH-000577", "IT-CH-000578", "IT-CH-000579",
+      "IT-CH-000581", "IT-CH-000277", "IT-CH-000085", "IT-CH-000642", "IT-CH-000255", "IT-CH-000264", "IT-CH-000282", "IT-CH-000324",
+      "IT-CH-000281", "IT-CH-000488", "IT-CH-000513", "IT-CH-000530", "IT-CH-000241", "IT-CH-000641", "IT-CH-000283", "IT-CH-000326",
+      "IT-CH-000643", "IT-CH-000640", "IT-CH-000325", "IT-CH-000335", "IT-CH-000246", "IT-CH-000329", "IT-CH-000330"
+    ],
+    "next_action": "Retry the remaining records with a browser-capable tool or Google Maps/Facebook: copray.ch, Elim Italia, Calvary Torino and evangelici.net blocked automated fetches. Priority: Calvary Chapel Torino (IT-CH-000232), Gospel Forum Fano (IT-CH-000275), Four14ministries Bari/Barletta (IT-CH-000282, IT-CH-000281), Plenitude Torino/Asti (IT-CH-000070, IT-CH-000071), Elim churches (NW-000029) via the Elim Italia directory, and the Sorgente di Vita Bergamo campus (not yet in CRM).",
+    "notes": "Search results for small Italian churches were very poor and several key directories (copray.ch, elimitalia.it, evangelici.net, calvarytorino.it, Turin diocese ecumenical flyer) refused automated access, so coverage is limited. Possible duplicates/overlaps left for review: IT-CH-000576 (Edificatori del Regno) shares Via Frabosa 3 with Calvary Chapel Torino IT-CH-000232; IT-CH-000327 (Surbo) and IT-CH-000326 (Lecce) share the name 'Gesu e il Signore'; IT-CH-000569 (Sorgente di Vita Torino) and IT-CH-000610 (Nuova Chiesa Evangelica Sorgente di Vita, Pesaro) are NOT listed as campuses on the Sorgente di Vita (Sesto) website and are probably unrelated churches with the same name."
+  },
+  "churches": [],
+  "networks": [],
+  "distributors": [],
+  "excluded": [
+    {
+      "name": "Chiesa Cristiana Evangelica (Via Passalacqua 12)",
+      "city": "Torino",
+      "reason": "Italian Baptist church (Chiesa Battista di via Passalacqua 12)"
+    }
+  ],
+  "updates": [
+    {
+      "id": "IT-CH-000024",
+      "website": "https://vivechurch.org/locations/milano",
+      "leadership_contact": "Luca Lettieri and Alice Ferretto (Campus Pastors)",
+      "ecclesiastical_style": "Contemporary",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "notes": "Official VIVE Church location page: Via Milanese 10, 20099 Sesto San Giovanni (Centro Sarca); Sunday services at 10:30 and 12:30. No email, phone or social links on the location page."
+    },
+    {
+      "id": "IT-CH-000199",
+      "website": "https://hillsong.com/italy/turin/",
+      "facebook": "https://facebook.com/hillsongturin",
+      "instagram": "https://instagram.com/hillsongturin",
+      "leadership_contact": "Fabrizio Guerriero and Giada Prestigiacomo (Hillsong Turin Campus Pastors)",
+      "ecclesiastical_style": "Contemporary",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "notes": "Official Hillsong page: meets at Teatro San Giuseppe, Via Andrea Doria 18, Sundays at 11:00. Email is obfuscated on the page; no phone listed."
+    },
+    {
+      "id": "IT-CH-000503",
+      "website": "https://paz.church/torino",
+      "facebook": "https://www.facebook.com/PazTorino",
+      "instagram": "https://instagram.com/PazTorino",
+      "leadership_contact": "Luis and Zuleide Aguiar (supervisors of Paz Church in Italy, shown on the Torino 'Our pastor' page)",
+      "ecclesiastical_style": "Contemporary",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "notes": "Official Paz Church Torino pages give the address as Via Crea 11, Torino (CRM has Via Crea 54; verify). Sunday celebration at 10:30; ministry school Tuesday 19:30 online. Team also lists Haroldo and Marcela (couples) and Valter and Cybelle (youth). Email on contact page is obfuscated; no phone shown. Also has Twitter, YouTube and a podcast."
+    },
+    {
+      "id": "IT-CH-000328",
+      "website": "https://chiesapietravivente.com",
+      "general_email": "info@chiesapietravivente.com",
+      "phone": "+39 335 580 1294",
+      "facebook": "https://www.facebook.com/chiesapietravivente/",
+      "instagram": "https://www.instagram.com/chiesapietravivente/",
+      "leadership_contact": "Rev. Vincenzo Coluccia (Pastor, teaching elder ordained by the PCA South Coast Presbytery)",
+      "ecclesiastical_style": "Traditional",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "notes": "Confessional Reformed church adopting the Westminster Standards; team page also lists an MTW missionary. Publishes sermons, catechism lessons and a new members class. Not a historic Italian Protestant denomination (recent PCA/MTW-linked plant), so kept, but the Reformed confessional profile is a weaker fit for the target segment."
+    },
+    {
+      "id": "IT-CH-000323",
+      "website": "https://www.chiesalevante.it",
+      "general_email": "info@chiesalevante.it",
+      "facebook": "https://www.facebook.com/chiesalevante",
+      "source_type": "Official website",
+      "data_confidence": "Medium",
+      "notes": "Official site confirms Via Goffredo Mameli 22, 70126 Bari and uses the heading 'Chiese Cristiane della Pentecoste'. Lists Bible seminars Thursday 19:00 and Sunday 18:30 (in person and on Zoom), a children's programme and a healing and deliverance course. Site links to the blog, LinkedIn and YouTube of Saverio Corsini (blog titled as pastor), but the site does not state his role explicitly, so he is not recorded as leadership. No phone on contact page."
+    },
+    {
+      "id": "IT-CH-000437",
+      "website": "https://www.sorgentedivita.org",
+      "general_email": "segreteria@sorgentedivita.org",
+      "phone": "+39 02 2441 6459",
+      "leadership_contact": "Samuele Pellerito (Pastor); elders: Pietro Palma, Gaspare Bello, Enzo Marro, Andrea Pellerito, Emanuela Artico",
+      "ecclesiastical_style": "Contemporary",
+      "number_of_campuses": 3,
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "notes": "Main campus of Sorgente di Vita, Via Pisa 200/32 near M1 Rondo; Sunday service 10:30, prayer night Tuesday 20:30, youth (SDV Force) Saturday 18:30; office Mon-Fri 10:00-16:00. Has its own worship team (SDV Worship) and runs concerts and conferences. Other campuses: Alessandria (Via della Moisa 10, CRM IT-CH-000078) and Bergamo (Auditorium Gramsci, Via Furietti 21; not in this batch, may be a new record). Site history mentions a 500-seat centre opened in 2011, but no attendance figure is stated. Press names Pastor Pellerito as founder; Elim UK names him president of Elim in Italy."
+    },
+    {
+      "id": "IT-CH-000078",
+      "website": "https://www.sorgentedivita.org/alessandria/",
+      "general_email": "sdvalessandria@gmail.com",
+      "phone": "+39 346 415 6637",
+      "leadership_contact": "Past. Fanuel Naliato (Pastor)",
+      "ecclesiastical_style": "Contemporary",
+      "network_name": "Sorgente di Vita (Elim in Italy)",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "notes": "Alessandria campus of Sorgente di Vita (Sesto San Giovanni). Via della Moisa 10; Sunday service 10:00 with praise and worship then preaching, prayer Wednesday 20:30, Bible study Fridays, youth Saturday 18:00. Has a YouTube channel and a youth Instagram (sdv_force.alessandria). Same address and pastor surname as CRM record IT-CH-000077 (Il Tabernacolo della Fede, Elim), removed as a duplicate of this record; its older phone +39 0131 1965325 and email naliato.luciano@libero.it may still be valid secondary contacts."
+    },
+    {
+      "id": "IT-CH-000077",
+      "remove": true,
+      "remove_reason": "Duplicate of IT-CH-000078: same address (Via della Moisa 10, Alessandria) and same Naliato pastoral family; the congregation now operates as the Alessandria campus of Sorgente di Vita."
+    },
+    {
+      "id": "IT-CH-000073",
+      "remove": true,
+      "remove_reason": "Italian Baptist church: the Lutheran community of Turin newsletter names the venue at this address as the 'Chiesa Battista di via Passalacqua 12, Torino' (host of the 2026 Week of Prayer for Christian Unity closing service)."
+    },
+    {
+      "id": "IT-CH-000327",
+      "leadership_contact": "Tommaso Carpino (Pastor, per 2018 press report)",
+      "source_type": "Google search snippet",
+      "data_confidence": "Low",
+      "notes": "A 2018 local press report on a protocol between the City of Lecce and religious communities lists Pastor Tommaso Carpino for the Chiesa Evangelica Internazionale 'Gesu e il Signore'. The report is about Lecce, not Surbo, and the CRM also has IT-CH-000326 'Chiesa Evangelica Gesu e il Signore' in Lecce; check whether the two records are the same church and whether the pastor is still current."
+    },
+    {
+      "id": "IT-CH-000041",
+      "source_type": "Google search snippet",
+      "data_confidence": "Low",
+      "notes": "Local press (2017) lists Centro Cristiano La Sorgente at Via Cortina d'Ampezzo 10, Varese, calling it one of the most structured evangelical groups in the city with at least 60 people at Sunday worship (previously at Via Rucellai 16; about 20 people in 2008). Also active in street outreach. No website, email or current status found; attendance figure is dated and not recorded as verified."
+    },
+    {
+      "id": "IT-CH-000039",
+      "source_type": "Google search snippet",
+      "data_confidence": "Low",
+      "notes": "Local press (2017) describes New Vision as an 'American-style' church in Varese, founded in Turin by Cristoforo Tirone (called 'the apostle'), with Roberto Albano as pastor and a former address in Via Salvore 20. The website named in 2017 no longer resolves. Current pastor and contacts not verified; CRM address Via Arnaldo Fusinato 35 not confirmed."
+    }
+  ]
+}

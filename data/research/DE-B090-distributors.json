@@ -1,0 +1,53 @@
+{
+  "batch": {
+    "batch_id": "DE-B090",
+    "country": "DE",
+    "region": null,
+    "city_area": null,
+    "denomination_network": "Distributors (communion supplies)",
+    "source_names": [
+      "Company websites and online shop catalogues",
+      "Web search"
+    ],
+    "keywords": [
+      "Abendmahlsbecher",
+      "Einzelkelche",
+      "vorgefüllte Abendmahlsbecher",
+      "Kommunionbecher"
+    ],
+    "research_date": "2026-11-28",
+    "records_identified": 1,
+    "duplicates_removed": 0,
+    "organisations_excluded": 0,
+    "research_phase": "A - Mass Discovery",
+    "research_status": "Partially Completed",
+    "remaining_research": "German Christian bookshops (SCM, Alpha, Gerth), Gemeindebedarf shop (offline) and Swiss Fontis not verified",
+    "next_action": "Contact-enrich and qualify distributors; confirm wholesale terms and pre-filled brands by phone/email (by client)",
+    "notes": "Distributors only. Phones converted to international format."
+  },
+  "churches": [],
+  "networks": [],
+  "distributors": [
+    {
+      "company_name": "UnionCups",
+      "country": "DE",
+      "region": "Hessen",
+      "city": "Wiesbaden",
+      "business_type": "E-commerce",
+      "markets_served": "Germany (German-language site; delivery countries not stated)",
+      "website": "https://unioncups.de",
+      "general_email": "info@unioncups.de",
+      "sales_email": null,
+      "phone": "+49 611 98752516",
+      "existing_communion_products": "Pre-filled communion cups (own brand, 'Made in Germany'): grape juice + bread wafer in recyclable PET cup; packs of 12 (test), 100, 250, 500, 1,000 and 4,000; 'Das tägliche Abendmahl' book bundle",
+      "brands_distributed": "UnionCups",
+      "wholesale": "Unknown",
+      "retail": "Yes",
+      "ecommerce": "Yes",
+      "import_capability": "No",
+      "data_confidence": "High",
+      "notes": "Direct German competitor. Imprint: Willi-Werner-Str. 4, 65199 Wiesbaden; owner/managing director David Siegel (public imprint). Started by church members during the Corona pandemic; wafer from southern Germany. Prices from 42.95 EUR/100 to 1,099.95 EUR/4,000. Domain abendmahlsbecher.de redirects here. No German Christian bookshop selling pre-filled cups found; German demand is also served by US eBay sellers."
+    }
+  ],
+  "excluded": []
+}

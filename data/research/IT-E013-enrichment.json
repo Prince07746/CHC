@@ -1,0 +1,193 @@
+{
+  "batch": {
+    "batch_id": "IT-E013",
+    "country": "IT",
+    "region": "Liguria; Lombardia",
+    "city_area": null,
+    "denomination_network": "Enrichment export enrich2_IT_3 (106 Liguria and Lombardia records)",
+    "source_names": [
+      "Official church websites (Hillsong Milan, Milano City Church, Milan Bible Church, Cristo Viene, King's Brescia)",
+      "Network websites (Fonte di Vita, UPCI Italia)",
+      "Italian business directory (reteimprese)",
+      "Web search"
+    ],
+    "keywords": ["chiesa evangelica", "pentecostale", "Milano", "Brescia", "Bergamo", "La Spezia"],
+    "research_date": "2026-11-28",
+    "records_identified": 20,
+    "duplicates_removed": 1,
+    "organisations_excluded": 0,
+    "research_phase": "B - Contact Enrichment",
+    "research_status": "Partially Completed",
+    "remaining_research": [
+      "IT-CH-000547", "IT-CH-000100", "IT-CH-000101", "IT-CH-000102", "IT-CH-000268", "IT-CH-000549",
+      "IT-CH-000050", "IT-CH-000052", "IT-CH-000053", "IT-CH-000258", "IT-CH-000504", "IT-CH-000536",
+      "IT-CH-000042", "IT-CH-000043", "IT-CH-000045", "IT-CH-000046", "IT-CH-000047", "IT-CH-000048",
+      "IT-CH-000535", "IT-CH-000033", "IT-CH-000029", "IT-CH-000556", "IT-CH-000557", "IT-CH-000464",
+      "IT-CH-000035", "IT-CH-000528", "IT-CH-000023", "IT-CH-000462", "IT-CH-000022", "IT-CH-000456",
+      "IT-CH-000037", "IT-CH-000559", "IT-CH-000058", "IT-CH-000284", "IT-CH-000446", "IT-CH-000508",
+      "IT-CH-000036", "IT-CH-000049", "IT-CH-000538", "IT-CH-000027", "IT-CH-000417", "IT-CH-000061",
+      "IT-CH-000062", "IT-CH-000555", "IT-CH-000490", "IT-CH-000060", "IT-CH-000003", "IT-CH-000004",
+      "IT-CH-000005", "IT-CH-000006", "IT-CH-000007", "IT-CH-000008", "IT-CH-000009", "IT-CH-000013",
+      "IT-CH-000014", "IT-CH-000015", "IT-CH-000016", "IT-CH-000017", "IT-CH-000018", "IT-CH-000019",
+      "IT-CH-000020", "IT-CH-000021", "IT-CH-000235", "IT-CH-000286", "IT-CH-000418", "IT-CH-000433",
+      "IT-CH-000434", "IT-CH-000435", "IT-CH-000453", "IT-CH-000454", "IT-CH-000483", "IT-CH-000496",
+      "IT-CH-000498", "IT-CH-000511", "IT-CH-000560", "IT-CH-000561", "IT-CH-000562", "IT-CH-000563",
+      "IT-CH-000030", "IT-CH-000031", "IT-CH-000032", "IT-CH-000481", "IT-CH-000447", "IT-CH-000028",
+      "IT-CH-000452", "IT-CH-000467", "IT-CH-000424", "IT-CH-000026", "IT-CH-000463", "IT-CH-000054",
+      "IT-CH-000445", "IT-CH-000034", "IT-CH-000055", "IT-CH-000056", "IT-CH-000057"
+    ],
+    "next_action": "Retry with a working directory source (copray.ch and evangelici.net returned 403/bot checks; Elim and Foursquare Italia locators are JavaScript-only) or manual Google/Facebook lookups for priority contemporary churches: Flames Church, Alpha Church Brescia, Lagoinha Milano/Bergamo, Avivamento Milano, Adullam Church Seriate, Punto Lode, Mosaico, Balsamoxlacitta, CEBA, Centro Cristiano Cantu, Chiesa Oikos/Centro Freedom. Resolve the shared-address doubts noted in updates.",
+    "notes": "Low yield: copray.ch returned 403, evangelici.net and lagoinha.com showed bot checks, the web search tool returned mostly unrelated results for small Italian churches, and most guessed church domains do not exist (guessed domains were only recorded when the fetched site clearly belonged to the church). Several updates are notes-only cross-checks of CRM data (shared addresses, possible duplicates); those IDs remain in remaining_research because nothing was verified on the web for them. One duplicate removed (IT-CH-000285 = IT-CH-000511)."
+  },
+  "churches": [],
+  "networks": [],
+  "distributors": [],
+  "excluded": [],
+  "updates": [
+    {
+      "id": "IT-CH-000198",
+      "website": "https://hillsong.com/italy/milan/",
+      "facebook": "https://facebook.com/HillsongMilan",
+      "instagram": "https://instagram.com/HillsongMilan",
+      "leadership_contact": "Angelo D'Aloisi & Chantal Prestigiacomo (Hillsong Milan Campus Pastors)",
+      "ecclesiastical_style": "Contemporary",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "notes": "Hillsong Milan Center, Via Feltre 32. Sunday 10:00 Italian service with Spanish translation plus kids, 12:00 Italian with English translation, 12:00 online on YouTube. Hillsong Italy has 3 locations (Milan, Naples, Turin). No email or phone published on the campus page. No communion info seen."
+    },
+    {
+      "id": "IT-CH-000206",
+      "website": "https://www.milanocitychurch.com",
+      "facebook": "https://facebook.com/milanocitychurch",
+      "instagram": "https://instagram.com/milanocitychurch",
+      "leadership_contact": "Andrea & Elisabetta (Elizabeth) Imperato (Pastors)",
+      "ecclesiastical_style": "Contemporary",
+      "street_address": "Corso Vercelli 18 (Cinema Gloria)",
+      "postal_code": "20145",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "notes": "Bilingual (Italian/English), multi-ethnic church meeting at Cinema Gloria, Corso Vercelli 18, 20145 Milano. Small groups in homes across the city, Spotify podcast. Site shows an ARC Churches logo (CRM links it to C3 Global - check network). No phone or email published, only a newsletter form. No communion info seen."
+    },
+    {
+      "id": "IT-CH-000254",
+      "website": "http://milanbiblechurch.com/",
+      "general_email": "mbc.ichurch@gmail.com",
+      "leadership_contact": "Michael & Sherri Carlson (Pastors, with Pioneers, since May 2024); Board of Elders",
+      "postal_code": "20141",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "notes": "English-speaking, non-denominational evangelical church in Milan since 1966, Via Isimbardi 4, 20141. Pastoral oversight historically by UFM/Crossworld; considers six Italian-speaking Crossworld-planted fellowships as sister churches. Building buzzer reads Chiesa Stadera U.C.B.C. Same address as IT-CH-000001 (Mosaico) - shared building, not confirmed as the same congregation. No worship style, attendance or communion info seen."
+    },
+    {
+      "id": "IT-CH-000001",
+      "source_type": "Official website of co-located church (Milan Bible Church) and business directory",
+      "data_confidence": "Low",
+      "notes": "Directory lists Chiesa Cristiana Evangelica Mosaico at Via Innocenzo Isimbardi 4, 20141 Milano. Milan Bible Church (IT-CH-000254) meets at the same address; the buzzer there reads Chiesa Stadera U.C.B.C. Mosaico may be one of the Italian-speaking Crossworld-planted sister churches, not confirmed. No own website found."
+    },
+    {
+      "id": "IT-CH-000012",
+      "website": "https://www.cristoviene.it",
+      "source_type": "Official website",
+      "data_confidence": "Medium",
+      "notes": "Network site of Chiesa Cristiana Evangelica 'Cristo Viene' lists Milano at Via Cesare Vignati 1, 20161, with services Mon/Tue/Thu 19-21, Sat 16-18, Sun 10-12 and 16-18. Network has 4 locations (Milano, Roma, Pesaro, Bergamo). No email, phone, pastor names or real social links on the site (social icons are placeholders). The acronym ADI appears once on the site next to a 2018 message without explanation - possible ADI link, not confirmed, so kept."
+    },
+    {
+      "id": "IT-CH-000051",
+      "website": "https://www.cristoviene.it",
+      "source_type": "Official website",
+      "data_confidence": "Medium",
+      "notes": "Listed on the Cristo Viene network site at Via Borgo Palazzo 83, 24125 Bergamo; services Thu 18:30-20:30, Sat 17-19:30, Sun 10-14. Network of 4 locations (Milano, Roma, Pesaro, Bergamo). No email, pastor or social links published. One unexplained mention of ADI on the site - doubt only."
+    },
+    {
+      "id": "IT-CH-000011",
+      "source_type": "Official website (network)",
+      "data_confidence": "Low",
+      "notes": "The Cristo Viene network site lists only Via Cesare Vignati 1 for Milano, not Via Carlo Amoretti 77. This record may be an old address of IT-CH-000012 or a separate congregation with a similar name; kept pending verification."
+    },
+    {
+      "id": "IT-CH-000044",
+      "website": "https://www.kingsbrescia.it",
+      "source_type": "Official website",
+      "data_confidence": "Medium",
+      "notes": "Domain shows a maintenance page with the line 'King's Brescia 2026', so the site belongs to the church but has no content yet. A local directory snippet gives Via Paolo Veronese 30, 25124 Brescia, open Sunday 10:30-12:00. No pastor, email or socials seen."
+    },
+    {
+      "id": "IT-CH-000471",
+      "phone": "+39 349 0968448",
+      "source_type": "Business directory (reteimprese)",
+      "data_confidence": "Medium",
+      "notes": "Directory lists Chiesa Adbras Milano at Via Fano 1, 20161 Milano with this mobile number. No website seen."
+    },
+    {
+      "id": "IT-CH-000099",
+      "source_type": "Network website (Fonte di Vita)",
+      "data_confidence": "Low",
+      "notes": "The Fonte di Vita network (Livorno, Campi Bisenzio, Valdinievole) does not list a La Spezia location, so this church does not appear to belong to that network despite the similar name. No own website found."
+    },
+    {
+      "id": "IT-CH-000285",
+      "remove": true,
+      "remove_reason": "Duplicate of IT-CH-000511 (Chiesa Cristiana Evangelica Internazionale 'Gesu Luce per le nazioni', same address Via Tertulliano 70, Milano). Phone +39 327 903 1317 from this record could be added to IT-CH-000511 as a second number."
+    },
+    {
+      "id": "IT-CH-000511",
+      "source_type": "CRM cross-check",
+      "data_confidence": "Low",
+      "notes": "Absorbs duplicate IT-CH-000285 (same name stem and address, Via Tertulliano 70); that record had phone +39 327 903 1317. Name also matches IT-CH-000033 'Chiesa Gesu Luce per Le Nazioni' in Brugherio - possibly a sister congregation, not confirmed."
+    },
+    {
+      "id": "IT-CH-000049",
+      "source_type": "CRM cross-check",
+      "data_confidence": "Low",
+      "notes": "Shares phone +39 030 318797 with IT-CH-000446 (Curno) and IT-CH-000447 (Paderno Franciacorta), all 'Christ Peace and Love'. Gussago (Via Mandolossa 201) and Paderno Franciacorta are neighbouring towns, so this may be an old address of IT-CH-000447; not confirmed, kept."
+    },
+    {
+      "id": "IT-CH-000047",
+      "source_type": "CRM cross-check",
+      "data_confidence": "Low",
+      "notes": "Same address (Via Indipendenza 27, Brescia) as IT-CH-000535 Chiesa Missionaria Internazionale di Gesu Cristo (27/a). Could be the same congregation under a generic name or a shared hall; kept pending verification."
+    },
+    {
+      "id": "IT-CH-000014",
+      "source_type": "CRM cross-check",
+      "data_confidence": "Low",
+      "notes": "Same address (Via Privata Luigi Cirenei 10, Milano) as IT-CH-000013 Chiesa Evangelica La Famiglia di Dio. Probably a shared building with different congregations (Avivamento is a Brazilian-style name); not confirmed."
+    },
+    {
+      "id": "IT-CH-000020",
+      "source_type": "CRM cross-check",
+      "data_confidence": "Low",
+      "notes": "Same address (Via Luigi Dottesio 15, Milano) as IT-CH-000003 Centro Cristiano Evangelico; Korean congregation likely renting space there. Different phones, kept as separate."
+    },
+    {
+      "id": "IT-CH-000435",
+      "source_type": "CRM cross-check",
+      "data_confidence": "Low",
+      "notes": "Same address (Via Alessandro Fleming 8, Milano) as IT-CH-000005 Chiesa Cristiana Evangelica Semplicemente Amore. Possibly a shared building; different phones, kept as separate."
+    },
+    {
+      "id": "IT-CH-000498",
+      "source_type": "CRM cross-check",
+      "data_confidence": "Low",
+      "notes": "Address Via Socrate 71/3, Milano is the same building as IT-CH-000006 Shalom Gospel Church (Via Socrate 71). Possibly a shared hall; kept as separate."
+    },
+    {
+      "id": "IT-CH-000433",
+      "source_type": "CRM cross-check",
+      "data_confidence": "Low",
+      "notes": "Same address (Via Camillo Ugoni 20, Milano) as IT-CH-000008 Milano Grace Church. Possibly a shared hall; different phones, kept as separate."
+    },
+    {
+      "id": "IT-CH-000055",
+      "source_type": "CRM cross-check",
+      "data_confidence": "Low",
+      "notes": "Name 'Dio e Fedele' also used by IT-CH-000054 in nearby Scanzorosciate; may be the same church at an old/new address. The word 'Apostolica' could indicate Chiesa Apostolica in Italia, which would be an exclusion - not confirmed, kept."
+    },
+    {
+      "id": "IT-CH-000556",
+      "source_type": "Network website (UPCI Italia)",
+      "data_confidence": "Low",
+      "notes": "UPCI Italia (national office Verona, info email and phone on its site) reports 58 churches and preaching points; its church map is JavaScript-only and could not be read, so this church and IT-CH-000560 were not confirmed there."
+    }
+  ]
+}

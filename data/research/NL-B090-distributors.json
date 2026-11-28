@@ -1,0 +1,72 @@
+{
+  "batch": {
+    "batch_id": "NL-B090",
+    "country": "NL",
+    "region": null,
+    "city_area": null,
+    "denomination_network": "Distributors (communion supplies)",
+    "source_names": [
+      "Company websites and online shop catalogues",
+      "Web search"
+    ],
+    "keywords": [
+      "avondmaalsbekertjes",
+      "voorgevulde avondmaalsbekertjes",
+      "communion cups"
+    ],
+    "research_date": "2026-11-28",
+    "records_identified": 2,
+    "duplicates_removed": 0,
+    "organisations_excluded": 0,
+    "research_phase": "A - Mass Discovery",
+    "research_status": "Partially Completed",
+    "remaining_research": "3:16 Europe communion product pages and Ichthus Boekhandel blocked automated access; other NL church suppliers not found",
+    "next_action": "Contact-enrich and qualify distributors; confirm wholesale terms and pre-filled brands by phone/email (by client)",
+    "notes": "Distributors only. Phones converted to international format."
+  },
+  "churches": [],
+  "networks": [],
+  "distributors": [
+    {
+      "company_name": "3:16 Europe Distributors",
+      "country": "NL",
+      "region": null,
+      "city": null,
+      "business_type": "Importer",
+      "markets_served": "Christian bookstores and consumers across Europe and worldwide; site in English, German, Dutch, French",
+      "website": "https://www.316europe.com",
+      "general_email": "info@316europe.com",
+      "sales_email": null,
+      "phone": "+31 26 311 3700",
+      "existing_communion_products": "Communion category including pre-filled communion cups (wafer + juice, box of 250) and 1000 communion cups with etched cross (seen as product titles in search results; product pages rate-limited)",
+      "brands_distributed": null,
+      "wholesale": "Yes",
+      "retail": "Yes",
+      "ecommerce": "Yes",
+      "import_capability": "Yes",
+      "data_confidence": "Medium",
+      "notes": "Pan-European Christian wholesale distributor shipping from Europe and the US; wholesale registration forms (English/German), bulk order form and stock file. Strong reseller-channel partner candidate. Address not shown on homepage. Brand of the pre-filled cups not confirmed."
+    },
+    {
+      "company_name": "Ichthus Boekhandel",
+      "country": "NL",
+      "region": null,
+      "city": null,
+      "business_type": "Retailer",
+      "markets_served": "Netherlands churches",
+      "website": "https://www.ichthusboekhandel.nl",
+      "general_email": null,
+      "sales_email": null,
+      "phone": null,
+      "existing_communion_products": "Communion with small cups ('avondmaal met kleine bekertjes') product page; exact products not verified",
+      "brands_distributed": null,
+      "wholesale": "Unknown",
+      "retail": "Yes",
+      "ecommerce": "Yes",
+      "import_capability": "Unknown",
+      "data_confidence": "Low",
+      "notes": "Christian bookshop. The domains avondmaalsbekertjes.nl, avondmaalbekertjes.nl, avondmaalsbeker.nl and avondmaalset.nl all redirect to its communion-cups page, so it actively markets individual communion cups in NL. Site blocks automated access; products, contacts and whether it sells pre-filled cups need manual check."
+    }
+  ],
+  "excluded": []
+}

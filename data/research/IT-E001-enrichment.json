@@ -1,0 +1,40 @@
+{
+  "batch": {
+    "batch_id": "IT-E001",
+    "country": "IT",
+    "region": null,
+    "city_area": null,
+    "denomination_network": "Enrichment part 1 (IT-CH-000001..000141)",
+    "source_names": [
+      "Web search",
+      "VIVE Church official website"
+    ],
+    "keywords": [
+      "chiesa evangelica",
+      "Santa Cena",
+      "comunione"
+    ],
+    "research_date": "2026-11-28",
+    "records_identified": 0,
+    "duplicates_removed": 0,
+    "organisations_excluded": 0,
+    "research_phase": "C - Commercial Qualification",
+    "research_status": "Partially Completed",
+    "remaining_research": "Not researched (web search budget exhausted after 5 queries, all with no relevant results): IT-CH-000001, IT-CH-000003, IT-CH-000004, IT-CH-000005, IT-CH-000006, IT-CH-000007, IT-CH-000008, IT-CH-000009, IT-CH-000011, IT-CH-000012, IT-CH-000013, IT-CH-000014, IT-CH-000015, IT-CH-000016, IT-CH-000017, IT-CH-000018, IT-CH-000019, IT-CH-000020, IT-CH-000021, IT-CH-000022, IT-CH-000023, IT-CH-000025, IT-CH-000026, IT-CH-000027, IT-CH-000028, IT-CH-000029, IT-CH-000030, IT-CH-000031, IT-CH-000032, IT-CH-000033, IT-CH-000034, IT-CH-000035, IT-CH-000036, IT-CH-000037, IT-CH-000038, IT-CH-000039, IT-CH-000040, IT-CH-000041, IT-CH-000042, IT-CH-000043, IT-CH-000044, IT-CH-000045, IT-CH-000046, IT-CH-000047, IT-CH-000048, IT-CH-000049, IT-CH-000050, IT-CH-000051, IT-CH-000052, IT-CH-000053, IT-CH-000054, IT-CH-000055, IT-CH-000056, IT-CH-000057, IT-CH-000058, IT-CH-000060, IT-CH-000061, IT-CH-000062, IT-CH-000063, IT-CH-000064, IT-CH-000065, IT-CH-000066, IT-CH-000067, IT-CH-000068, IT-CH-000069, IT-CH-000070, IT-CH-000071, IT-CH-000072, IT-CH-000073, IT-CH-000074, IT-CH-000075, IT-CH-000076, IT-CH-000077, IT-CH-000078, IT-CH-000079, IT-CH-000080, IT-CH-000081, IT-CH-000082, IT-CH-000083, IT-CH-000084, IT-CH-000085, IT-CH-000086, IT-CH-000087, IT-CH-000088, IT-CH-000089, IT-CH-000090, IT-CH-000091, IT-CH-000092, IT-CH-000093, IT-CH-000094, IT-CH-000095, IT-CH-000096, IT-CH-000097, IT-CH-000098, IT-CH-000099, IT-CH-000100, IT-CH-000101, IT-CH-000102, IT-CH-000103, IT-CH-000104, IT-CH-000105, IT-CH-000106, IT-CH-000107, IT-CH-000108, IT-CH-000109, IT-CH-000110, IT-CH-000111, IT-CH-000112, IT-CH-000113, IT-CH-000114, IT-CH-000115, IT-CH-000116, IT-CH-000117, IT-CH-000118, IT-CH-000119, IT-CH-000120, IT-CH-000121, IT-CH-000122, IT-CH-000123, IT-CH-000124, IT-CH-000125, IT-CH-000126, IT-CH-000127, IT-CH-000128, IT-CH-000129, IT-CH-000130, IT-CH-000131, IT-CH-000132, IT-CH-000133, IT-CH-000134, IT-CH-000135, IT-CH-000136, IT-CH-000137, IT-CH-000138, IT-CH-000139, IT-CH-000140, IT-CH-000141. Queries attempted without useful results for IT-CH-000001, 000004, 000005, 000008, 000009.",
+    "next_action": "Re-run enrichment for the remaining Church IDs once web search budget is available.",
+    "notes": "Session web search limit (shared across agents) was reached almost immediately; only VIVE Church Milano (IT-CH-000024) was checked via its own website. No style, communion or removal judgements could be made for other records."
+  },
+  "churches": [],
+  "networks": [],
+  "distributors": [],
+  "excluded": [],
+  "updates": [
+    {
+      "id": "IT-CH-000024",
+      "leadership_contact": "Pastor Luca Lettieri and Pastor Alice Ferretto (Campus Pastors, VIVE Church Milano)",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "notes": "Official site lists Via Milanese 10, 20099 Sesto San Giovanni (Centro Sarca); services Sunday 10:30 and 12:30, 90 minutes, described as bold worship, biblical teaching, ministry and prayer. No communion info, email or phone on the location page."
+    }
+  ]
+}
