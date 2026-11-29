@@ -1153,13 +1153,23 @@ def build():
         ws.sheet_view.zoomScale = 90
     os.makedirs(OUT_DIR, exist_ok=True)
     os.makedirs(os.path.join(OUT_DIR, "versions"), exist_ok=True)
-    wb.save(OUT_FILE)
-    shutil.copy(OUT_FILE, os.path.join(OUT_DIR, "versions", f"CRM_{datetime.now():%Y%m%d_%H%M%S}.xlsx"))
+    version_file = os.path.join(OUT_DIR, "versions", f"CRM_{datetime.now():%Y%m%d_%H%M%S}.xlsx")
+    main_saved = True
+    try:
+        wb.save(OUT_FILE)
+        shutil.copy(OUT_FILE, version_file)
+    except PermissionError:
+        # the CRM is open in Excel: never touch it; save this build as a dated copy instead
+        main_saved = False
+        wb.save(version_file)
+        print(f"WARNING: the CRM is open in Excel, so it was not overwritten. This build was saved as {version_file}. "
+              f"Close Excel and run the build again to update the main file.")
 
     with open(REGISTRY, "w", encoding="utf-8") as f:
         json.dump(reg, f, ensure_ascii=False, indent=1)
-    with open(SNAPSHOT, "w", encoding="utf-8") as f:
-        json.dump(GEN, f, ensure_ascii=False)
+    if main_saved:  # the snapshot must always describe what is in the main file (owner-edit detection)
+        with open(SNAPSHOT, "w", encoding="utf-8") as f:
+            json.dump(GEN, f, ensure_ascii=False)
     # export of current records, used to brief enrichment research
     os.makedirs(os.path.join(DATA, "exports"), exist_ok=True)
     with open(os.path.join(DATA, "exports", "churches.csv"), "w", newline="", encoding="utf-8-sig") as f:
