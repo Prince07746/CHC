@@ -1,0 +1,59 @@
+{
+ "batch": {
+  "batch_id": "UY-B090",
+  "country": "UY",
+  "region": null,
+  "city_area": null,
+  "denomination_network": null,
+  "source_names": [
+   "Web search",
+   "Retailer websites (product pages)",
+   "Search-result snippets for Mercado Libre stores"
+  ],
+  "keywords": [
+   "copas de comunión prellenadas",
+   "santa cena desechable con jugo y pan",
+   "kit santa cena",
+   "copitas para santa cena",
+   "charola de comunión",
+   "bandeja santa cena",
+   "pan sin levadura santa cena"
+  ],
+  "research_date": "2026-11-28",
+  "records_identified": 1,
+  "duplicates_removed": 0,
+  "organisations_excluded": 0,
+  "research_phase": "A - Mass Discovery",
+  "research_status": "Partially Completed",
+  "remaining_research": "Mercado Libre sellers (blocked to automated access); Christian bookshop chains not indexed by web search; communion bread suppliers; importers of Fellowship Cup / Celebration Cup.",
+  "next_action": "Manually check Mercado Libre Uruguay for communion-cup sellers and contact top Christian bookshops about stocking pre-filled cups.",
+  "notes": "No Uruguayan seller of communion cups, trays or bread found. eBay Uruguay shows imported trays/discs (UYU 665-1,600)."
+ },
+ "churches": [],
+ "networks": [],
+ "distributors": [
+  {
+   "company_name": "CLC Uruguay (Centro de Literatura Cristiana)",
+   "country": "UY",
+   "region": "Montevideo",
+   "city": "Montevideo",
+   "business_type": "Potential Partner",
+   "markets_served": [
+    "UY"
+   ],
+   "website": "https://www.clcuruguay.com",
+   "general_email": null,
+   "sales_email": null,
+   "phone": "+598 2908 0016",
+   "existing_communion_products": null,
+   "brands_distributed": null,
+   "wholesale": "Unknown",
+   "retail": "Yes",
+   "ecommerce": "Yes",
+   "import_capability": "Unknown",
+   "data_confidence": "High",
+   "notes": "Main Christian bookshop in Uruguay: Casa Central at Avenida Uruguay 1424, Montevideo, plus web store. WhatsApp +598 91 744 081. Site search for 'santa cena', 'comunión' and 'copas' found no communion cups, trays or bread (only a 'Cena del Señor' pamphlet at UYU 225) - a gap in the Uruguayan market and a natural partner prospect."
+  }
+ ],
+ "excluded": []
+}

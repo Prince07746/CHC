@@ -1,0 +1,61 @@
+{
+ "batch": {
+  "batch_id": "MX-B090",
+  "country": "MX",
+  "region": null,
+  "city_area": null,
+  "denomination_network": null,
+  "source_names": [
+   "Web search",
+   "Retailer websites (product pages)",
+   "Search-result snippets for Mercado Libre stores"
+  ],
+  "keywords": [
+   "copas de comunión prellenadas",
+   "santa cena desechable con jugo y pan",
+   "kit santa cena",
+   "copitas para santa cena",
+   "charola de comunión",
+   "bandeja santa cena",
+   "pan sin levadura santa cena"
+  ],
+  "research_date": "2026-11-28",
+  "records_identified": 1,
+  "duplicates_removed": 0,
+  "organisations_excluded": 0,
+  "research_phase": "A - Mass Discovery",
+  "research_status": "Partially Completed",
+  "remaining_research": "Mercado Libre sellers (blocked to automated access); Christian bookshop chains not indexed by web search; communion bread suppliers; importers of Fellowship Cup / Celebration Cup.",
+  "next_action": "Manually check Mercado Libre Mexico for communion-cup sellers and contact top Christian bookshops about stocking pre-filled cups.",
+  "notes": "Only one Mexican seller confirmed. Search results were dominated by US sellers (Pura Vida Books, Fuente de Vida, Lifeway, Claramente - all US, excluded) and Mercado Libre listings (Mercado Libre blocks fetching). Snippets showed MX listings for 100 communion cups at MXN 180, 1,000 small cups at MXN 665 and a stainless tray + cup disc at MXN 1,899, but seller names were not visible."
+ },
+ "churches": [],
+ "networks": [],
+ "distributors": [
+  {
+   "company_name": "La Copa de Celebración (Celebration Cup México)",
+   "country": "MX",
+   "region": null,
+   "city": null,
+   "business_type": "Potential Partner",
+   "markets_served": [
+    "MX"
+   ],
+   "website": "https://celebrationcup.mx",
+   "general_email": null,
+   "sales_email": null,
+   "phone": null,
+   "existing_communion_products": "Pre-filled communion cups (juice + wafer) in packs of 100, 250 and 500, plus a '30-day' pack option; samples offered",
+   "brands_distributed": [
+    "Celebration Cup"
+   ],
+   "wholesale": "Yes",
+   "retail": "Unknown",
+   "ecommerce": "Yes",
+   "import_capability": "Unknown",
+   "data_confidence": "Low",
+   "notes": "PRE-FILLED SELLER / direct competitor. Mexican site of Celebration Cup, which calls itself the world's first pre-filled communion cup. Details come from a search-result snippet: the site has an invalid SSL certificate and could not be fetched, so prices, address and contacts were not seen. Says wholesale ('al por mayor') and samples are available."
+  }
+ ],
+ "excluded": []
+}

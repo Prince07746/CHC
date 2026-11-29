@@ -1,4 +1,7 @@
 ﻿Batch,Kind,Name,City,Reason
+AR-B001,Researcher exclusion,IGLESIA DE DIOS (7º DIA),Obera,"Sabbatarian ""Iglesia de Dios"" body (Seventh-day type, Adventist-like); not the Pentecostal Church of God. Whole network excluded."
+AR-B001,Researcher exclusion,IGLESIA DE DIOS (QUE GUARDA LOS 10 MANDAMIENTOS Y CREE EN JESUCRISTO),Obera,"Sabbatarian ""Iglesia de Dios"" body (Seventh-day type, Adventist-like); not the Pentecostal Church of God. Whole network excluded."
+AR-B001,Researcher exclusion,Iglesia Catedral de la Fe Viva de las Bendiciones de Dios,Concordia,"Only registry match for ""Catedral de la Fe""; cannot confirm it is the Buenos Aires Catedral de la Fe network, so not added."
 AT-B002,Researcher exclusion,Baptistengemeinde Bad Ischl,Bad Ischl,"Baptist union (BBGÖ) congregation, treated as traditional Baptist per brief §7; no contemporary branding seen in the directory listing."
 AT-B002,Researcher exclusion,Baptistengemeinde Freikirche Böheimkirchen,Böheimkirchen,"Baptist union (BBGÖ) congregation, treated as traditional Baptist per brief §7; no contemporary branding seen in the directory listing."
 AT-B002,Researcher exclusion,Baptistengemeinde Gloria Dei Gleisdorf,Gleisdorf,"Baptist union (BBGÖ) congregation, treated as traditional Baptist per brief §7; no contemporary branding seen in the directory listing."
@@ -27,6 +30,34 @@ AT-B002,Researcher exclusion,Baptistengemeinde Wien – Iglesia Cristiana Latina
 AT-B002,Researcher exclusion,Baptistengemeinde Wien – Beheimgasse,Wien,"Baptist union (BBGÖ) congregation, treated as traditional Baptist per brief §7; no contemporary branding seen in the directory listing."
 AT-B002,Researcher exclusion,Baptistengemeinde Wien-Mollardgasse,Wien,"Baptist union (BBGÖ) congregation, treated as traditional Baptist per brief §7; no contemporary branding seen in the directory listing."
 AT-B002,Researcher exclusion,Bruderhof Gemeinde Österreich,Furth,Bruderhof (communal Anabaptist community); communion practice not compatible.
+AU-B001,Researcher exclusion,Mooroolbark Neighbourhood Church - Former,Mooroolbark,"Closed, relocated or former church property (per Churches Australia directory)"
+AU-B001,Researcher exclusion,Vision Community Church - Former,Toowoomba City,"Closed, relocated or former church property (per Churches Australia directory)"
+AU-B001,Researcher exclusion,Roma Assemblies of God Church - Former,Roma,"Closed, relocated or former church property (per Churches Australia directory)"
+AU-B001,Researcher exclusion,Life Christian Church - Former,Roma,"Closed, relocated or former church property (per Churches Australia directory)"
+AU-B001,Researcher exclusion,Dalby Christian Fellowship - Former,Dalby,"Closed, relocated or former church property (per Churches Australia directory)"
+AU-B001,Researcher exclusion,"Adams Street, Deagon Church - Former",Deagon,"Closed, relocated or former church property (per Churches Australia directory)"
+AU-B001,Researcher exclusion,Gateway Christian Life Centre - Former,Swansea,"Closed, relocated or former church property (per Churches Australia directory)"
+AU-B001,Researcher exclusion,Molong Community Church - Former,Molong,"Closed, relocated or former church property (per Churches Australia directory)"
+AU-B001,Researcher exclusion,Hepburn Springs Christian Church - Former,Hepburn Springs,"Closed, relocated or former church property (per Churches Australia directory)"
+AU-B001,Researcher exclusion,The Church in the Gap - Former,Keperra,"Closed, relocated or former church property (per Churches Australia directory)"
+AU-B001,Researcher exclusion,"Southern Hills Church, Korumburra - Former",Korumburra,"Closed, relocated or former church property (per Churches Australia directory)"
+AU-B001,Researcher exclusion,"Pacific Parade, Manly Church  - Former",Manly,"Closed, relocated or former church property (per Churches Australia directory)"
+AU-B001,Researcher exclusion,Assembly Church - Former,Regents Park,"Closed, relocated or former church property (per Churches Australia directory)"
+AU-B001,Researcher exclusion,C3 Church Central City - Former,Camperdown,Closed or former church (per Churches Australia directory)
+AU-B002,Researcher exclusion,Christian Revival Crusade - Former,Pinnaroo,Closed / former CRC church (third-party directory)
+AU-B002,Researcher exclusion,Apostolic Church of Australia - Former (two entries),Wynnum,Closed / former church buildings (third-party directory)
+AU-B003,Church,Jehovah Jireh Assemblies of God Incorporated,Tarneit,Mandatory exclusion rule matched: 'jehovah'
+AU-B003,Researcher exclusion,St Marys Reformed Church (Hope Christian Community Church),St Marys,"Reformed church (historic Protestant, traditional liturgy) - excluded per brief section 7"
+AU-B003,Researcher exclusion,Cafe Care,,"Churches of Christ VIC/TAS affiliated agency or ministry, not a local church"
+AU-B003,Researcher exclusion,Foothills Community Care,,"Churches of Christ VIC/TAS affiliated agency or ministry, not a local church"
+AU-B003,Researcher exclusion,Friends of Dismas Church,,"Churches of Christ VIC/TAS affiliated agency or ministry, not a local church"
+AU-B003,Researcher exclusion,Rite Mentoring Inc (previously Ignite),,"Churches of Christ VIC/TAS affiliated agency or ministry, not a local church"
+AU-B003,Researcher exclusion,St Kilda Gatehouse,,"Churches of Christ VIC/TAS affiliated agency or ministry, not a local church"
+AU-B003,Researcher exclusion,Urban Neighbours of Hope (UNOH),,"Churches of Christ VIC/TAS affiliated agency or ministry, not a local church"
+AU-B003,Researcher exclusion,"Veta Youth (Veta Morphus, Veta Together, Veta Neo)",,"Churches of Christ VIC/TAS affiliated agency or ministry, not a local church"
+AU-B003,Researcher exclusion,Life Ministry Centre,,"Churches of Christ VIC/TAS affiliated agency or ministry, not a local church"
+AU-B003,Researcher exclusion,FRESH Theatre for Social Change,,"Churches of Christ VIC/TAS affiliated agency or ministry, not a local church"
+AU-B003,Researcher exclusion,Cornerstone Community,,"Churches of Christ VIC/TAS affiliated agency or ministry, not a local church"
 BE-B001,Researcher exclusion,Adventkerk,Anvers,Adventist church (excluded per brief)
 BE-B001,Researcher exclusion,Eglise adventiste,Braine-l'Alleud,Adventist church (excluded per brief)
 BE-B001,Researcher exclusion,Adventkerk,Bruges,Adventist church (excluded per brief)
@@ -59,6 +90,33 @@ BE-B001,Researcher exclusion,Adventkerk,Anzegem,Adventist church (excluded per b
 BE-B001,Researcher exclusion,Eglise adventiste francophone Africaine,Bruxelles,Adventist church (excluded per brief)
 BE-B001,Researcher exclusion,Eglise adventiste roumaine Laeken,Laeken,Adventist church (excluded per brief)
 BE-B001,Researcher exclusion,Eglise adventiste roumaine Harmony,Woluwe-Saint-Lambert,Adventist church (excluded per brief)
+BR-B002,Network,Comoespo (Convenção dos Ministros Ortodoxos das Assembleias de Deus do Estado de São Paulo e Outros) (COMOESPO-53),São Paulo,Mandatory exclusion rule matched: 'ortodox'
+BR-B002,Researcher exclusion,CIEADEP campo: ARGENTINA – BUENOS AIRES,,"Campo of the Paraná convention located outside Brazil, or a placeholder entry; out of scope for this BR batch (US churches are excluded)."
+BR-B002,Researcher exclusion,CIEADEP campo: ARGENTINA – POSADAS – MISSIONES,,"Campo of the Paraná convention located outside Brazil, or a placeholder entry; out of scope for this BR batch (US churches are excluded)."
+BR-B002,Researcher exclusion,CIEADEP campo: ASSEMBLEIA DE DEUS – USA –,,"Campo of the Paraná convention located outside Brazil, or a placeholder entry; out of scope for this BR batch (US churches are excluded)."
+BR-B002,Researcher exclusion,CIEADEP campo: ASSEMBLÉIA DE DEUS BRASIL PORTUGAL,,"Campo of the Paraná convention located outside Brazil, or a placeholder entry; out of scope for this BR batch (US churches are excluded)."
+BR-B002,Researcher exclusion,CIEADEP campo: ASSEMBLÉIA DE DEUS EM HAIBARA-JAPÃO,,"Campo of the Paraná convention located outside Brazil, or a placeholder entry; out of scope for this BR batch (US churches are excluded)."
+BR-B002,Researcher exclusion,CIEADEP campo: ASSEMBLEIA DE DEUS EM KOGA- JAPÃO,,"Campo of the Paraná convention located outside Brazil, or a placeholder entry; out of scope for this BR batch (US churches are excluded)."
+BR-B002,Researcher exclusion,CIEADEP campo: ASSEMBLEIA DE DEUS MARLBORUGH,,"Campo of the Paraná convention located outside Brazil, or a placeholder entry; out of scope for this BR batch (US churches are excluded)."
+BR-B002,Researcher exclusion,CIEADEP campo: ASSEMBLEIA DE DEUS MINISTÉRIO RESGATE – JAPÃO,,"Campo of the Paraná convention located outside Brazil, or a placeholder entry; out of scope for this BR batch (US churches are excluded)."
+BR-B002,Researcher exclusion,CIEADEP campo: ASSEMBLEIA DE DEUS MISIONEIRA NA ESPANHA,,"Campo of the Paraná convention located outside Brazil, or a placeholder entry; out of scope for this BR batch (US churches are excluded)."
+BR-B002,Researcher exclusion,CIEADEP campo: ASSEMBLEIA DE DEUS NOVA ALIANÇA – JOHANNESBURG,,"Campo of the Paraná convention located outside Brazil, or a placeholder entry; out of scope for this BR batch (US churches are excluded)."
+BR-B002,Researcher exclusion,CIEADEP campo: ASSEMBLY OF GOD IN LONDON,,"Campo of the Paraná convention located outside Brazil, or a placeholder entry; out of scope for this BR batch (US churches are excluded)."
+BR-B002,Researcher exclusion,CIEADEP campo: ASSEMBLY OF GOD SHEKINAH,,"Campo of the Paraná convention located outside Brazil, or a placeholder entry; out of scope for this BR batch (US churches are excluded)."
+BR-B002,Researcher exclusion,CIEADEP campo: BETHEL ASSEMBLY OF GOD CHURCH,,"Campo of the Paraná convention located outside Brazil, or a placeholder entry; out of scope for this BR batch (US churches are excluded)."
+BR-B002,Researcher exclusion,CIEADEP campo: BRAZILIAN CHURCH ASSEMBLY OF GOD IN WORCESTER,,"Campo of the Paraná convention located outside Brazil, or a placeholder entry; out of scope for this BR batch (US churches are excluded)."
+BR-B002,Researcher exclusion,CIEADEP campo: EVANGELICAL CHURCH ASSEMBLY OF GOD,,"Campo of the Paraná convention located outside Brazil, or a placeholder entry; out of scope for this BR batch (US churches are excluded)."
+BR-B002,Researcher exclusion,CIEADEP campo: FIRST EMMNUEL ASSEMBLY OF GOD,,"Campo of the Paraná convention located outside Brazil, or a placeholder entry; out of scope for this BR batch (US churches are excluded)."
+BR-B002,Researcher exclusion,CIEADEP campo: GLOBAL GOSPEL OUTREACH CHURCH,,"Campo of the Paraná convention located outside Brazil, or a placeholder entry; out of scope for this BR batch (US churches are excluded)."
+BR-B002,Researcher exclusion,CIEADEP campo: IEAD- RESGATE MINISTRIES CHURCH,,"Campo of the Paraná convention located outside Brazil, or a placeholder entry; out of scope for this BR batch (US churches are excluded)."
+BR-B002,Researcher exclusion,CIEADEP campo: NOVA VIDA CHURCH ASSEMBLEIA DE DEUS,,"Campo of the Paraná convention located outside Brazil, or a placeholder entry; out of scope for this BR batch (US churches are excluded)."
+BR-B002,Researcher exclusion,CIEADEP campo: SEM CADASTRO,,"Campo of the Paraná convention located outside Brazil, or a placeholder entry; out of scope for this BR batch (US churches are excluded)."
+BR-B002,Researcher exclusion,CIEADEP campo: WORSHIPERS OF THE KING MINISTRIES ASSEMBLY OF GOD,,"Campo of the Paraná convention located outside Brazil, or a placeholder entry; out of scope for this BR batch (US churches are excluded)."
+BR-B002,Researcher exclusion,Congregação Cristã no Brasil (network-level),,"Excluded by task instruction as a closed, traditional community. Network-level note; no individual churches were collected. Note for later: a 2020 CCB procedures manual for Santa Ceia (pandemic period) describes individual cups served from 24-cavity trays and thrown away after use."
+BR-B002,Researcher exclusion,Igreja Universal do Reino de Deus (network-level),,Out of scope for this batch; covered in another phase.
+BR-B004,Researcher exclusion,Igreja Universal do Reino de Maomé (OSM entry),,Vandalised/joke name in OpenStreetMap; not a real church record.
+BR-B004,Researcher exclusion,Igreja Universal do Poder de Deus / Igreja Universal Apóstolo do Senhor Santas Missões,,Not IURD; unrelated small churches with 'Universal' in the name - not classified.
+BR-B004,Researcher exclusion,"Other 'Cristo Vive', 'Monte Sião', 'Sal da Terra', 'Igreja Batista Central' entries in OpenStreetMap",,Names too generic to tie to the target network; not added.
 CH-B001,Researcher exclusion,Centro Cristiano Luino,Luino (Italy),SPM-listed congregation located in Italy; Italy is covered by separate research
 CH-B001,Researcher exclusion,SoA Thurgau,Frauenfeld,"Social work foundation of the GvC movement, not a church"
 CH-B001,Researcher exclusion,Quellenhof-Stiftung,Winterthur,"Social work foundation of the GvC movement, not a church"
@@ -66,6 +124,55 @@ CH-B001,Researcher exclusion,"Viva Kirche Schweiz (Chrischona, 93 churches)",,"P
 CH-B001,Researcher exclusion,Freikirche der Siebenten-Tags-Adventisten,,Adventist (excluded by brief)
 CH-B001,Researcher exclusion,Bund Schweizer Baptistengemeinden,,Traditional Baptist union (excluded by brief)
 CH-B001,Researcher exclusion,Evangelisch-methodistische Kirche (EMK),,"Methodist (historic Protestant, excluded by brief)"
+CO-B001,Researcher exclusion,Iglesia Santa Rita Católica Romana,Facatativá,Catholic church/parish or Catholic foundation
+CO-B001,Researcher exclusion,Iglesia Anglicana de Facatativá - Colegio García Lorenzo,Facatativá,Anglican church (historic liturgical)
+CO-B001,Researcher exclusion,Catedral nuestra señora del rosario,Facatativá,Catholic church/parish or Catholic foundation
+CO-B001,Researcher exclusion,Parroquia San Pablo,Facatativá,Catholic church/parish or Catholic foundation
+CO-B001,Researcher exclusion,Parroquia Jesús de Nazareth,Facatativá,Catholic church/parish or Catholic foundation
+CO-B001,Researcher exclusion,Parroquia Nuestra Señora del Carmen,Facatativá,Catholic church/parish or Catholic foundation
+CO-B001,Researcher exclusion,Iglesia Bautista del Sur,Facatativá,Traditional Baptist church
+CO-B001,Researcher exclusion,Parroquia Santa beatriz de Silva,Facatativá,Catholic church/parish or Catholic foundation
+CO-B001,Researcher exclusion,Iglesia congregación mita,Facatativá,"Congregacion Mita (non-trinitarian sect, outside evangelical scope)"
+CO-B001,Researcher exclusion,Parroquia San José obrero,Facatativá,Catholic church/parish or Catholic foundation
+CO-B001,Researcher exclusion,Parroquia San Pedro Claver,Facatativá,Catholic church/parish or Catholic foundation
+CO-B001,Researcher exclusion,Iglesia adventista del séptimo día,Facatativá,Seventh-day Adventist
+CO-B001,Researcher exclusion,Iglesia adventista del séptimo día faca central,Facatativá,Seventh-day Adventist
+CO-B001,Researcher exclusion,Salón del reino de los testigos de Jehová,Facatativá,Jehovah's Witnesses
+CO-B001,Researcher exclusion,Salón del Reino de los testigos de Jehová,Facatativá,Jehovah's Witnesses
+CO-B001,Researcher exclusion,Sucursal de los testigos de Jehová BETEL,Facatativá,Jehovah's Witnesses
+CO-B001,Researcher exclusion,Iglesia del Dios vivo columna y apoyo de la verdad la luz del mundo,Pereira,"La Luz del Mundo (non-trinitarian restorationist church, outside evangelical scope)"
+CO-B001,Researcher exclusion,Iglesia de jesucristo de los santos de los ultimos dias,Pereira,LDS (Mormon)
+CO-B001,Researcher exclusion,Iglesia advnetista del ultimo dia,Pereira,Seventh-day Adventist
+CO-B001,Researcher exclusion,iglesia adventista del septimo dia,Pereira,Seventh-day Adventist
+CO-B001,Researcher exclusion,Iglesia adventista del septimo dia,Pereira,Seventh-day Adventist
+CO-B001,Researcher exclusion,Iglesia adventista del septimo dia,Pereira,Seventh-day Adventist
+CO-B001,Researcher exclusion,cruzada estudiantil y profsional de colombia,Pereira,"Campus ministry organisation, not a local church"
+CO-B001,Researcher exclusion,Iglesia de jesuscristo de los santos de los ultimos dias,Pereira,LDS (Mormon)
+CO-B001,Researcher exclusion,Iglesia de jesuscristo de los santos de los ultimos dias,Pereira,LDS (Mormon)
+CO-B001,Researcher exclusion,Iglesia adventista del septimo dia,Pereira,Seventh-day Adventist
+CO-B001,Researcher exclusion,Iglesia adventista del septimo dia,Pereira,Seventh-day Adventist
+CO-B001,Researcher exclusion,Fundación San Vicente Pereira,Pereira,Catholic church/parish or Catholic foundation
+CO-B001,Researcher exclusion,Servicio de Terapia para la Restauración Integral,Pereira,"Therapy service, not a church"
+CO-B001,Researcher exclusion,Bautista berea central,Pereira,Traditional Baptist church
+CO-B001,Researcher exclusion,Iglesia Catolica Anglicana,Pereira,Anglican church (historic liturgical)
+CO-B001,Researcher exclusion,La Divina Misericordia,Pereira,Catholic church/parish or Catholic foundation
+CO-B001,Researcher exclusion,PARROQUIA SANTA TERESITA DEL NIÑO JESUS,Yopal,Catholic church/parish or Catholic foundation
+CO-B001,Researcher exclusion,CAPILLA SAN MIGUEL ARCÁNGEL-EJÉRCITO,Yopal,Catholic church/parish or Catholic foundation
+CO-B001,Researcher exclusion,PARROQUIA NUESTRA SEÑORA DEL CARMEN,Yopal,Catholic church/parish or Catholic foundation
+CO-B001,Researcher exclusion,PARROQUIA NUESTRA SEÑORA DE LA CANDELARIA,Yopal,Catholic church/parish or Catholic foundation
+CO-B001,Researcher exclusion,PARROQUIA MARIA AUXILIADORA,Yopal,Catholic church/parish or Catholic foundation
+CO-B001,Researcher exclusion,PARROQUIA LA SAGRADA FAMILIA,Yopal,Catholic church/parish or Catholic foundation
+CO-B001,Researcher exclusion,PARROQUIA EL SAGRADO CORAZÓN DE JESÚS,Yopal,Catholic church/parish or Catholic foundation
+CO-B001,Researcher exclusion,PARROQUIA DEL DIVINO NIÑO,Yopal,Catholic church/parish or Catholic foundation
+CO-B001,Researcher exclusion,CATEDRAL SAN JOSE,Yopal,Catholic church/parish or Catholic foundation
+CO-B001,Researcher exclusion,SAN ANTONIO DE PAUDA,Yopal,Catholic church/parish or Catholic foundation
+CO-B001,Researcher exclusion,NUESTRA SEÑORA DE LA PEÑA,Yopal,Catholic church/parish or Catholic foundation
+CO-B001,Researcher exclusion,NUESTRA SEÑORA DEL MILAGRO,Yopal,Catholic church/parish or Catholic foundation
+CO-B001,Researcher exclusion,NTRA SRA DE LA SALUD-MORICHAL,Yopal,Catholic church/parish or Catholic foundation
+CO-B001,Researcher exclusion,NTRA SRA DE GUADALUPE-LA BENDICIÓN,Yopal,Catholic church/parish or Catholic foundation
+CO-B001,Researcher exclusion,IGLESIA CATOLICA ANGLICANA,Yopal,Anglican church (historic liturgical)
+CO-B001,Researcher exclusion,IGLESIA ADVENTISTA CENTRAL,Yopal,Seventh-day Adventist
+CO-B001,Researcher exclusion,IGLESIA ADVENTISTA EFESO,Yopal,Seventh-day Adventist
 DK-B001-frikirker,Researcher exclusion,Baptistkirken i Odense,Odense C,Baptistkirken i Danmark congregation (traditional Baptist per brief §7 unless a contemporary style is verified).
 DK-B001-frikirker,Researcher exclusion,Bethelkirken,Aalborg,Baptistkirken i Danmark congregation (traditional Baptist per brief §7 unless a contemporary style is verified).
 DK-B001-frikirker,Researcher exclusion,City Kirken Taastrup,Taastrup,Baptistkirken i Danmark congregation (traditional Baptist per brief §7 unless a contemporary style is verified).
@@ -909,6 +1016,222 @@ IT-E014,Researcher exclusion,Chiesa Cristiana Evangelica (Via Passalacqua 12),To
 LU-B001,Researcher exclusion,Les Témoins de Jéhovah Asbl,Luxembourg,Jehovah's Witnesses (excluded per brief)
 LU-B001,Researcher exclusion,Eglise de Jésus-Christ des Saints des Derniers Jours,Luxembourg,LDS (excluded per brief)
 LU-B001,Researcher exclusion,Anglican Church of Luxembourg,Luxembourg,"Anglican parish (historic Protestant, excluded per brief)"
+MX-B001,Researcher exclusion,IGLESIA BAUTISTA DE LA GRACIA AGS.,Aguascalientes,Traditional Baptist church (no contemporary style evidence) (Universo Cristiano directory)
+MX-B001,Researcher exclusion,IGLESIA CRISTIANA BAUTISTA CRISTO ES LA VERDAD,Aguascalientes,Traditional Baptist church (no contemporary style evidence) (Universo Cristiano directory)
+MX-B001,Researcher exclusion,IGLESIA DE LA GRACIA,Aguascalientes,Historic Protestant (Presbyterian/Reformed) (Universo Cristiano directory)
+MX-B001,Researcher exclusion,Iglesia Bautista Independiente,Aguascalientes,Traditional Baptist church (no contemporary style evidence) (Universo Cristiano directory)
+MX-B001,Researcher exclusion,Iglesia Bautista Independiente,Aguascalientes,Traditional Baptist church (no contemporary style evidence) (Universo Cristiano directory)
+MX-B001,Researcher exclusion,Iglesia Biblica Bautista Peniel,Aguascalientes,Traditional Baptist church (no contemporary style evidence) (Universo Cristiano directory)
+MX-B001,Researcher exclusion,BAUTISTA EBENEZER,Baja California,Traditional Baptist church (no contemporary style evidence) (Universo Cristiano directory)
+MX-B001,Researcher exclusion,BETANIA,Baja California,Traditional Baptist church (no contemporary style evidence) (Universo Cristiano directory)
+MX-B001,Researcher exclusion,Dios Es Amor,Baja California,Traditional Baptist church (no contemporary style evidence) (Universo Cristiano directory)
+MX-B001,Researcher exclusion,EL CALVARIO DE TIJUANA,Baja California,Traditional Baptist church (no contemporary style evidence) (Universo Cristiano directory)
+MX-B001,Researcher exclusion,IGLESIA BUENAS NUEVAS TIJUANA,Baja California,Traditional Baptist church (no contemporary style evidence) (Universo Cristiano directory)
+MX-B001,Researcher exclusion,Iglesia Bautista Fundamental Oración Sublime,Baja California,Traditional Baptist church (no contemporary style evidence) (Universo Cristiano directory)
+MX-B001,Researcher exclusion,Iglesia Bautista La Hermosa De Tecate,Baja California,Traditional Baptist church (no contemporary style evidence) (Universo Cristiano directory)
+MX-B001,Researcher exclusion,"Iglesia Bautista La Hermosa de Tecate, A. R.",Baja California,Traditional Baptist church (no contemporary style evidence) (Universo Cristiano directory)
+MX-B001,Researcher exclusion,Iglesia de la Colonia Benito Juarez,Baja California,Adventist / Sabbatarian church (Universo Cristiano directory)
+MX-B001,Researcher exclusion,iglesia bautista monte horeb,Baja California,Traditional Baptist church (no contemporary style evidence) (Universo Cristiano directory)
+MX-B001,Researcher exclusion,Casa de Oración,Baja California Sur,Traditional Baptist church (no contemporary style evidence) (Universo Cristiano directory)
+MX-B001,Researcher exclusion,Dunamis,Campeche,Traditional Baptist church (no contemporary style evidence) (Universo Cristiano directory)
+MX-B001,Researcher exclusion,Estrella De Belen,Campeche,Historic Protestant (Presbyterian/Reformed) (Universo Cristiano directory)
+MX-B001,Researcher exclusion,Iglesia Emanuel,Campeche,Historic Protestant (Presbyterian/Reformed) (Universo Cristiano directory)
+MX-B001,Researcher exclusion,Manantial De Vida,Campeche,Historic Protestant (Presbyterian/Reformed) (Universo Cristiano directory)
+MX-B001,Researcher exclusion,Monte De Los Olivos,Campeche,Historic Protestant (Presbyterian/Reformed) (Universo Cristiano directory)
+MX-B001,Researcher exclusion,Monte De Los Olivos,Campeche,Historic Protestant (Presbyterian/Reformed) (Universo Cristiano directory)
+MX-B001,Researcher exclusion,Templo Evangelio Presbiteriano Jerusalem,,Historic Protestant (Presbyterian/Reformed) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Presbiteriana Bethel,Tierra Blanca,Historic Protestant (Presbyterian/Reformed) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Presbiteriana Bethel,Tierra Blanca,Historic Protestant (Presbyterian/Reformed) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,La Iglesia De Jesucristo De Los Santos De Los Ultimos Días,Reynosa,LDS (Mormon) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Primera Iglesia Bautista De Queretaro,Queretaro,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Israel,Merida,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Nacional Presbiteriana Getsemani,Tuxtla Gutierrez,Historic Protestant (Presbyterian/Reformed) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,La Iglesia De Jesucristo De Los Santos De Los Ultimos Dias,Puerto Vallarta,LDS (Mormon) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Nacional Presbiteriana El Divino Redentor,Puebla,Historic Protestant (Presbyterian/Reformed) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Adventista 7 Dia Iglesia,Juchitan,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Adventista Iglesia,Mexicali,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Bautista -Primera Iglesia,,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Bautista Bethel-Iglesia,Mexicali,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Bautista Iglesias Virginia,Ciudad Valles,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,De Los Santos De Los Ultimos Dias En Mex Ar Iglesia De Je,Ciudad Lopez Mateos,LDS (Mormon) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,De Los Santos De Los Ultimos Dias En Mex Ar La Iglesia D,Rio Grande,LDS (Mormon) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,De Los Santos De Los Ultimos Dias En Mexico La Iglesia De Je,Durango,LDS (Mormon) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,De Los Santos De Los Ultimos Dias Iglesia De Jesuscristo,Acolman De Nezahualcoyotl,LDS (Mormon) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,De Los Santos De Los Ultimos Dias La Iglesia De Jesucristo,Ciudad De Huitzuco,LDS (Mormon) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,De Los Santos De Los Ultimos Dias La Iglesia De Jesucristo,Tierra Blanca Mpio Tierra Blanca,LDS (Mormon) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Del Calvario Iglesia Bautista,Tijuana,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Diocesis De Mexicali -Iglesias,San Felipe,Catholic church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Diocesis De Mexicali Iglesias,,Catholic church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Diocesis De Mexicali Iglesias,,Catholic church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Diocesis De Mexicali Iglesias,,Catholic church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Diocesis De Mexicali Iglesias,San Luis Rio Colorado,Catholic church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,El Divino Maestro Ar Iglesia Presbiteriana,,Historic Protestant (Presbyterian/Reformed) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,El Divino Maestro Ar Iglesia Presbiteriana,,Historic Protestant (Presbyterian/Reformed) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Advent Del Septimo Dia A R Secc Veracruzana Del Sur,,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista 7Mo Dia,,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista 7Mo Dia,,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista 7Mo Dia,Cardenas,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista 7Mo Dia,Villahermosa,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista 7Mo Dia Ar,Ciudad Victoria,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista 7Mo Dia Secccion Olmeca Ar,,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista 7Mo Dia Secccion Olmeca Ar,,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del 7 Dia,Puerto Vallarta,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del 7 Dia,,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del 7 Dia,Monterrey,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del 7 Dia,Ciudad Victoria,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del 7 Dia Ar,,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del 7 Dia Ar Seccion Del Istmo,Juchitan,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del 7Dia,Torreon,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del 7Dia,,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del 7Mo Dia,,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del 7Mo Dia,,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del 7Mo Dia,Coatzacoalcos,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del 7Mo Dia,Minatitlan,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del 7O Dias,Ciudad Juarez,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo,Ensenada,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo,Tijuana,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo,Tijuana,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo,,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo,,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo,,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo,,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo,,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia,Chihuahua,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia,Tuxtla Gutierrez,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia,,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia,,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia,,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia,Jiutepec,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia,Montemorelos,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia,Chetumal,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia,Culiacan,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia,Hermosillo,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia,Hermosillo,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia Ar,Pichucalco,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia Ar,San Cristobal De Las Casas,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia Ar,San Cristobal De Las Casas,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia Ar,Tapachula,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia Ar,Tapachula,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia Ar,,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia Ar,,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia Ar,,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia Ar,,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia Ar,Jiutepec,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia A R,Saltillo,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia A R,,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia A R,,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia A R,Montemorelos,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia A R,Oaxaca,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia A R,Oaxaca,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia A.R.,Tuxtla Gutierrez,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia Ar Asoc Del Mayab,,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia Ar Asoc Del Mayab,,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia Ar Secc De Tab,,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia Ar Secc De Tab,,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia Ar Secc De Tab,,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia Mision Azteca,Mexico,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia Mision Azteca,Mexico,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia Secc Oeste De Chiapas Ar,Tuxtla Gutierrez,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia Secc Veracruzana Del Sur,Minatitlan,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia Seccion Chontalpa Ar,,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia Seccion De Los Tuxtlas Ar,Catemaco,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia Seccion Del Noreste,,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia Seccion Mexiquense,,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia Seccion Noroccidental Ar,Guadalajara,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia Seccion Regiomontana Ar,Monterrey,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia Seccion Sur De Chiapas,Huixtla,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia Union Del Nte,Mexico,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septimo Dia Union Interoceanica Ar,Puebla,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Del Septmo,,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Delseptimo Dia Secc Cto De Veracruz Ar,Boca Del Rio,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Delseptimo Dia Secc Cto De Veracruz Ar,Boca Del Rio,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Delseptimo Dia Secc Cto De Veracruz Ar,Boca Del Rio,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Mo Dia Ar,Ciudad Victoria,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Septimo Dia Ac,San Luis Potosi,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Adventista Septimo Dia Jardin,Cordoba,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Advetista Del Septimo Dia Union Ctl A,,Adventist / Sabbatarian church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Anglicana De Mex Ar,Mexico,Historic liturgical Protestant (Anglican/Episcopal) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Anglicana De Mex Ar,,Historic liturgical Protestant (Anglican/Episcopal) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Anglicana De Mex Ar Diocesis De Cuernavaca,Cuernavaca,Catholic church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Anglicana De Mexico A R,Monterrey,Historic liturgical Protestant (Anglican/Episcopal) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Anglicana De Mexico Ar Dios Occidente,Guadalajara,Historic liturgical Protestant (Anglican/Episcopal) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Anglicana De Mexico Ar Dios Occidente,Guadalajara,Historic liturgical Protestant (Anglican/Episcopal) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Anglicana Sn Pablo En Sn Miguel De Allende Ar,San Miguel De Allende,Historic liturgical Protestant (Anglican/Episcopal) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Ascencion Ortodoxa Catolica,Mexico,Catholic church (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Baptista Del Lago De Chapala,Chapala,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Antioquia,Boca Del Rio,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Berea,Chihuahua,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Berea,Veracruz,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Berea De Monterrey Ar,,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Berea De Monterrey Ar,Monterrey,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Bet Lehem,,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Betania,Monterrey,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Betania,Monterrey,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Betel De Tampico,Tampico,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Bethel,Torreon,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Bethel,Torreon,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Bethel,Los Mochis,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Bethel D E Sn Lorenzo Tlacotepec Mpo De At,,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Bethel De Cd Guadalupe Nl Ar,Monterrey,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Bethel De Coatzintla,Poza Rica,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Bethel De Monclova,Monclova-Ciudad Frontera,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Bethesda De Nvo Laredo Tamps,,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Biblica,Monterrey,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Biblica Ar,,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Biblica Betel,,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Biblica Betel,Queretaro,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Buen Pastor,,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Casa De Oracion,Torreon,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Central,Ciudad Obregon,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Cristo Fuente De Vida Eterna,Queretaro,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Cristo Rey Ar,Mexicali,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista De Monterrey,Monterrey,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Dios Con Nosotros Ar,Mexico,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Divino Salvad,Monterrey,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Dunamis De Torreon A R,Torreon,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Eben Ezer A R,Puebla,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Ebenezer,Saltillo,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista El Buen Pastor De Lazaro Cardenas Mich Ar,Ciudad Lazaro Cardenas,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista El Calvario,Saltillo,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista El Calvario,Torreon,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista El Calvario D Monterrey Nlar,Monterrey,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista El Calvario De Chihuahua Ar,Chihuahua,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista El Calvario De Chihuahua Ar,Chihuahua,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista El Divino Salvador,Monterrey,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista El Divino Salvador Ar,Morelia,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista El Galileo Eterno,,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista El Mesias Ar,Mexico,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista El Mesias Ar El Control,,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista El Mesias De Sn Francisco Coaxusco Mpio,Metepec,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista El Mesias Guadalajara Ar,,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Eliacim De Cd Madero Tam Ar,Ciudad Madero,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Eliezer De Chihuahua,,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Eliezer De Chihuahua,,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Emanuel,,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Emanuel,San Luis Potosi,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Emanuel,Nuevo Laredo,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Emanuel De L,Tijuana,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Emmanuel,Mexico,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Emmanuel,Tehuacan,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Emmanuel De Cd Madero Tamaulipas Ar,,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Fundamental,,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Fundamental De Mex Ar,Mexico,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Fundamental Independiente,,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Genesaret,Monterrey,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Getsemani,Ciudad Juarez,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Gilgal,Piedras Negras,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Horeb A R,Zaragoza,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Horeb A R,Nuevo Laredo,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Horeb De Matamoros Tam,Matamoros,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Horeb De Mex Df Ar,Mexico,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Horeb De Mex Df Ar,Mexico,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Israel De Cd Reynosa Tamps Ar,Reynosa,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Israel De Saltillo,Saltillo,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista J Es El Sr De Vhsa Ar,,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Jerusalen,,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Jerusalem,,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Jesus Mi Salvador De Toluca Mex Ar,,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
+MX-B001,Researcher exclusion,Iglesia Bautista Jsudm,San Luis Potosi,Traditional Baptist church (no contemporary style evidence) (Sección Amarilla listing)
 PL-B002,Researcher exclusion,Kościół Wolnych Chrześcijan congregations,various,Free Brethren (traditional Brethren assemblies).
 PL-B002,Researcher exclusion,Kościół Chrześcijan Dnia Sobotniego congregations,various,Sabbatarian (Adventist-type).
 PL-B002,Researcher exclusion,Świecki Ruch Misyjny 'Epifania',Poznań / Dąbrowa Chełmińska,Bible Student movement (not evangelical/Pentecostal).
@@ -979,6 +1302,33 @@ RO-B002,Researcher exclusion,Biserica Unu-Unu Cluj-Napoca,Cluj-Napoca,Baptist ch
 RO-B002,Researcher exclusion,Biserica Vox Domini Timișoara,Timișoara,Baptist church (no contemporary style verified)
 SE-B002,Researcher exclusion,Hjortensbergskyrkan,Nyköping,Now belongs to Equmeniakyrkan (not Pentecostal).
 SE-B002,Researcher exclusion,Filadelfiaförsamlingen i Knutby,Knutby,Former congregation (dissolved after the 2004 Knutby case); not active.
+UY-B001,Researcher exclusion,Iglesia Adventista,Maldonado,Adventist church (brief §7 exclusion)
+UY-B001,Researcher exclusion,Iglesia Adventista Apostólica En El Nombre de Jesús,Maldonado,Adventist church (brief §7 exclusion)
+UY-B001,Researcher exclusion,Iglesia Evangelica Valdense,Miguelete,Waldensian - historic Protestant church with traditional liturgy
+UY-B001,Researcher exclusion,Tercera Iglesia de Cristo Científico,Montevideo,Christian Science - not evangelical
+UY-B001,Researcher exclusion,Iglesia Adventista del Septimo Dia,Río Branco,Adventist church (brief §7 exclusion)
+UY-B001,Researcher exclusion,Iglesia Evangelica Valdense,Colonia del Sacramento,Waldensian - historic Protestant church with traditional liturgy
+UY-B001,Researcher exclusion,Iglesia Bautista Fundamental,Colonia del Sacramento,Traditional Baptist church (brief §7 exclusion)
+UY-B001,Researcher exclusion,Iglesia Nueva Apostolica,Colonia del Sacramento,New Apostolic Church - sacramental communion rite incompatible with product
+UY-B001,Researcher exclusion,Salon del Reino. Testigos de Jeohva,Piriápolis,Jehovah's Witnesses (brief §7 exclusion)
+UY-B001,Researcher exclusion,Iglesia de Jesucristo de los Santos de los Últimos Días,Chuy,LDS / Mormon (brief §7 exclusion)
+UY-B001,Researcher exclusion,Iglesia El Ombu,El Ombú,Traditional Mennonite colony congregation
+UY-B001,Researcher exclusion,Salón del Reino de los Testigos de Jehová,Tranqueras,Jehovah's Witnesses (brief §7 exclusion)
+UY-B001,Researcher exclusion,Iglesia Evangélica Bautista de Carrasco,Montevideo,Traditional Baptist church (brief §7 exclusion)
+UY-B001,Researcher exclusion,Salon del Reino,La Capuera,Jehovah's Witnesses (brief §7 exclusion)
+UY-B001,Researcher exclusion,Iglesia Metodista,Montevideo,Methodist - historic Protestant church
+UY-B001,Researcher exclusion,Iglesia La Luz Del Mundo,Montevideo,"La Luz del Mundo - non-trinitarian restorationist church, outside evangelical target"
+UY-B001,Researcher exclusion,Catedral San Nerses Shnorhali,Montevideo,Historic ethnic Protestant/Orthodox church with traditional liturgy
+UY-B001,Researcher exclusion,Templo Evangelico Bautista,Montevideo,Traditional Baptist church (brief §7 exclusion)
+UY-B001,Researcher exclusion,Iglesia de Jesucristo de los Santos de los Últimos Días,Ciudad de la Costa,LDS / Mormon (brief §7 exclusion)
+UY-B001,Researcher exclusion,Iglesia Adventista del Septimo Día,Las Piedras,Adventist church (brief §7 exclusion)
+UY-B001,Researcher exclusion,Iglesia Evangélica Alemana,Montevideo,Historic ethnic Protestant/Orthodox church with traditional liturgy
+UY-B001,Researcher exclusion,Iglesia Nueva Apostolica de Pinamar,Pinamar,New Apostolic Church - sacramental communion rite incompatible with product
+UY-B001,Researcher exclusion,Iglesia Bautista Buenas Nuevas,Montevideo,Traditional Baptist church (brief §7 exclusion)
+UY-B001,Researcher exclusion,Congregación Menonita / Mennonitische Kongregation  Delta,Delta,Traditional Mennonite colony congregation
+UY-B001,Researcher exclusion,Igelsia Evangélica Valdense,La Estanzuela,Waldensian - historic Protestant church with traditional liturgy
+UY-B001,Researcher exclusion,Iglesia Evangélica Armenia,Montevideo,Historic ethnic Protestant/Orthodox church with traditional liturgy
+UY-B001,Researcher exclusion,Iglesia Menonita - Mennonitische Kirche,Gartental,Traditional Mennonite colony congregation
 DK-B002,Removed on verification,Haven København NV,,"Duplicate of DK-CH-000043 (Haven, København NV, Rabarbervej 2); kbhfrikirke.dk redirects to hvnkirke.dk."
 DK-B002,Removed on verification,Åbenkirke Herning,,"Duplicate of DK-CH-000006 (Åbenkirke, Silkeborgvej 88, Herning); openchurch.global/herning redirects to aabenkirke.dk/herning."
 IT-B007,Removed on verification,Chiesa Cristiana Evangelica 'C3REACH Napoli',Napoli,Duplicate of IT-CH-000205 (C3 Reach Napoli).

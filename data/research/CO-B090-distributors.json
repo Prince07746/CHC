@@ -1,0 +1,81 @@
+{
+ "batch": {
+  "batch_id": "CO-B090",
+  "country": "CO",
+  "region": null,
+  "city_area": null,
+  "denomination_network": null,
+  "source_names": [
+   "Web search",
+   "Retailer websites (product pages)",
+   "Search-result snippets for Mercado Libre stores"
+  ],
+  "keywords": [
+   "copas de comunión prellenadas",
+   "santa cena desechable con jugo y pan",
+   "kit santa cena",
+   "copitas para santa cena",
+   "charola de comunión",
+   "bandeja santa cena",
+   "pan sin levadura santa cena"
+  ],
+  "research_date": "2026-11-28",
+  "records_identified": 2,
+  "duplicates_removed": 0,
+  "organisations_excluded": 0,
+  "research_phase": "A - Mass Discovery",
+  "research_status": "Partially Completed",
+  "remaining_research": "Mercado Libre sellers (blocked to automated access); Christian bookshop chains not indexed by web search; communion bread suppliers; importers of Fellowship Cup / Celebration Cup.",
+  "next_action": "Manually check Mercado Libre Colombia for communion-cup sellers and contact top Christian bookshops about stocking pre-filled cups.",
+  "notes": "Mercado Libre Colombia snippets showed stainless communion sets (50 cups COP 830,000; 100 cups two-tier COP 1,100,000) but seller names not visible. No Colombian pre-filled maker found."
+ },
+ "churches": [],
+ "networks": [],
+ "distributors": [
+  {
+   "company_name": "CLC Colombia (Centro de Literatura Cristiana)",
+   "country": "CO",
+   "region": "Bogotá D.C.",
+   "city": "Bogotá",
+   "business_type": "Retailer",
+   "markets_served": [
+    "CO"
+   ],
+   "website": "https://www.clccolombia.com",
+   "general_email": null,
+   "sales_email": null,
+   "phone": "+57 601 744 1057",
+   "existing_communion_products": "'Juego Santa Cena por 100 copas' stainless-steel communion set (32 cm, ref. 00908005) COP 983,501 - out of stock when checked. No pre-filled or disposable cups seen.",
+   "brands_distributed": null,
+   "wholesale": "Unknown",
+   "retail": "Yes",
+   "ecommerce": "Yes",
+   "import_capability": "Unknown",
+   "data_confidence": "High",
+   "notes": "Non-profit Christian bookshop (NIT 860.067.907-3), Diagonal 61 D Bis Nº 24-50, Bogotá. WhatsApp +57 317 372 2221. Has a 'Recursos para Iglesia' category - partner prospect for pre-filled cups."
+  },
+  {
+   "company_name": "Sociedad Bíblica Colombiana (Casa de la Biblia)",
+   "country": "CO",
+   "region": "Bogotá D.C.",
+   "city": "Bogotá",
+   "business_type": "Potential Partner",
+   "markets_served": [
+    "CO"
+   ],
+   "website": "https://sociedadbiblicacolombiana.org",
+   "general_email": "contacto@sbcol.org",
+   "sales_email": null,
+   "phone": "+57 310 5354852",
+   "existing_communion_products": null,
+   "brands_distributed": null,
+   "wholesale": "Unknown",
+   "retail": "Yes",
+   "ecommerce": "Yes",
+   "import_capability": "Unknown",
+   "data_confidence": "Medium",
+   "notes": "Bible Society with 'Casa de la Biblia' shop (Calle 78 # 9-53, Bogotá) and online 'Tienda de la Biblia'. No communion products found on its site search. Phone is WhatsApp. Wide reach to Colombian churches."
+  }
+ ],
+ "excluded": []
+}

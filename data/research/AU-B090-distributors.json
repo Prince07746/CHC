@@ -1,0 +1,183 @@
+{
+ "batch": {
+  "batch_id": "AU-B090",
+  "country": "AU",
+  "region": "National",
+  "city_area": null,
+  "denomination_network": null,
+  "source_names": [
+   "Koorong online store",
+   "Christian Supplies online store",
+   "El Shaddai Supplies website",
+   "Packaging trade press (BioPak / ACR communion cup)",
+   "Uniting Church Queensland communion sustainability guide (supplier mentions)",
+   "Web search"
+  ],
+  "keywords": [
+   "communion cups Australia",
+   "pre-filled communion cups Australia",
+   "Fellowship Cup Australia",
+   "Miracle Meal Australia",
+   "communion trays",
+   "communion wafers"
+  ],
+  "research_date": "2026-11-28",
+  "records_identified": 5,
+  "duplicates_removed": 0,
+  "organisations_excluded": 0,
+  "research_phase": "A - Mass Discovery",
+  "research_status": "Partially Completed",
+  "remaining_research": "Word Bookstore (site is a JavaScript app; communion range not checked); El Shaddai Supplies prices and pack sizes (rate-limited); ACR online shop (blocked); Celebration Cup Australian importer (none found); Catholic church-supply houses for wafers (e.g. Pellegrini: altar breads and hosts only, not added); eBay/Amazon AU marketplace sellers.",
+  "next_action": "Check El Shaddai and ACR product pages manually for prices; check Word Bookstore communion range; ask Koorong about wholesale/church accounts for Fellowship Cup.",
+  "notes": "Pre-filled cups found at two Australian sellers: Koorong (Fellowship Cup, 6/100/250/500 boxes) and El Shaddai Supplies (Broadman and Miracle Meal). No Australian Celebration Cup stockist found."
+ },
+ "churches": [],
+ "networks": [],
+ "distributors": [
+  {
+   "company_name": "Koorong",
+   "country": "AU",
+   "region": "New South Wales",
+   "city": "Parramatta",
+   "business_type": "Retailer",
+   "markets_served": [
+    "AU"
+   ],
+   "website": "https://koorong.com/",
+   "general_email": null,
+   "sales_email": null,
+   "phone": "+61 2 9857 4477",
+   "existing_communion_products": [
+    "PRE-FILLED: Fellowship Cup pre-filled cup and wafer - box of 6 AUD 12.59; box of 100 AUD 48.99; box of 250 AUD 111.99; box of 500 AUD 188.99",
+    "Empty cups: Communion Cups Disposable Recyclable - box of 100 AUD 10.49; box of 500 AUD 20.99; box of 1000 AUD 34.99",
+    "Empty cups: Communion Cups Clear Plastic Recyclable, BPA free - box of 1000 AUD 31.49",
+    "Empty cups: Communion Cups Sugarcane, eco friendly, biodegradable, PFAS free - box of 1000 AUD 34.99",
+    "Glass Communion Cups - box of 24 AUD 27.99",
+    "Trays: Communion Tray and Disc brass or silver AUD 97.99; Tray Cover brass or silver AUD 90.99; Tray Base brass AUD 62.99; wooden trays 40-hole rectangular and 34-hole round AUD 104.99, 24-hole rectangular AUD 97.99; 32-hole tray with bread plate AUD 104.99",
+    "Bread: Communion Bread Unleavened 500 pieces AUD 13.99; Unleavened Soft 500 pieces AUD 13.99",
+    "Accessories: Communion Cup Filler Bottle with side straw AUD 13.99; Cup Filler Button-Release AUD 20.99"
+   ],
+   "brands_distributed": [
+    "Fellowship Cup"
+   ],
+   "wholesale": "Unknown",
+   "retail": "Yes",
+   "ecommerce": "Yes",
+   "import_capability": "Yes",
+   "data_confidence": "High",
+   "notes": "Australian Christian retail chain (stores plus online). Postal: PO Box 405, Parramatta NSW 2124. Sells imported US Fellowship Cup pre-filled cups. Prices are the list prices in the site search data on 29 Nov 2026, during a Black Friday sale (30% off in-stock items until 30 Nov). Free delivery over AUD 99. Contact via web form; no public email on contact page. Key competitor/stockist for pre-filled cups."
+  },
+  {
+   "company_name": "Christian Supplies",
+   "country": "AU",
+   "region": "Queensland",
+   "city": "East Brisbane",
+   "business_type": "E-commerce",
+   "markets_served": [
+    "AU"
+   ],
+   "website": "https://www.christiansupplies.com.au/",
+   "general_email": "orders@christiansupplies.com.au",
+   "sales_email": null,
+   "phone": null,
+   "existing_communion_products": [
+    "Empty cups: Communion Cups Clear Disposable Recyclable - box of 1000 AUD 69.95",
+    "Communion Glasses 1 1/2 inch - pack of 20 AUD 85.00",
+    "Communion Tray Wood 40 hole AUD 199.95; Tray (cup) Cover Brasstone AUD 200 / Silvertone AUD 140 (limited stock)",
+    "Communion Cup Filler - button release AUD 47.95; squeeze AUD 34.95",
+    "Altar breads/wafers: people wafers 29mm/35mm in bags or jars of 500-1000 (AUD 13.95-99.95), priest and family wafers, wholemeal and low-gluten options, gluten-free square pack of 50 AUD 53.95, gluten-free individually wrapped pack of 25 AUD 59.95"
+   ],
+   "brands_distributed": null,
+   "wholesale": "Unknown",
+   "retail": "Yes",
+   "ecommerce": "Yes",
+   "import_capability": "Unknown",
+   "data_confidence": "High",
+   "notes": "Address 35B Chorlton Street, East Brisbane QLD 4169; ABN 88 729 501 918. \"One stop shop for your Church\", also serves schools. No pre-filled cups listed. Broad church range (Catholic and Protestant). Phone not shown on home page."
+  },
+  {
+   "company_name": "El Shaddai Supplies",
+   "country": "AU",
+   "region": "Western Australia",
+   "city": "Willetton",
+   "business_type": "E-commerce",
+   "markets_served": [
+    "AU"
+   ],
+   "website": "https://elshaddaisupplies.com.au/",
+   "general_email": null,
+   "sales_email": "sales@elshaddaisupplies.com.au",
+   "phone": "+61 478 706 167",
+   "existing_communion_products": [
+    "PRE-FILLED: \"Prefilled Communion Cups\" category with collections \"Broadman's Prefilled Communion Cups\" and \"Miracle Meal Prefilled Communion Cups\"",
+    "Empty cups: disposable, compostable/biodegradable and glass communion cups",
+    "Trays & covers",
+    "Accessories",
+    "Unleavened bread"
+   ],
+   "brands_distributed": [
+    "Broadman (B&H) prefilled communion cups",
+    "Miracle Meal"
+   ],
+   "wholesale": "Unknown",
+   "retail": "Yes",
+   "ecommerce": "Yes",
+   "import_capability": "Yes",
+   "data_confidence": "Medium",
+   "notes": "Dedicated communion-supply web shop; shop visits by appointment (closed on public holidays and sabbaths). Imports US pre-filled brands. Product prices and pack sizes could not be read: the site returned \"too many requests\" errors to automated access during research. Recheck prices manually."
+  },
+  {
+   "company_name": "Australian Christian Resources (ACR)",
+   "country": "AU",
+   "region": "New South Wales",
+   "city": null,
+   "business_type": "Wholesaler",
+   "markets_served": [
+    "AU"
+   ],
+   "website": "https://shopacr.com.au/",
+   "general_email": null,
+   "sales_email": null,
+   "phone": null,
+   "existing_communion_products": [
+    "ACR Communion Cups: compostable bagasse (sugarcane) cups with fill line, fit standard wooden/metal trays (launched Nov 2022, made with BioPak)"
+   ],
+   "brands_distributed": [
+    "ACR (own brand)"
+   ],
+   "wholesale": "Unknown",
+   "retail": "Yes",
+   "ecommerce": "Yes",
+   "import_capability": "Unknown",
+   "data_confidence": "Medium",
+   "notes": "Distributor of Christian supplies and resources for churches in Australia (directory listings at Dural and Windsor South, NSW). Online shop blocks automated access, so current range and prices were not confirmed; product info from 2022 packaging trade press. Not confirmed to stock pre-filled cups."
+  },
+  {
+   "company_name": "BioPak",
+   "country": "AU",
+   "region": null,
+   "city": null,
+   "business_type": "Potential Partner",
+   "markets_served": [
+    "AU"
+   ],
+   "website": "https://www.biopak.com/au/",
+   "general_email": null,
+   "sales_email": null,
+   "phone": null,
+   "existing_communion_products": [
+    "Co-designed and produced the compostable bagasse communion cup sold by ACR (2022)"
+   ],
+   "brands_distributed": [
+    "BioPak"
+   ],
+   "wholesale": "Yes",
+   "retail": "No",
+   "ecommerce": "Unknown",
+   "import_capability": "Unknown",
+   "data_confidence": "Medium",
+   "notes": "Australian compostable packaging manufacturer. Not a church retailer; possible manufacturing or eco-packaging partner. Communion cup not listed on its AU home page."
+  }
+ ],
+ "excluded": []
+}

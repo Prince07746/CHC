@@ -1,0 +1,169 @@
+{
+ "batch": {
+  "batch_id": "AR-B090",
+  "country": "AR",
+  "region": null,
+  "city_area": null,
+  "denomination_network": null,
+  "source_names": [
+   "Web search",
+   "Retailer websites (product pages)",
+   "Search-result snippets for Mercado Libre stores"
+  ],
+  "keywords": [
+   "copas de comunión prellenadas",
+   "santa cena desechable con jugo y pan",
+   "kit santa cena",
+   "copitas para santa cena",
+   "charola de comunión",
+   "bandeja santa cena",
+   "pan sin levadura santa cena"
+  ],
+  "research_date": "2026-11-28",
+  "records_identified": 6,
+  "duplicates_removed": 0,
+  "organisations_excluded": 0,
+  "research_phase": "A - Mass Discovery",
+  "research_status": "Partially Completed",
+  "remaining_research": "Mercado Libre sellers (blocked to automated access); Christian bookshop chains not indexed by web search; communion bread suppliers; importers of Fellowship Cup / Celebration Cup.",
+  "next_action": "Manually check Mercado Libre Argentina for communion-cup sellers and contact top Christian bookshops about stocking pre-filled cups.",
+  "notes": "Argentina has the most active church-supply e-commerce: several shops sell acrylic cups and trays. No Argentine pre-filled cup maker found."
+ },
+ "churches": [],
+ "networks": [],
+ "distributors": [
+  {
+   "company_name": "Artelife Regalería Cristiana (Artelife Mayorista)",
+   "country": "AR",
+   "region": null,
+   "city": null,
+   "business_type": "Wholesaler",
+   "markets_served": [
+    "AR"
+   ],
+   "website": "https://www.artelifemayorista.com",
+   "general_email": null,
+   "sales_email": null,
+   "phone": "+54 9 11 5961-3067",
+   "existing_communion_products": "Pack of 50 acrylic communion cups ARS 10,990 (ARS 9,891 by bank transfer), 39 in stock; large black communion tray for 30 cups ARS 22,500 (ARS 20,250 by transfer). 30% off when buying 3 assorted items. No pre-filled cups or communion bread.",
+   "brands_distributed": null,
+   "wholesale": "Yes",
+   "retail": "Yes",
+   "ecommerce": "Yes",
+   "import_capability": "Unknown",
+   "data_confidence": "High",
+   "notes": "Christian gifts wholesaler with a dedicated 'Recursos para Iglesia > Santa Cena' category; retail site miartelife.com. Ships via Correo Argentino; free shipping over ARS 350,000. Phone is WhatsApp. Social: @arteliferegaleriacristiana. Good partner prospect for pre-filled cups (already serves churches)."
+  },
+  {
+   "company_name": "Librería Peniel",
+   "country": "AR",
+   "region": null,
+   "city": null,
+   "business_type": "E-commerce",
+   "markets_served": [
+    "AR"
+   ],
+   "website": "https://libreriapeniel.com",
+   "general_email": null,
+   "sales_email": null,
+   "phone": null,
+   "existing_communion_products": "Acrylic communion cups pack of 50 ARS 6,000 (cup 3.4 cm high), 50 in stock; wooden communion tray for 42 cups ARS 34,000, 11 in stock. Also sells tithe envelopes and church certificates.",
+   "brands_distributed": null,
+   "wholesale": "Unknown",
+   "retail": "Yes",
+   "ecommerce": "Yes",
+   "import_capability": "Unknown",
+   "data_confidence": "High",
+   "notes": "Christian bookshop with online store (Argentina; references AMBA shipping). No address, phone or email shown on product pages. Facebook: facebook.com/LibreriaPeniel; Instagram: libreriapeniel."
+  },
+  {
+   "company_name": "Santa Fe Editores",
+   "country": "AR",
+   "region": null,
+   "city": null,
+   "business_type": "E-commerce",
+   "markets_served": [
+    "AR"
+   ],
+   "website": "https://santafeeditores.mitiendanube.com",
+   "general_email": null,
+   "sales_email": null,
+   "phone": "+54 9 11 3945-8652",
+   "existing_communion_products": "Communion cups ('copitas de Santa Cena') pack of 50 ARS 4,800 (6 in stock); pack of 1,500 ARS 19,500 (out of stock). Material not stated (bulk price suggests disposable plastic).",
+   "brands_distributed": null,
+   "wholesale": "Unknown",
+   "retail": "Yes",
+   "ecommerce": "Yes",
+   "import_capability": "Unknown",
+   "data_confidence": "High",
+   "notes": "Christian publisher/church-supplies shop on Tiendanube, also selling baptism certificates, tithe envelopes and tracts. The 1,500 bulk pack shows demand for disposable cups at church scale. Phone is WhatsApp."
+  },
+  {
+   "company_name": "Librería Cristiana Peniel San Justo",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": "San Justo",
+   "business_type": "Retailer",
+   "markets_served": [
+    "AR"
+   ],
+   "website": null,
+   "general_email": null,
+   "sales_email": null,
+   "phone": null,
+   "existing_communion_products": "Acrylic communion cups pack of 50 ARS 4,329 (per search snippet)",
+   "brands_distributed": null,
+   "wholesale": "Unknown",
+   "retail": "Yes",
+   "ecommerce": "Yes",
+   "import_capability": "Unknown",
+   "data_confidence": "Low",
+   "notes": "Seen only in a search-result snippet (shop website did not resolve). Possibly linked to Librería Peniel; verify."
+  },
+  {
+   "company_name": "Dara (Mercado Libre store)",
+   "country": "AR",
+   "region": null,
+   "city": null,
+   "business_type": "E-commerce",
+   "markets_served": [
+    "AR"
+   ],
+   "website": null,
+   "general_email": null,
+   "sales_email": null,
+   "phone": null,
+   "existing_communion_products": "Acrylic communion cups 50 units ARS 10,200; communion tray with 6 cups ARS 10,800; rectangular communion tray for 30 cups ARS 32,250 (per search snippet)",
+   "brands_distributed": null,
+   "wholesale": "Unknown",
+   "retail": "Yes",
+   "ecommerce": "Yes",
+   "import_capability": "Unknown",
+   "data_confidence": "Low",
+   "notes": "Mercado Libre Argentina store; prices from search snippet (Mercado Libre blocks automated fetching)."
+  },
+  {
+   "company_name": "ASUIMAGEN (Mercado Libre store)",
+   "country": "AR",
+   "region": null,
+   "city": null,
+   "business_type": "E-commerce",
+   "markets_served": [
+    "AR"
+   ],
+   "website": null,
+   "general_email": null,
+   "sales_email": null,
+   "phone": null,
+   "existing_communion_products": "Wooden communion trays with 30 and 48 cups (per search snippet; prices not seen)",
+   "brands_distributed": null,
+   "wholesale": "Unknown",
+   "retail": "Yes",
+   "ecommerce": "Yes",
+   "import_capability": "Unknown",
+   "data_confidence": "Low",
+   "notes": "Mercado Libre Argentina store; seen in search snippet only."
+  }
+ ],
+ "excluded": []
+}

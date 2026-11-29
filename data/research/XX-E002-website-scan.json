@@ -1,0 +1,1167 @@
+{
+ "batch": {
+  "batch_id": "XX-E002",
+  "country": "Australia/Brazil",
+  "region": null,
+  "city_area": null,
+  "denomination_network": "All networks - website scan",
+  "source_names": [
+   "Churches' own official websites (automated scan, robots.txt respected)"
+  ],
+  "keywords": [
+   "contact",
+   "email",
+   "facebook",
+   "instagram",
+   "communion"
+  ],
+  "research_date": "2026-11-29",
+  "records_identified": 203,
+  "duplicates_removed": 0,
+  "organisations_excluded": 0,
+  "research_phase": "B - Contact Enrichment",
+  "research_status": "Completed",
+  "remaining_research": "Communion-cup snippets reviewed manually; unreachable sites not retried.",
+  "next_action": "Confirm communion practice by direct contact",
+  "notes": "Only own-domain emails; values shared by more than two church sites ignored."
+ },
+ "churches": [],
+ "networks": [],
+ "distributors": [],
+ "excluded": [],
+ "updates": [
+  {
+   "general_email": "wollongong@hillsong.com",
+   "facebook": "https://facebook.com/Hillsong-Church-Wollongong-653365441517689",
+   "id": "AU-CH-000209",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://facebook.com/hillsongnorthshore",
+   "id": "AU-CH-000206",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://facebook.com/hillsongsw",
+   "id": "AU-CH-000207",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://facebook.com/Hillsonggws",
+   "id": "AU-CH-000200",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://facebook.com/hillsonggoldcoast",
+   "id": "AU-CH-000213",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://facebook.com/hillsonggs",
+   "id": "AU-CH-000212",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://facebook.com/hillsongbrisbanecity",
+   "id": "AU-CH-000211",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://facebook.com/hillsonghills",
+   "id": "AU-CH-000201",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://facebook.com/HillsongChurchBNE",
+   "id": "AU-CH-000210",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://facebook.com/HillsongSunshineCoastNth",
+   "id": "AU-CH-000214",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://facebook.com/hillsongchurchmelbourne",
+   "id": "AU-CH-000221",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://facebook.com/HillsongPerth",
+   "id": "AU-CH-000224",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://facebook.com/hillsonghobart",
+   "id": "AU-CH-000223",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://facebook.com/hillsongchurchmelbourne",
+   "id": "AU-CH-000219",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://facebook.com/61573047453596",
+   "id": "AU-CH-000217",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://facebook.com/HillsongMacquarie",
+   "id": "AU-CH-000203",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/tribesaustralia",
+   "instagram": "https://www.instagram.com/tribes.church",
+   "id": "AU-CH-000239",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/UnityChapel1",
+   "id": "AU-CH-000256",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://facebook.com/passionchurch.au",
+   "instagram": "https://www.instagram.com/passionchurch.au",
+   "id": "AU-CH-000242",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/hillsongchurch",
+   "id": "AU-CH-000199",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "http://www.facebook.com/liftchurchperth",
+   "instagram": "https://www.instagram.com/theliftchurch",
+   "id": "AU-CH-000265",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/overflowchurch.au",
+   "instagram": "http://www.instagram.com/overflowchurch.au",
+   "id": "AU-CH-000251",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/courageouschurchau",
+   "instagram": "https://www.instagram.com/courageouschurchperth",
+   "id": "AU-CH-000247",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/onechristianchurchaustralia",
+   "instagram": "https://www.instagram.com/onechristianchurch",
+   "id": "AU-CH-000261",
+   "source_type": "Official website"
+  },
+  {
+   "instagram": "https://www.instagram.com/localchurchperth",
+   "id": "AU-CH-000269",
+   "source_type": "Official website"
+  },
+  {
+   "general_email": "info@visioncommunity.com.au",
+   "facebook": "https://m.facebook.com/visioncommunityofficial",
+   "instagram": "https://www.instagram.com/vcgmchurch",
+   "id": "AU-CH-000250",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/kingdompowerc",
+   "id": "AU-CH-000248",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/GenerationsCityPerth",
+   "instagram": "https://www.instagram.com/generationscityperth",
+   "id": "AU-CH-000274",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/LifeChapel.Church",
+   "instagram": "https://www.instagram.com/life_chapel",
+   "id": "AU-CH-000266",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/globalheartchurchhamburg",
+   "instagram": "https://www.instagram.com/globalheartchurchhamburg",
+   "id": "AU-CH-000273",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/centrepointchurchonline",
+   "id": "AU-CH-000278",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/horizonchurchsydney",
+   "instagram": "https://www.instagram.com/hz.church",
+   "id": "AU-CH-000253",
+   "source_type": "Official website"
+  },
+  {
+   "general_email": "contact@westpoint.org.au",
+   "facebook": "http://facebook.com/westpointcitychurch",
+   "instagram": "https://www.instagram.com/westpointcity_churchperth",
+   "id": "AU-CH-000254",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "http://www.facebook.com/gracelifeperth",
+   "instagram": "http://instagram.com/gracelifeperth",
+   "id": "AU-CH-000270",
+   "source_type": "Official website"
+  },
+  {
+   "instagram": "https://www.instagram.com/_benpeters",
+   "id": "AU-CH-000297",
+   "source_type": "Official website"
+  },
+  {
+   "instagram": "https://instagram.com/brucechant",
+   "id": "AU-CH-000299",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/kingdomcityhobart",
+   "instagram": "https://www.instagram.com/jonodeal",
+   "id": "AU-CH-000298",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://facebook.com/kingdomcityperth",
+   "instagram": "https://instagram.com/kingdomcityperth",
+   "id": "AU-CH-000301",
+   "source_type": "Official website"
+  },
+  {
+   "instagram": "https://www.instagram.com/_chrisham_",
+   "id": "AU-CH-000302",
+   "source_type": "Official website"
+  },
+  {
+   "instagram": "https://www.instagram.com/juliankirtisingham",
+   "id": "AU-CH-000300",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://facebook.com/kingdomcityperth",
+   "instagram": "https://instagram.com/kingdomcityperth",
+   "id": "AU-CH-000303",
+   "source_type": "Official website"
+  },
+  {
+   "instagram": "https://www.instagram.com/jessehendricks15",
+   "id": "AU-CH-000305",
+   "source_type": "Official website"
+  },
+  {
+   "instagram": "https://www.instagram.com/_troyanderson_",
+   "id": "AU-CH-000304",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/kingdomcitysydney",
+   "instagram": "https://www.instagram.com/kingdomcitysydney",
+   "id": "AU-CH-000306",
+   "source_type": "Official website"
+  },
+  {
+   "instagram": "https://www.instagram.com/planetshakerschurch",
+   "id": "AU-CH-000315",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/CityLifeChurchCantonese",
+   "instagram": "https://www.instagram.com/citylifecantonese",
+   "id": "AU-CH-000308",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/CityLifeChurchManningham",
+   "instagram": "https://www.instagram.com/CityLifeManningham",
+   "id": "AU-CH-000310",
+   "source_type": "Official website"
+  },
+  {
+   "general_email": "martyr@planetshakers.com",
+   "instagram": "https://www.instagram.com/pschurchpeninsula",
+   "id": "AU-CH-000317",
+   "source_type": "Official website"
+  },
+  {
+   "instagram": "https://www.instagram.com/pschurchsoutheast",
+   "id": "AU-CH-000316",
+   "source_type": "Official website"
+  },
+  {
+   "instagram": "https://www.instagram.com/pschurchgeelong",
+   "id": "AU-CH-000318",
+   "source_type": "Official website"
+  },
+  {
+   "instagram": "https://www.instagram.com/pschurchsoutheast",
+   "id": "AU-CH-000320",
+   "source_type": "Official website"
+  },
+  {
+   "instagram": "https://www.instagram.com/pschurchnortheast",
+   "id": "AU-CH-000319",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/CityLifeChurchWhittlesea",
+   "instagram": "https://www.instagram.com/citylifewhittlesea",
+   "id": "AU-CH-000313",
+   "source_type": "Official website"
+  },
+  {
+   "instagram": "https://www.instagram.com/pschurchnorth",
+   "id": "AU-CH-000321",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/CityLifeChurchBeveridge",
+   "instagram": "https://www.instagram.com/CityLifeBeveridge",
+   "id": "AU-CH-000314",
+   "source_type": "Official website"
+  },
+  {
+   "instagram": "https://www.instagram.com/pschurcheast",
+   "id": "AU-CH-000322",
+   "source_type": "Official website"
+  },
+  {
+   "instagram": "https://www.instagram.com/pschurchsydney",
+   "id": "AU-CH-000323",
+   "source_type": "Official website"
+  },
+  {
+   "instagram": "https://www.instagram.com/dreamers.clare",
+   "id": "AU-CH-000326",
+   "source_type": "Official website"
+  },
+  {
+   "instagram": "https://www.instagram.com/dreamers.adlcity",
+   "id": "AU-CH-000325",
+   "source_type": "Official website"
+  },
+  {
+   "instagram": "https://www.instagram.com/dreamersyth.paradise",
+   "id": "AU-CH-000324",
+   "source_type": "Official website"
+  },
+  {
+   "instagram": "https://www.instagram.com/dreamers.salisbury",
+   "id": "AU-CH-000329",
+   "source_type": "Official website"
+  },
+  {
+   "instagram": "https://www.instagram.com/dreamersyth.mtbarker",
+   "id": "AU-CH-000328",
+   "source_type": "Official website"
+  },
+  {
+   "instagram": "https://www.instagram.com/Equippers.adelaidecity",
+   "id": "AU-CH-000341",
+   "source_type": "Official website"
+  },
+  {
+   "instagram": "https://www.instagram.com/equippers.reynella",
+   "id": "AU-CH-000343",
+   "source_type": "Official website"
+  },
+  {
+   "instagram": "https://www.instagram.com/equippers.findon",
+   "id": "AU-CH-000342",
+   "source_type": "Official website"
+  },
+  {
+   "instagram": "https://www.instagram.com/equippers.burwood",
+   "id": "AU-CH-000344",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/EncounterCityChurchAustralia",
+   "instagram": "https://www.instagram.com/encounterccperth",
+   "id": "AU-CH-000275",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/hopecityc",
+   "instagram": "https://www.instagram.com/hopecity.church",
+   "id": "AU-CH-000340",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/riverview.ch",
+   "id": "AU-CH-000339",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/CityLifeChurchMelbourneCity",
+   "instagram": "https://www.instagram.com/citylifemelbournecity",
+   "id": "AU-CH-000311",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/CityLifeChurchCasey",
+   "instagram": "https://www.instagram.com/citylifecasey",
+   "id": "AU-CH-000309",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/CityLifeChurchKnox",
+   "id": "AU-CH-000307",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/CityLifeChurchMornington",
+   "instagram": "https://www.instagram.com/citylifemornington",
+   "id": "AU-CH-000312",
+   "source_type": "Official website"
+  },
+  {
+   "instagram": "https://www.instagram.com/encounterchurchau_barmera",
+   "id": "AU-CH-000359",
+   "source_type": "Official website"
+  },
+  {
+   "instagram": "https://www.instagram.com/ecya_gawler",
+   "id": "AU-CH-000358",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/EncounterChurchBarossa",
+   "instagram": "https://www.instagram.com/encounterchurchau_barossa",
+   "id": "AU-CH-000360",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/geelongvineyard",
+   "instagram": "http://instagram.com/geelongvineyardchurch",
+   "id": "AU-CH-000421",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/cabravineyard",
+   "instagram": "https://www.instagram.com/cabramattavineyardchurch",
+   "id": "AU-CH-000418",
+   "source_type": "Official website"
+  },
+  {
+   "general_email": "saskia@lifechurch.com.au",
+   "id": "AU-CH-000355",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/highcountryvineyard",
+   "instagram": "https://www.instagram.com/highcountryvineyardchurch",
+   "id": "AU-CH-000419",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/CentrepointVineyard",
+   "instagram": "https://www.instagram.com/centrepointvineyard",
+   "id": "AU-CH-000411",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/vineyardbrisbanewest",
+   "id": "AU-CH-000413",
+   "source_type": "Official website"
+  },
+  {
+   "instagram": "https://www.instagram.com/geoffblight",
+   "id": "AU-CH-000356",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/YVVCF",
+   "id": "AU-CH-000420",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://facebook.com/westgatevineyardchurch",
+   "instagram": "http://instagram.com/westgatevineyardchurch",
+   "id": "AU-CH-000422",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://facebook.com/toowoombavineyard",
+   "instagram": "https://instagram.com/toowoombavineyard",
+   "id": "AU-CH-000410",
+   "source_type": "Official website"
+  },
+  {
+   "instagram": "https://www.instagram.com/geoffblight",
+   "id": "AU-CH-000357",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/StrathYouth",
+   "instagram": "https://www.instagram.com/youth_for_strath",
+   "id": "AU-CH-000408",
+   "source_type": "Official website"
+  },
+  {
+   "instagram": "https://www.instagram.com/vivavineyardchurch",
+   "id": "AU-CH-000425",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://facebook.com/OCC.Alexandra",
+   "id": "AU-CH-000428",
+   "source_type": "Official website"
+  },
+  {
+   "general_email": "info@victorycc.com.au",
+   "facebook": "https://www.facebook.com/victorychurchbendigo",
+   "instagram": "https://www.instagram.com/victory_church_bendigo",
+   "id": "AU-CH-000435",
+   "source_type": "Official website"
+  },
+  {
+   "general_email": "info@metrochristiancommunity.org",
+   "id": "AU-CH-000434",
+   "source_type": "Official website"
+  },
+  {
+   "general_email": "hello@housechristianchurch.com.au",
+   "facebook": "https://www.facebook.com/housechristian.church.3",
+   "instagram": "https://www.instagram.com/housecc_gc",
+   "id": "AU-CH-000446",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/northridgevineyard",
+   "instagram": "https://www.instagram.com/northridge.vineyard",
+   "id": "AU-CH-000424",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/redeemchurchperth",
+   "instagram": "https://www.instagram.com/redeem_church",
+   "id": "AU-CH-000430",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/marionvineyard",
+   "id": "AU-CH-000416",
+   "source_type": "Official website"
+  },
+  {
+   "general_email": "hello@centralpursuit.com.au",
+   "id": "AU-CH-000441",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/musechurchau",
+   "instagram": "https://www.instagram.com/musechurch",
+   "id": "AU-CH-000449",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/pages/LifeHouse-Burnie/161855900557849",
+   "id": "AU-CH-000443",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/lightchapelau",
+   "instagram": "https://www.instagram.com/light.chapel",
+   "id": "AU-CH-000440",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/Newhopechurchgosnells",
+   "id": "AU-CH-000458",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "http://facebook.com/hopecollectivesydney",
+   "instagram": "https://www.instagram.com/hopecollectivesydney",
+   "id": "AU-CH-000432",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/GraceChurchGeelong",
+   "id": "AU-CH-000456",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/southlandhobart",
+   "id": "AU-CH-000469",
+   "source_type": "Official website"
+  },
+  {
+   "general_email": "info@southland.org.au",
+   "facebook": "https://www.facebook.com/southlandbbay",
+   "instagram": "https://www.instagram.com/southlandchurch",
+   "id": "AU-CH-000433",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/Green-Wedge-Christian-Community-158480800830651",
+   "instagram": "https://www.instagram.com/greenwedgechristiancommunity",
+   "id": "AU-CH-000463",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://m.facebook.com/FamilyChurchLaunceston",
+   "id": "AU-CH-000470",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/groundlevelchurch",
+   "id": "AU-CH-000473",
+   "source_type": "Official website"
+  },
+  {
+   "general_email": "info@awesomerockchurch.org",
+   "facebook": "https://www.facebook.com/awesomerockchurch",
+   "instagram": "https://www.instagram.com/awesomerockchurch",
+   "id": "AU-CH-000462",
+   "source_type": "Official website"
+  },
+  {
+   "general_email": "info@hopechapel.org.au",
+   "facebook": "https://www.facebook.com/HopeChapelOfficial",
+   "instagram": "https://www.instagram.com/hopechapelblacktown",
+   "id": "AU-CH-000437",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://facebook.com/LNCC.Perth",
+   "instagram": "https://instagram.com/lordofthenations",
+   "id": "AU-CH-000479",
+   "source_type": "Official website"
+  },
+  {
+   "general_email": "info@riverlandcentral.org.au",
+   "facebook": "https://www.facebook.com/Riverlandccc",
+   "instagram": "https://www.instagram.com/riverlandcentralchurch",
+   "id": "AU-CH-000436",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/lightchapelau",
+   "instagram": "https://www.instagram.com/light.chapel",
+   "id": "AU-CH-000492",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/ImpactChurchOrange",
+   "instagram": "https://www.instagram.com/impactchurchorange",
+   "id": "AU-CH-000485",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/ZionChurchDarwin",
+   "instagram": "https://www.instagram.com/zionchurchdarwin",
+   "id": "AU-CH-000487",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/COHchurchGoldCoast",
+   "instagram": "https://www.instagram.com/coh_church",
+   "id": "AU-CH-000486",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/dreambuildersdarwin",
+   "instagram": "https://www.instagram.com/dreambuildersdarwin",
+   "id": "AU-CH-000454",
+   "source_type": "Official website"
+  },
+  {
+   "general_email": "pastor@eternity-church.org.au",
+   "id": "AU-CH-000482",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/TVCFS",
+   "id": "AU-CH-000501",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/gatewaytoowoomba",
+   "id": "AU-CH-000499",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/victorychurchbendigo",
+   "instagram": "https://www.instagram.com/victory_church_bendigo",
+   "id": "AU-CH-000497",
+   "source_type": "Official website"
+  },
+  {
+   "general_email": "hello@arisechurch.net.au",
+   "facebook": "https://m.facebook.com/AriseCC",
+   "id": "AU-CH-000493",
+   "source_type": "Official website"
+  },
+  {
+   "general_email": "info@mytcc.com.au",
+   "facebook": "https://www.facebook.com/TraralgonCityChurch",
+   "instagram": "https://www.instagram.com/thecitychurchau",
+   "id": "AU-CH-000500",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/CentroChristianChurch",
+   "instagram": "https://www.instagram.com/centrochristianchurch",
+   "id": "AU-CH-000505",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/turningpointSeaford",
+   "id": "AU-CH-000532",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/102286335482083",
+   "id": "AU-CH-000535",
+   "source_type": "Official website"
+  },
+  {
+   "general_email": "admin@groundswell.church",
+   "facebook": "https://www.facebook.com/GCulladulla",
+   "instagram": "https://www.instagram.com/groundswellchurch_",
+   "id": "AU-CH-000502",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/communitychurchhornsby",
+   "instagram": "https://www.instagram.com/communitychurchhornsby",
+   "id": "AU-CH-000512",
+   "source_type": "Official website"
+  },
+  {
+   "general_email": "contact@victorycommunity.com.au",
+   "facebook": "http://facebook.com/victorywangaratta",
+   "id": "AU-CH-000504",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/dreambuildersperth",
+   "instagram": "https://www.instagram.com/dreambuilders_swanvalley",
+   "id": "AU-CH-000477",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/UniHillChurch",
+   "instagram": "https://www.instagram.com/unihillchurch",
+   "id": "AU-CH-000442",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/lifehouse.international.inc",
+   "instagram": "https://instagram.com/life.house.church",
+   "id": "AU-CH-000526",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/LightHouseChurchPortLincoln",
+   "instagram": "https://www.instagram.com/lighthousefamilychurch_pl",
+   "id": "AU-CH-000534",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/dreambuilderssmithton",
+   "instagram": "https://www.instagram.com/dreambuilderssmithton",
+   "id": "AU-CH-000496",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "http://www.facebook.com/CFC.Colac",
+   "instagram": "https://www.instagram.com/cfc.colac",
+   "id": "AU-CH-000547",
+   "source_type": "Official website"
+  },
+  {
+   "instagram": "https://www.instagram.com/lifesourcegriff",
+   "id": "AU-CH-000559",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/DCChurchAU",
+   "id": "AU-CH-000548",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://facebook.com/portlifechurch",
+   "id": "AU-CH-000557",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/swccportland",
+   "instagram": "https://www.instagram.com/swccportland",
+   "id": "AU-CH-000569",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/oasis.family.church.au/videos",
+   "id": "AU-CH-000519",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/turningpointkwr",
+   "instagram": "https://www.instagram.com/turningpointkwr",
+   "id": "AU-CH-000581",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/churchontarwin",
+   "id": "AU-CH-000582",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/Hope-Central-158312264234423",
+   "instagram": "https://www.instagram.com/hopecentralaustralia",
+   "id": "AU-CH-000591",
+   "source_type": "Official website"
+  },
+  {
+   "instagram": "https://www.instagram.com/stirlingfamilychurch",
+   "id": "AU-CH-000567",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/waurnpondscommunitychurch",
+   "instagram": "https://www.instagram.com/waurnpondscc",
+   "id": "AU-CH-000545",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/Urbanlife",
+   "instagram": "https://www.instagram.com/urbanlife.community",
+   "id": "AU-CH-000604",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/hilltopchurchballarat",
+   "instagram": "https://www.instagram.com/hilltopchurchballarat",
+   "id": "AU-CH-000543",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/NarranderaCRC",
+   "instagram": "https://www.instagram.com/narranderacrcchurch",
+   "id": "AU-CH-000616",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://facebook.com/portlifechurch",
+   "instagram": "https://www.instagram.com/portlifechurchseaview",
+   "id": "AU-CH-000602",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/WesternportChristianFamilyChurch",
+   "id": "AU-CH-000552",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/p/Christian-Family-Centre-Hobart-100064668550669",
+   "id": "AU-CH-000561",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/lefevrecfc",
+   "instagram": "https://www.instagram.com/cfc.lefevre",
+   "id": "AU-CH-000630",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/manninghamcc",
+   "instagram": "https://www.instagram.com/manningham_christian_centre",
+   "id": "AU-CH-000606",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/ccoclife",
+   "id": "AU-CH-000645",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/KingstonCityChurch",
+   "instagram": "https://www.instagram.com/KingstonCityChurch",
+   "id": "AU-CH-000603",
+   "source_type": "Official website"
+  },
+  {
+   "instagram": "https://instagram.com/emcsydneychurch",
+   "id": "AU-CH-000633",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/CoastBible",
+   "instagram": "http://instagram.com/coast.bible",
+   "id": "AU-CH-000646",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/DubboCC",
+   "id": "AU-CH-000650",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/blaxlandchurchofchrist",
+   "id": "AU-CH-000642",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/BrokenHillChurchofChrist",
+   "id": "AU-CH-000644",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/ConnectPreschool",
+   "instagram": "https://www.instagram.com/connectchurchcreative",
+   "id": "AU-CH-000649",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/gracefellowshiphamilton",
+   "id": "AU-CH-000629",
+   "source_type": "Official website"
+  },
+  {
+   "instagram": "https://www.instagram.com/nlcc.wbool",
+   "id": "AU-CH-000614",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "http://facebook.com/jasonbobich",
+   "id": "AU-CH-000618",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/churchofchristbowral",
+   "instagram": "https://www.instagram.com/bowralchurchofchrist",
+   "id": "AU-CH-000643",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/lifewaycrcchurch",
+   "instagram": "https://www.instagram.com/lifeway_pmq",
+   "id": "AU-CH-000525",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "http://www.facebook.com/eppingchurchofchrist",
+   "instagram": "http://www.instagram.com/eppingchurchofchrist",
+   "id": "AU-CH-000655",
+   "source_type": "Official website"
+  },
+  {
+   "general_email": "peter.watson@illawarrachurchofchrist.com.au",
+   "facebook": "https://www.facebook.com/IllawarraChurchOfChristWollongong",
+   "id": "AU-CH-000663",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/adelaidechristiancentre",
+   "instagram": "https://www.instagram.com/adelaidechristiancentre",
+   "id": "AU-CH-000510",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://facebook.com/HardysBayCC",
+   "id": "AU-CH-000657",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "http://www.facebook.com/kingsfordchurch",
+   "instagram": "http://www.instagram.com/kingsfordchurch",
+   "id": "AU-CH-000666",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/forstertuncurrycoc",
+   "instagram": "https://instagram.com/forstertuncurrychurchofchrist",
+   "id": "AU-CH-000656",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/hurstvillecofc",
+   "instagram": "https://www.instagram.com/hurstvillechurch",
+   "id": "AU-CH-000662",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "http://facebook.com/lifegateau",
+   "instagram": "http://instagram.com/lifegateau",
+   "id": "AU-CH-000671",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/yourchurchcoffsharbour",
+   "instagram": "https://www.instagram.com/yourchurchcoffs",
+   "id": "AU-CH-000674",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/EngageCommunityChurchofChrist",
+   "instagram": "https://www.instagram.com/engagecommunitychurch",
+   "id": "AU-CH-000654",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/NorthgateBelrosechurch",
+   "instagram": "https://www.instagram.com/northgatebelrose",
+   "id": "AU-CH-000683",
+   "source_type": "Official website"
+  },
+  {
+   "general_email": "admin@kingsway.org.au",
+   "facebook": "https://www.facebook.com/KingswayCommunityChurch",
+   "id": "AU-CH-000667",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/HarvestChurchofChristAustralia",
+   "instagram": "https://www.instagram.com/harvestchurchofchrist",
+   "id": "AU-CH-000658",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/NewLifeChristies",
+   "id": "AU-CH-000546",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/ncofc",
+   "instagram": "https://www.instagram.com/nowrachurchofchrist",
+   "id": "AU-CH-000686",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/northsidechurchAU",
+   "instagram": "https://www.instagram.com/northsidechurchau",
+   "id": "AU-CH-000685",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/northsidechurchAU",
+   "instagram": "https://www.instagram.com/northsidechurchau",
+   "id": "AU-CH-000684",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/NationsHeartChristianCommunity",
+   "id": "AU-CH-000681",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/search/top",
+   "instagram": "https://www.instagram.com/penrithchurchesofchrist",
+   "id": "AU-CH-000689",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/katoombalighthousechurch",
+   "id": "AU-CH-000665",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://facebook.com/mayfieldcofc",
+   "instagram": "https://instagram.com/mayfieldcofc",
+   "id": "AU-CH-000678",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/PathwaysCommunityChurch",
+   "id": "AU-CH-000688",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/Redhill-Church-239391259449375/timeline",
+   "instagram": "http://instagram.com/redhill.church",
+   "id": "AU-CH-000692",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://facebook.com/sitebuilderofficial",
+   "id": "AU-CH-000701",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/newdayfigtree",
+   "instagram": "https://www.instagram.com/newday_church",
+   "id": "AU-CH-000682",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/TheChapelSydney",
+   "instagram": "https://www.instagram.com/thechapelsydney",
+   "id": "AU-CH-000700",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "http://facebook.com/livinghopemaitland",
+   "id": "AU-CH-000676",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "http://facebook.com/livinghopemaitland",
+   "id": "AU-CH-000675",
+   "source_type": "Official website"
+  },
+  {
+   "general_email": "contact@kingsleychurch.org",
+   "id": "AU-CH-000727",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/baysidechurch.au",
+   "instagram": "https://www.instagram.com/bayside_church",
+   "id": "AU-CH-000725",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://facebook.com/renasceroficial",
+   "id": "BR-CH-000413",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://facebook.com/hillsongsaopaulo",
+   "instagram": "https://instagram.com/hillsongsaopaulo",
+   "id": "BR-CH-000475",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://facebook.com/hillsongsaopaulo",
+   "instagram": "https://instagram.com/hillsongsaopaulo",
+   "id": "BR-CH-000476",
+   "source_type": "Official website"
+  },
+  {
+   "instagram": "https://www.instagram.com/ic.igrejadacidade",
+   "id": "BR-CH-000426",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/oficialmirnovo",
+   "instagram": "https://www.instagram.com/oficialmir",
+   "id": "BR-CH-000664",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/Ibatitude",
+   "instagram": "https://www.instagram.com/ibatitude",
+   "id": "BR-CH-000503",
+   "source_type": "Official website"
+  },
+  {
+   "facebook": "https://www.facebook.com/igreja.adbras",
+   "instagram": "https://www.instagram.com/ad_bras",
+   "id": "BR-CH-002396",
+   "source_type": "Official website"
+  }
+ ]
+}
