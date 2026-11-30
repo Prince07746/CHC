@@ -1,0 +1,640 @@
+{
+ "batch": {
+  "batch_id": "QL-C004",
+  "country": "MULTI",
+  "region": null,
+  "city_area": null,
+  "denomination_network": "Mixed (Vineyard, Sabaoth, C3, Hillsong, OKS, Celebration, Sorgente di Vita, Every Nation, others)",
+  "source_names": [
+   "Official church websites"
+  ],
+  "keywords": [
+   "Abendmahl",
+   "nadver",
+   "Santa Cena",
+   "Sainte-Cène",
+   "communion",
+   "Gottesdienst",
+   "leadership"
+  ],
+  "research_date": "2026-11-30",
+  "records_identified": 72,
+  "duplicates_removed": 0,
+  "organisations_excluded": 1,
+  "research_phase": "C - Commercial Qualification",
+  "research_status": "Completed",
+  "remaining_research": [],
+  "next_action": "Retry unreachable sites (DE-CH-000107 Albessen, DE-CH-000134 Relevant Schwäbisch Hall, IT-CH-000205 C3 Reach Napoli) later; Sabaoth local churches only have network-level data, verify locally via social channels.",
+  "notes": "Qualification from each church's own website. One confirmed individual-cup user (C3 Hanau). Vineyard Ravensburg removed (Catholic community)."
+ },
+ "updates": [
+  {
+   "id": "CO-CH-000617",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Network site (Misión Paz): modern ministries incl. MP Music, Grupos de Paz; Zarzal location not shown on fetched pages; Communion not mentioned on the site",
+   "source_type": "Official website",
+   "data_confidence": "Medium"
+  },
+  {
+   "id": "DK-CH-000003",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Services page: Sundays 10:30 with shared meal, relaxed church for people not used to church, no service on first Sunday of the month; Communion not mentioned on the site",
+   "leadership_contact": "Thomas Willer, pastor and church planter (with Inge Willer)",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "DK-CH-000004",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Home page: services every Sunday except the first Sunday of the month, 'good music' listed as a value; Communion not mentioned on the site",
+   "leadership_contact": "Anne & Simon Walsøe, church planters (since 2016)",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "DK-CH-000060",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Services page: Sundays 10:30, relaxed service with singing, talk, prayer, children's church; Communion not mentioned on the site",
+   "phone": "+45 60 10 10 65",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "DK-CH-000046",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Home page: relaxed services every other Sunday at 10:30 with lovsang (worship), talk and children's activities; Communion not mentioned on the site",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "DK-CH-000079",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Home page: Sunday services every other week (even weeks) at 10:30 in Baghuset, Friday prayer; Communion not mentioned on the site",
+   "website": "https://ronnevineyard.dk/",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "FR-CH-000473",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Cultes page: Sunday 10:00 service opens with exclusively live music, celebration and praise; site states over 12,000 people in fellowship and thousands each weekend; Communion not mentioned on the site Site states \"plus de 12 000 personnes en communion\" (community size, not weekly attendance - not used as attendance).",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "FR-CH-000664",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Team page: Sunday 10:00 celebration gatherings with a worship team; multi-generational, multi-ethnic; Communion not mentioned on the site",
+   "leadership_contact": "Matt Rasch, Pastor (with Christy Rasch, minister)",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "DE-CH-000106",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Lobpreis page: varied modern worship music ('Jesus rocks' playlists); Communion not mentioned on the site",
+   "leadership_contact": "Philipp Comanns, Gemeindeleiter (lead since Feb 2021)",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "DE-CH-000107",
+   "communion_usage_evidence": "Website unreachable (blocked by web filter as newly registered domain)",
+   "source_type": "Official website",
+   "data_confidence": "Low"
+  },
+  {
+   "id": "DE-CH-000111",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Site (Aufatmen Vineyard / BZ Aufatmen): regular Sunday services, community centre and youth work; Communion not mentioned on the site",
+   "source_type": "Official website",
+   "data_confidence": "Medium"
+  },
+  {
+   "id": "DE-CH-000149",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "'What we believe' page: believers meet regularly for fellowship, prayer and to celebrate communion (Abendmahl); frequency not stated",
+   "leadership_contact": "Freimut & Joanna Haverkamp, Lead Pastors Germany",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "DE-CH-000114",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Services page: worship (Lobpreis), personal testimonies and sermon; Communion not mentioned on the site",
+   "leadership_contact": "Karl & Elke Müller, Leitung",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "DE-CH-000145",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "'I'm new' page: weekly services, coffee welcome; Communion not mentioned on the site",
+   "number_of_campuses": 2,
+   "leadership_contact": "Eddy & Laura Dück, Lead Pastors (Frankfurt); Stephen & Jenny, Lead Pastors (Darmstadt)",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "DE-CH-000117",
+   "ecclesiastical_style": "Moderately Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Services page: Sunday service 10:30 every other week, alternating with house-church gatherings; Communion not mentioned on the site",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "DE-CH-000146",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Confirmed Individual Cup User",
+   "communion_usage_evidence": "Abendmahl page: 'once a month during the service'; helpers serve bread and a small pre-filled juice cup ('kleinen gefüllten Saftbecher') to each person at their seat from two trays; everyone takes it together",
+   "communion_frequency": "Monthly",
+   "leadership_contact": "Manfred & Martina Schwarzkopf, Senior Pastors; Andy & Maga Schwarzkopf, Managing Pastors",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "DE-CH-000123",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Events page: Abendmahl on Maundy Thursday with supper; Sunday 10:00 services with worship team on stage; regular frequency not stated",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "DE-CH-000124",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Service event page: 'on the 1st and 3rd Saturday of each month we celebrate communion (Abendmahl) together, after the sermon'; services Saturdays 17:00",
+   "communion_frequency": "Bi-weekly",
+   "leadership_contact": "Fülke Wagner, Gemeindeleitung; Jörn Wagner, Leitungsteam/Worship",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "DE-CH-000125",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "About page: free church with about 100 adult members and about 180 service attendees; Communion not mentioned on the site",
+   "verified_attendance": 180,
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "DE-CH-000128",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Services page: communion celebrated 'at regular intervals' within the first (livestreamed) part of the service, followed by modern worship songs; exact frequency not stated",
+   "leadership_contact": "Leitungsteam: Daniel Dittmer, Deborah Dittmer, Michael Guttenberger, Silvia Karpf, Eva Schutte, Tom Schutte",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "DE-CH-000231",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "About page: no employed pastor, informal Jesus Freaks community; Communion not mentioned on the site",
+   "leadership_contact": "Elected leadership team of three (Ben, Gemeindeleitung)",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "DE-CH-000129",
+   "ecclesiastical_style": "Moderately Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "'Was wir tun' page: Sunday 10:00, simple service with songs and sermon; 'once a month we take communion (Abendmahl) together'",
+   "communion_frequency": "Monthly",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "DE-CH-000131",
+   "remove": true,
+   "remove_reason": "Official site: Vineyard Ravensburg - Gemeinschaft ZION is a community within the Catholic Church (Catholic, brief §7)"
+  },
+  {
+   "id": "DE-CH-000133",
+   "ecclesiastical_style": "Moderately Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Site: church plant in founding phase; 'TischGemeinschaft' service starts with a shared breakfast; Communion not mentioned on the site",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "DE-CH-000134",
+   "communion_usage_evidence": "Website unreachable (certificate error; domain redirects to relevant-church.de which is blocked by web filter as newly registered)",
+   "source_type": "Official website",
+   "data_confidence": "Low",
+   "website": "https://www.relevant-church.de/"
+  },
+  {
+   "id": "DE-CH-000135",
+   "ecclesiastical_style": "Moderately Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "History page: about 20 people, services 2-3 times a month mainly in the Teeladen; Communion not mentioned on the site",
+   "verified_attendance": 20,
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "DE-CH-000137",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Site: healing ministry, youth (vine:fire), English community; Communion not mentioned on the site",
+   "leadership_contact": "Reinhard Rehberg, Leiter und Pastor; Detlef Schmidtke, Co-Leiter/Co-Pastor",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "DE-CH-000139",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Calendar: 'Gottesdienst mit Abendmahl und Brunch' (17 Jan 2027) among weekly Sunday 10:00 services; regular frequency not stated",
+   "leadership_contact": "Leitungsteam: Emanuel & Mareike Beyer, Frieder Möhring, Sören Schulze (co-founder)",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "DE-CH-000113",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Services page: worship time led by one of the church's bands, English translation available; Communion not mentioned on the site",
+   "leadership_contact": "Jens & Stefanie Borrmann and Herwarth & Waltraud Kirner, Leitungsteam",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "DE-CH-000142",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Services page: Sunday 10:00, lively message, much time singing and praying together; Communion not mentioned on the site",
+   "leadership_contact": "Leitungsteam: Rory Arrowsmith, Ruth Völker",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "IE-CH-000013",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Home page: new church meeting Sundays 11:00-12:15 at Clondalkin Leisure Centre; Communion not mentioned on the site",
+   "leadership_contact": "Seamus & Ann Marie (church leaders, as published)",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "IE-CH-000012",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Volunteer page: worship team, welcome team with coffee; Communion not mentioned on the site",
+   "leadership_contact": "Seán & Debbie Byrne, Lead Pastors",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "IT-CH-000078",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Home page: Sunday Service 10:00, SDV Force youth on Saturdays, family groups; Communion not mentioned on the site",
+   "leadership_contact": "Fanuel & Gabriela Naliato, Pastori; Luciano Naliato, pastore emerito",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "IT-CH-000217",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Network site (sabaothchurch.com): Sunday gospel services, own worship music on Spotify, dance/arts ministries; local church page has no content; Communion not mentioned on the site",
+   "source_type": "Official website",
+   "data_confidence": "Medium"
+  },
+  {
+   "id": "IT-CH-000223",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Network site (sabaothchurch.com): Sunday gospel services, own worship music on Spotify, dance/arts ministries; local church page has no content; Communion not mentioned on the site",
+   "source_type": "Official website",
+   "data_confidence": "Medium"
+  },
+  {
+   "id": "IT-CH-000213",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Network site (sabaothchurch.com): Sunday gospel services, own worship music on Spotify, dance/arts ministries; local church page has no content; Communion not mentioned on the site",
+   "source_type": "Official website",
+   "data_confidence": "Medium"
+  },
+  {
+   "id": "IT-CH-000212",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Network site (sabaothchurch.com): Sunday gospel services, own worship music on Spotify, dance/arts ministries; local church page has no content; Communion not mentioned on the site",
+   "source_type": "Official website",
+   "data_confidence": "Medium",
+   "leadership_contact": "Rodrigo & Mariele Message, Pastors (Apostolic Team), founders of Sabaoth Church Busto Arsizio"
+  },
+  {
+   "id": "IT-CH-000662",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Network site (sabaothchurch.com): Sunday gospel services, own worship music on Spotify, dance/arts ministries; local church page has no content; Communion not mentioned on the site",
+   "source_type": "Official website",
+   "data_confidence": "Medium"
+  },
+  {
+   "id": "IT-CH-000203",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Site: services with band on lit stage and screens (photos), Santa Cena listed among beliefs; frequency not stated",
+   "number_of_campuses": 2,
+   "leadership_contact": "John & Marianna Tufaro, Pastors (Celebration Church Italia)",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "IT-CH-000657",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Network site (sabaothchurch.com): Sunday gospel services, own worship music on Spotify, dance/arts ministries; local church page has no content; Communion not mentioned on the site",
+   "source_type": "Official website",
+   "data_confidence": "Medium"
+  },
+  {
+   "id": "IT-CH-000227",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Network site (sabaothchurch.com): Sunday gospel services, own worship music on Spotify, dance/arts ministries; local church page has no content; Communion not mentioned on the site",
+   "source_type": "Official website",
+   "data_confidence": "Medium"
+  },
+  {
+   "id": "IT-CH-000659",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Network site (sabaothchurch.com): Sunday gospel services, own worship music on Spotify, dance/arts ministries; local church page has no content; Communion not mentioned on the site",
+   "source_type": "Official website",
+   "data_confidence": "Medium"
+  },
+  {
+   "id": "IT-CH-000216",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Network site (sabaothchurch.com): Sunday gospel services, own worship music on Spotify, dance/arts ministries; local church page has no content; Communion not mentioned on the site",
+   "source_type": "Official website",
+   "data_confidence": "Medium"
+  },
+  {
+   "id": "IT-CH-000663",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Network site (sabaothchurch.com): Sunday gospel services, own worship music on Spotify, dance/arts ministries; local church page has no content; Communion not mentioned on the site",
+   "source_type": "Official website",
+   "data_confidence": "Medium"
+  },
+  {
+   "id": "IT-CH-000218",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Network site (sabaothchurch.com): Sunday gospel services, own worship music on Spotify, dance/arts ministries; local church page has no content; Communion not mentioned on the site",
+   "source_type": "Official website",
+   "data_confidence": "Medium"
+  },
+  {
+   "id": "IT-CH-000224",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Network site (sabaothchurch.com): Sunday gospel services, own worship music on Spotify, dance/arts ministries; local church page has no content; Communion not mentioned on the site",
+   "source_type": "Official website",
+   "data_confidence": "Medium"
+  },
+  {
+   "id": "IT-CH-000664",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Network site (sabaothchurch.com): Sunday gospel services, own worship music on Spotify, dance/arts ministries; local church page has no content; Communion not mentioned on the site",
+   "source_type": "Official website",
+   "data_confidence": "Medium"
+  },
+  {
+   "id": "IT-CH-000665",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Network site (sabaothchurch.com): Sunday gospel services, own worship music on Spotify, dance/arts ministries; local church page has no content; Communion not mentioned on the site",
+   "source_type": "Official website",
+   "data_confidence": "Medium"
+  },
+  {
+   "id": "IT-CH-000214",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Network site (sabaothchurch.com): Sunday gospel services, own worship music on Spotify, dance/arts ministries; local church page has no content; Communion not mentioned on the site",
+   "source_type": "Official website",
+   "data_confidence": "Medium"
+  },
+  {
+   "id": "IT-CH-000210",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Network site: Sunday services 10:00 and 16:00, gospel worship, own music on Spotify, dance/arts ministries; Communion not mentioned on the site",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "leadership_contact": "Past. Roselen B. Faccio, Senior Pastor and founder (1994)"
+  },
+  {
+   "id": "IT-CH-000220",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Network site (sabaothchurch.com): Sunday gospel services, own worship music on Spotify, dance/arts ministries; local church page has no content; Communion not mentioned on the site",
+   "source_type": "Official website",
+   "data_confidence": "Medium"
+  },
+  {
+   "id": "IT-CH-000211",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Network site (sabaothchurch.com): Sunday gospel services, own worship music on Spotify, dance/arts ministries; local church page has no content; Communion not mentioned on the site",
+   "source_type": "Official website",
+   "data_confidence": "Medium",
+   "leadership_contact": "Deivi Beltran & Carolina Assediato, Pastors (Apostolic Team), founders of Sabaoth Church Monza"
+  },
+  {
+   "id": "IT-CH-000205",
+   "communion_usage_evidence": "Website unreachable (site returns 404 Not Found)",
+   "source_type": "Official website",
+   "data_confidence": "Low"
+  },
+  {
+   "id": "IT-CH-000225",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Network site (sabaothchurch.com): Sunday gospel services, own worship music on Spotify, dance/arts ministries; local church page has no content; Communion not mentioned on the site",
+   "source_type": "Official website",
+   "data_confidence": "Medium"
+  },
+  {
+   "id": "IT-CH-000666",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Network site (sabaothchurch.com): Sunday gospel services, own worship music on Spotify, dance/arts ministries; local church page has no content; Communion not mentioned on the site",
+   "source_type": "Official website",
+   "data_confidence": "Medium"
+  },
+  {
+   "id": "IT-CH-000226",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Network site (sabaothchurch.com): Sunday gospel services, own worship music on Spotify, dance/arts ministries; local church page has no content; Communion not mentioned on the site",
+   "source_type": "Official website",
+   "data_confidence": "Medium"
+  },
+  {
+   "id": "IT-CH-000669",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Network site (sabaothchurch.com): Sunday gospel services, own worship music on Spotify, dance/arts ministries; local church page has no content; Communion not mentioned on the site",
+   "source_type": "Official website",
+   "data_confidence": "Medium"
+  },
+  {
+   "id": "IT-CH-000671",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Network site (sabaothchurch.com): Sunday gospel services, own worship music on Spotify, dance/arts ministries; local church page has no content; Communion not mentioned on the site",
+   "source_type": "Official website",
+   "data_confidence": "Medium"
+  },
+  {
+   "id": "IT-CH-000672",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Network site (sabaothchurch.com): Sunday gospel services, own worship music on Spotify, dance/arts ministries; local church page has no content; Communion not mentioned on the site",
+   "source_type": "Official website",
+   "data_confidence": "Medium"
+  },
+  {
+   "id": "IT-CH-000673",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Network site (sabaothchurch.com): Sunday gospel services, own worship music on Spotify, dance/arts ministries; local church page has no content; Communion not mentioned on the site",
+   "source_type": "Official website",
+   "data_confidence": "Medium"
+  },
+  {
+   "id": "IT-CH-000204",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Napoli page: Italian-language service every Sunday at 18:30; band-led worship (photos); Santa Cena listed among beliefs, frequency not stated",
+   "leadership_contact": "John & Marianna Tufaro, Pastors (Celebration Church Italia)",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "IT-CH-000437",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Home page: Sunday Service, SDV Force youth on Saturdays, 10+ family groups, street music and arts outreach; Communion not mentioned on the site",
+   "number_of_campuses": 3,
+   "leadership_contact": "Samuele Pellerito, Pastore senior (with Anna Palma)",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "IT-CH-000675",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Network site (sabaothchurch.com): Sunday gospel services, own worship music on Spotify, dance/arts ministries; local church page has no content; Communion not mentioned on the site",
+   "source_type": "Official website",
+   "data_confidence": "Medium"
+  },
+  {
+   "id": "IT-CH-000215",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Network site (sabaothchurch.com): Sunday gospel services, own worship music on Spotify, dance/arts ministries; local church page has no content; Communion not mentioned on the site",
+   "source_type": "Official website",
+   "data_confidence": "Medium"
+  },
+  {
+   "id": "IT-CH-000658",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Network site (sabaothchurch.com): Sunday gospel services, own worship music on Spotify, dance/arts ministries; local church page has no content; Communion not mentioned on the site",
+   "source_type": "Official website",
+   "data_confidence": "Medium"
+  },
+  {
+   "id": "IT-CH-000676",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Network site (sabaothchurch.com): Sunday gospel services, own worship music on Spotify, dance/arts ministries; local church page has no content; Communion not mentioned on the site",
+   "source_type": "Official website",
+   "data_confidence": "Medium"
+  },
+  {
+   "id": "IT-CH-000677",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Network site (sabaothchurch.com): Sunday gospel services, own worship music on Spotify, dance/arts ministries; local church page has no content; Communion not mentioned on the site",
+   "source_type": "Official website",
+   "data_confidence": "Medium"
+  },
+  {
+   "id": "IT-CH-000678",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Network site (sabaothchurch.com): Sunday gospel services, own worship music on Spotify, dance/arts ministries; local church page has no content; Communion not mentioned on the site",
+   "source_type": "Official website",
+   "data_confidence": "Medium"
+  },
+  {
+   "id": "NO-CH-000358",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Home page: services every Sunday 11:00 (last Sunday 18:00), lunch together afterwards; Communion not mentioned on the site",
+   "leadership_contact": "Malin Oseland, Pastor",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "NO-CH-000356",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Services page: louder music, modern stage expressions, lovsang and Bible teaching; Communion not mentioned on the site",
+   "leadership_contact": "Thomas & Katrine Åleskjær, Pastors",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "NO-CH-000357",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Services page: festive services every Sunday 12:00 for all ages; Communion not mentioned on the site",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "NO-CH-000361",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "About page: 'a young and lively church', part of OKS since 2017; Sunday 12:00 services; Communion not mentioned on the site",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  }
+ ],
+ "churches": [],
+ "networks": [],
+ "distributors": [],
+ "excluded": []
+}

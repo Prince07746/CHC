@@ -412,8 +412,11 @@ def merge(batches, reg):
             for pool in (churches, dists, networks):
                 pool.pop(uid, None)
             continue
+        for k in u.get("clear") or []:  # explicitly blank a wrong value, e.g. {"id": ..., "clear": ["instagram"]}
+            if k not in PROTECTED:
+                target[k] = None
         for k, v in u.items():
-            if k in PROTECTED or clean(v) is None:
+            if k in PROTECTED or k == "clear" or clean(v) is None:
                 continue
             target[k] = v
         if uid in churches:

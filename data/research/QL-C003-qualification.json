@@ -1,0 +1,693 @@
+{
+  "batch": {
+    "batch_id": "QL-C003",
+    "country": "MULTI",
+    "region": "Colombia (Bogotá, Valle del Cauca, Andean and Caribbean regions)",
+    "city_area": null,
+    "denomination_network": "Centro Mundial de Avivamiento; El Lugar de Su Presencia; Casa Sobre la Roca; Misión Paz a las Naciones",
+    "source_names": [
+      "Centro Mundial de Avivamiento official website",
+      "El Lugar de Su Presencia official website",
+      "Casa Sobre la Roca official website (sedes and pastores pages)",
+      "Misión Paz a las Naciones official website (sedes map, fundadores, MP Music)"
+    ],
+    "keywords": [
+      "Santa Cena",
+      "Cena del Señor",
+      "sedes",
+      "pastores",
+      "alabanza",
+      "horarios"
+    ],
+    "research_date": "2026-11-30",
+    "records_identified": 72,
+    "duplicates_removed": 0,
+    "organisations_excluded": 0,
+    "research_phase": "C - Commercial Qualification",
+    "research_status": "Completed",
+    "remaining_research": [],
+    "next_action": "Confirm communion frequency and cup format directly with each network (none of the four sites mention communion practice beyond Casa Roca's bread-and-wine statement).",
+    "notes": "72 Colombian campuses of 4 networks qualified from each network's own website. Su Presencia La Castellana, Suba, El Nogal, Campestre, Medellín and Chiquinquirá each have a sede page; Casa Roca and Misión Paz sede pages give local pastors. No communion frequency or cup evidence found on any site."
+  },
+  "updates": [
+    {
+      "id": "CO-CH-000194",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "Pentecostal megachurch site: Friday and Sunday services, mass events (Congreso Mundial de Avivamiento ~25,000 pastors and leaders), TV/radio, app and online sermons. No Santa Cena / communion page or mention found on the site.",
+      "leadership_contact": "Pastores Ricardo y Ma. Patricia Rodríguez (founders and senior pastors, Centro Mundial de Avivamiento)",
+      "number_of_campuses": 53
+    },
+    {
+      "id": "CO-CH-000222",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "Su Presencia Worship band; 'En qué creemos' describes worship with singing, raised hands, clapping, dance and instruments; youth/young-adult ministries (NxtWave, Unbroken). No Santa Cena / communion mention found on the site.",
+      "leadership_contact": "Andrés y Rocío Corson (pastores y fundadores, El Lugar de Su Presencia)",
+      "number_of_campuses": 7
+    },
+    {
+      "id": "CO-CH-000223",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "Su Presencia Worship band; 'En qué creemos' describes worship with singing, raised hands, clapping, dance and instruments; youth/young-adult ministries (NxtWave, Unbroken). No Santa Cena / communion mention found on the site.",
+      "leadership_contact": "Andrés y Rocío Corson (pastores y fundadores, El Lugar de Su Presencia)"
+    },
+    {
+      "id": "CO-CH-000224",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "Su Presencia Worship band; 'En qué creemos' describes worship with singing, raised hands, clapping, dance and instruments; youth/young-adult ministries (NxtWave, Unbroken). No Santa Cena / communion mention found on the site.",
+      "leadership_contact": "Andrés y Rocío Corson (pastores y fundadores, El Lugar de Su Presencia)"
+    },
+    {
+      "id": "CO-CH-000530",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Moderately Contemporary",
+      "communion_usage_evidence": "Declaration of faith: the Lord's Supper is an ordinance, a memorial administered with bread and wine; no frequency or serving method stated. Site stresses modern technology/media, worship nights and Enroca worship channel; declaration also affirms the ancient creeds.",
+      "leadership_contact": "David y Daniela Espíndola (Pastores Bogotá); founder and president Pastor Darío Silva-Silva",
+      "number_of_campuses": 36
+    },
+    {
+      "id": "CO-CH-000634",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "MP Music, official band since 2017 (rock, pop, contemporary sounds); revival, youth and family celebrations. No Santa Cena / communion mention found on the site.",
+      "leadership_contact": "Rodolfo y Cecilia Cárdenas (pastores)"
+    },
+    {
+      "id": "CO-CH-000197",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "Pentecostal megachurch site: Friday and Sunday services, mass events (Congreso Mundial de Avivamiento ~25,000 pastors and leaders), TV/radio, app and online sermons. No Santa Cena / communion page or mention found on the site.",
+      "leadership_contact": "Pastores Ricardo y Ma. Patricia Rodríguez (founders and senior pastors, Centro Mundial de Avivamiento)"
+    },
+    {
+      "id": "CO-CH-000532",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Moderately Contemporary",
+      "communion_usage_evidence": "Declaration of faith: the Lord's Supper is an ordinance, a memorial administered with bread and wine; no frequency or serving method stated. Site stresses modern technology/media, worship nights and Enroca worship channel; declaration also affirms the ancient creeds.",
+      "leadership_contact": "Jesús y Wilmary Alessandra Roa (Pastores Casa Roca Bucaramanga)"
+    },
+    {
+      "id": "CO-CH-000633",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "MP Music, official band since 2017 (rock, pop, contemporary sounds); revival, youth and family celebrations. No Santa Cena / communion mention found on the site.",
+      "leadership_contact": "Washington Mina (pastor)"
+    },
+    {
+      "id": "CO-CH-000198",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "Pentecostal megachurch site: Friday and Sunday services, mass events (Congreso Mundial de Avivamiento ~25,000 pastors and leaders), TV/radio, app and online sermons. No Santa Cena / communion page or mention found on the site.",
+      "leadership_contact": "Pastores Ricardo y Ma. Patricia Rodríguez (founders and senior pastors, Centro Mundial de Avivamiento)"
+    },
+    {
+      "id": "CO-CH-000225",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "Su Presencia Worship band; 'En qué creemos' describes worship with singing, raised hands, clapping, dance and instruments; youth/young-adult ministries (NxtWave, Unbroken). No Santa Cena / communion mention found on the site.",
+      "leadership_contact": "Andrés y Rocío Corson (pastores y fundadores, El Lugar de Su Presencia)"
+    },
+    {
+      "id": "CO-CH-000199",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "Pentecostal megachurch site: Friday and Sunday services, mass events (Congreso Mundial de Avivamiento ~25,000 pastors and leaders), TV/radio, app and online sermons. No Santa Cena / communion page or mention found on the site.",
+      "leadership_contact": "Pastores Ricardo y Ma. Patricia Rodríguez (founders and senior pastors, Centro Mundial de Avivamiento)"
+    },
+    {
+      "id": "CO-CH-000531",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Moderately Contemporary",
+      "communion_usage_evidence": "Declaration of faith: the Lord's Supper is an ordinance, a memorial administered with bread and wine; no frequency or serving method stated. Site stresses modern technology/media, worship nights and Enroca worship channel; declaration also affirms the ancient creeds.",
+      "leadership_contact": "Walter y Marta (Marthica) Pimiento (pastores principales); Jonny y Caro Mosquera (pastores de apoyo)"
+    },
+    {
+      "id": "CO-CH-000632",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "MP Music, official band since 2017 (rock, pop, contemporary sounds); revival, youth and family celebrations. No Santa Cena / communion mention found on the site.",
+      "leadership_contact": "Edinson Guarín y Carmen Lenis (pastores)"
+    },
+    {
+      "id": "CO-CH-000533",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Moderately Contemporary",
+      "communion_usage_evidence": "Declaration of faith: the Lord's Supper is an ordinance, a memorial administered with bread and wine; no frequency or serving method stated. Site stresses modern technology/media, worship nights and Enroca worship channel; declaration also affirms the ancient creeds.",
+      "leadership_contact": "Henry y Fanny Taylor (Pastores Casa Roca Cartagena)"
+    },
+    {
+      "id": "CO-CH-000200",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "Pentecostal megachurch site: Friday and Sunday services, mass events (Congreso Mundial de Avivamiento ~25,000 pastors and leaders), TV/radio, app and online sermons. No Santa Cena / communion page or mention found on the site.",
+      "leadership_contact": "Pastores Ricardo y Ma. Patricia Rodríguez (founders and senior pastors, Centro Mundial de Avivamiento)"
+    },
+    {
+      "id": "CO-CH-000630",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "MP Music, official band since 2017 (rock, pop, contemporary sounds); revival, youth and family celebrations. No Santa Cena / communion mention found on the site.",
+      "leadership_contact": "Carlos y Jessica Ayala (pastores)"
+    },
+    {
+      "id": "CO-CH-000227",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "Su Presencia Worship band; 'En qué creemos' describes worship with singing, raised hands, clapping, dance and instruments; youth/young-adult ministries (NxtWave, Unbroken). No Santa Cena / communion mention found on the site.",
+      "leadership_contact": "Víctor y Alcira Ardila (pastores Su Presencia Chiquinquirá); founders Andrés y Rocío Corson"
+    },
+    {
+      "id": "CO-CH-000201",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "Pentecostal megachurch site: Friday and Sunday services, mass events (Congreso Mundial de Avivamiento ~25,000 pastors and leaders), TV/radio, app and online sermons. No Santa Cena / communion page or mention found on the site.",
+      "leadership_contact": "Pastores Ricardo y Ma. Patricia Rodríguez (founders and senior pastors, Centro Mundial de Avivamiento)"
+    },
+    {
+      "id": "CO-CH-000202",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "Pentecostal megachurch site: Friday and Sunday services, mass events (Congreso Mundial de Avivamiento ~25,000 pastors and leaders), TV/radio, app and online sermons. No Santa Cena / communion page or mention found on the site.",
+      "leadership_contact": "Pastores Ricardo y Ma. Patricia Rodríguez (founders and senior pastors, Centro Mundial de Avivamiento)"
+    },
+    {
+      "id": "CO-CH-000547",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Moderately Contemporary",
+      "communion_usage_evidence": "Declaration of faith: the Lord's Supper is an ordinance, a memorial administered with bread and wine; no frequency or serving method stated. Site stresses modern technology/media, worship nights and Enroca worship channel; declaration also affirms the ancient creeds.",
+      "leadership_contact": "Mario y María Cristina Santa (Pastores Casa Roca Sabana Norte)"
+    },
+    {
+      "id": "CO-CH-000203",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "Pentecostal megachurch site: Friday and Sunday services, mass events (Congreso Mundial de Avivamiento ~25,000 pastors and leaders), TV/radio, app and online sermons. No Santa Cena / communion page or mention found on the site.",
+      "leadership_contact": "Pastores Ricardo y Ma. Patricia Rodríguez (founders and senior pastors, Centro Mundial de Avivamiento)"
+    },
+    {
+      "id": "CO-CH-000204",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "Pentecostal megachurch site: Friday and Sunday services, mass events (Congreso Mundial de Avivamiento ~25,000 pastors and leaders), TV/radio, app and online sermons. No Santa Cena / communion page or mention found on the site.",
+      "leadership_contact": "Pastores Ricardo y Ma. Patricia Rodríguez (founders and senior pastors, Centro Mundial de Avivamiento)"
+    },
+    {
+      "id": "CO-CH-000534",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Moderately Contemporary",
+      "communion_usage_evidence": "Declaration of faith: the Lord's Supper is an ordinance, a memorial administered with bread and wine; no frequency or serving method stated. Site stresses modern technology/media, worship nights and Enroca worship channel; declaration also affirms the ancient creeds.",
+      "leadership_contact": "Luis Fernando y Yamileth Angelica Ramírez (Pastores Casa Roca Cúcuta)"
+    },
+    {
+      "id": "CO-CH-000205",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "Pentecostal megachurch site: Friday and Sunday services, mass events (Congreso Mundial de Avivamiento ~25,000 pastors and leaders), TV/radio, app and online sermons. No Santa Cena / communion page or mention found on the site.",
+      "leadership_contact": "Pastores Ricardo y Ma. Patricia Rodríguez (founders and senior pastors, Centro Mundial de Avivamiento)"
+    },
+    {
+      "id": "CO-CH-000629",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "MP Music, official band since 2017 (rock, pop, contemporary sounds); revival, youth and family celebrations. No Santa Cena / communion mention found on the site.",
+      "leadership_contact": "Diego y Libeth Yandún (pastores, Misión Paz Cerrito)"
+    },
+    {
+      "id": "CO-CH-000537",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Moderately Contemporary",
+      "communion_usage_evidence": "Declaration of faith: the Lord's Supper is an ordinance, a memorial administered with bread and wine; no frequency or serving method stated. Site stresses modern technology/media, worship nights and Enroca worship channel; declaration also affirms the ancient creeds.",
+      "leadership_contact": "Jaime y Fabiola Murcia (Pastores Casa Roca Florencia)"
+    },
+    {
+      "id": "CO-CH-000206",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "Pentecostal megachurch site: Friday and Sunday services, mass events (Congreso Mundial de Avivamiento ~25,000 pastors and leaders), TV/radio, app and online sermons. No Santa Cena / communion page or mention found on the site.",
+      "leadership_contact": "Pastores Ricardo y Ma. Patricia Rodríguez (founders and senior pastors, Centro Mundial de Avivamiento)"
+    },
+    {
+      "id": "CO-CH-000535",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Moderately Contemporary",
+      "communion_usage_evidence": "Declaration of faith: the Lord's Supper is an ordinance, a memorial administered with bread and wine; no frequency or serving method stated. Site stresses modern technology/media, worship nights and Enroca worship channel; declaration also affirms the ancient creeds.",
+      "leadership_contact": "Fabián Varón y Adriana Cabezas (Pastores Casa Roca Garzón)"
+    },
+    {
+      "id": "CO-CH-000536",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Moderately Contemporary",
+      "communion_usage_evidence": "Declaration of faith: the Lord's Supper is an ordinance, a memorial administered with bread and wine; no frequency or serving method stated. Site stresses modern technology/media, worship nights and Enroca worship channel; declaration also affirms the ancient creeds.",
+      "leadership_contact": "José y Luz Janet Peña (Pastores Casa Roca Girardot)"
+    },
+    {
+      "id": "CO-CH-000628",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "MP Music, official band since 2017 (rock, pop, contemporary sounds); revival, youth and family celebrations. No Santa Cena / communion mention found on the site.",
+      "leadership_contact": "Yonier y Yuleidy Ruiz (pastores)"
+    },
+    {
+      "id": "CO-CH-000207",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "Pentecostal megachurch site: Friday and Sunday services, mass events (Congreso Mundial de Avivamiento ~25,000 pastors and leaders), TV/radio, app and online sermons. No Santa Cena / communion page or mention found on the site.",
+      "leadership_contact": "Pastores Ricardo y Ma. Patricia Rodríguez (founders and senior pastors, Centro Mundial de Avivamiento)"
+    },
+    {
+      "id": "CO-CH-000538",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Moderately Contemporary",
+      "communion_usage_evidence": "Declaration of faith: the Lord's Supper is an ordinance, a memorial administered with bread and wine; no frequency or serving method stated. Site stresses modern technology/media, worship nights and Enroca worship channel; declaration also affirms the ancient creeds.",
+      "leadership_contact": "Miller y Yolanda Villalobos (Pastores Casa Roca Ibagué)"
+    },
+    {
+      "id": "CO-CH-000627",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "MP Music, official band since 2017 (rock, pop, contemporary sounds); revival, youth and family celebrations. No Santa Cena / communion mention found on the site.",
+      "leadership_contact": "Antonio y Mónica Álvarez (pastores)"
+    },
+    {
+      "id": "CO-CH-000540",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Moderately Contemporary",
+      "communion_usage_evidence": "Declaration of faith: the Lord's Supper is an ordinance, a memorial administered with bread and wine; no frequency or serving method stated. Site stresses modern technology/media, worship nights and Enroca worship channel; declaration also affirms the ancient creeds.",
+      "leadership_contact": "Fabian y Ana Castillo (Pastores Casa Roca Manizales)"
+    },
+    {
+      "id": "CO-CH-000208",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "Pentecostal megachurch site: Friday and Sunday services, mass events (Congreso Mundial de Avivamiento ~25,000 pastors and leaders), TV/radio, app and online sermons. No Santa Cena / communion page or mention found on the site.",
+      "leadership_contact": "Pastores Ricardo y Ma. Patricia Rodríguez (founders and senior pastors, Centro Mundial de Avivamiento)"
+    },
+    {
+      "id": "CO-CH-000226",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "Su Presencia Worship band; 'En qué creemos' describes worship with singing, raised hands, clapping, dance and instruments; youth/young-adult ministries (NxtWave, Unbroken). No Santa Cena / communion mention found on the site.",
+      "leadership_contact": "Andrés y Rocío Corson (pastores y fundadores, El Lugar de Su Presencia)"
+    },
+    {
+      "id": "CO-CH-000541",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Moderately Contemporary",
+      "communion_usage_evidence": "Declaration of faith: the Lord's Supper is an ordinance, a memorial administered with bread and wine; no frequency or serving method stated. Site stresses modern technology/media, worship nights and Enroca worship channel; declaration also affirms the ancient creeds.",
+      "leadership_contact": "Ricardo y Diana Arguello (Pastores Casa Roca Medellín)"
+    },
+    {
+      "id": "CO-CH-000626",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "MP Music, official band since 2017 (rock, pop, contemporary sounds); revival, youth and family celebrations. No Santa Cena / communion mention found on the site.",
+      "leadership_contact": "Emerson y Angela María Wilches (pastores)"
+    },
+    {
+      "id": "CO-CH-000209",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "Pentecostal megachurch site: Friday and Sunday services, mass events (Congreso Mundial de Avivamiento ~25,000 pastors and leaders), TV/radio, app and online sermons. No Santa Cena / communion page or mention found on the site.",
+      "leadership_contact": "Pastores Ricardo y Ma. Patricia Rodríguez (founders and senior pastors, Centro Mundial de Avivamiento)"
+    },
+    {
+      "id": "CO-CH-000542",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Moderately Contemporary",
+      "communion_usage_evidence": "Declaration of faith: the Lord's Supper is an ordinance, a memorial administered with bread and wine; no frequency or serving method stated. Site stresses modern technology/media, worship nights and Enroca worship channel; declaration also affirms the ancient creeds.",
+      "leadership_contact": "Alejandro y Karol Sabogal (Pastores Casa Roca Montería)"
+    },
+    {
+      "id": "CO-CH-000210",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "Pentecostal megachurch site: Friday and Sunday services, mass events (Congreso Mundial de Avivamiento ~25,000 pastors and leaders), TV/radio, app and online sermons. No Santa Cena / communion page or mention found on the site.",
+      "leadership_contact": "Pastores Ricardo y Ma. Patricia Rodríguez (founders and senior pastors, Centro Mundial de Avivamiento)"
+    },
+    {
+      "id": "CO-CH-000543",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Moderately Contemporary",
+      "communion_usage_evidence": "Declaration of faith: the Lord's Supper is an ordinance, a memorial administered with bread and wine; no frequency or serving method stated. Site stresses modern technology/media, worship nights and Enroca worship channel; declaration also affirms the ancient creeds.",
+      "leadership_contact": "Javier y Angélica Ortegón (Pastores Casa Roca Neiva)"
+    },
+    {
+      "id": "CO-CH-000625",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "MP Music, official band since 2017 (rock, pop, contemporary sounds); revival, youth and family celebrations. No Santa Cena / communion mention found on the site.",
+      "leadership_contact": "Jorge Hernán y Albali Salazar (pastores)"
+    },
+    {
+      "id": "CO-CH-000622",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "MP Music, official band since 2017 (rock, pop, contemporary sounds); revival, youth and family celebrations. No Santa Cena / communion mention found on the site.",
+      "leadership_contact": "Diego y Libeth Yandún (pastores)"
+    },
+    {
+      "id": "CO-CH-000631",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "MP Music, official band since 2017 (rock, pop, contemporary sounds); revival, youth and family celebrations. No Santa Cena / communion mention found on the site.",
+      "leadership_contact": "Héctor e Indira Fernández (pastores)"
+    },
+    {
+      "id": "CO-CH-000211",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "Pentecostal megachurch site: Friday and Sunday services, mass events (Congreso Mundial de Avivamiento ~25,000 pastors and leaders), TV/radio, app and online sermons. No Santa Cena / communion page or mention found on the site.",
+      "leadership_contact": "Pastores Ricardo y Ma. Patricia Rodríguez (founders and senior pastors, Centro Mundial de Avivamiento)"
+    },
+    {
+      "id": "CO-CH-000544",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Moderately Contemporary",
+      "communion_usage_evidence": "Declaration of faith: the Lord's Supper is an ordinance, a memorial administered with bread and wine; no frequency or serving method stated. Site stresses modern technology/media, worship nights and Enroca worship channel; declaration also affirms the ancient creeds.",
+      "leadership_contact": "Eduardo y Teresa Rojas (Pastores Casa Roca Pasto)"
+    },
+    {
+      "id": "CO-CH-000212",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "Pentecostal megachurch site: Friday and Sunday services, mass events (Congreso Mundial de Avivamiento ~25,000 pastors and leaders), TV/radio, app and online sermons. No Santa Cena / communion page or mention found on the site.",
+      "leadership_contact": "Pastores Ricardo y Ma. Patricia Rodríguez (founders and senior pastors, Centro Mundial de Avivamiento)"
+    },
+    {
+      "id": "CO-CH-000545",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Moderately Contemporary",
+      "communion_usage_evidence": "Declaration of faith: the Lord's Supper is an ordinance, a memorial administered with bread and wine; no frequency or serving method stated. Site stresses modern technology/media, worship nights and Enroca worship channel; declaration also affirms the ancient creeds.",
+      "leadership_contact": "Juan Carlos y Thalía Correa (Pastores Casa Roca Pereira)"
+    },
+    {
+      "id": "CO-CH-000213",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "Pentecostal megachurch site: Friday and Sunday services, mass events (Congreso Mundial de Avivamiento ~25,000 pastors and leaders), TV/radio, app and online sermons. No Santa Cena / communion page or mention found on the site.",
+      "leadership_contact": "Pastores Ricardo y Ma. Patricia Rodríguez (founders and senior pastors, Centro Mundial de Avivamiento)"
+    },
+    {
+      "id": "CO-CH-000546",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Moderately Contemporary",
+      "communion_usage_evidence": "Declaration of faith: the Lord's Supper is an ordinance, a memorial administered with bread and wine; no frequency or serving method stated. Site stresses modern technology/media, worship nights and Enroca worship channel; declaration also affirms the ancient creeds.",
+      "leadership_contact": "Hugo y Constanza Jácome (Pastores Casa Roca Popayán)"
+    },
+    {
+      "id": "CO-CH-000623",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "MP Music, official band since 2017 (rock, pop, contemporary sounds); revival, youth and family celebrations. No Santa Cena / communion mention found on the site.",
+      "leadership_contact": "Jesús y Norha Torres (pastores)"
+    },
+    {
+      "id": "CO-CH-000214",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "Pentecostal megachurch site: Friday and Sunday services, mass events (Congreso Mundial de Avivamiento ~25,000 pastors and leaders), TV/radio, app and online sermons. No Santa Cena / communion page or mention found on the site.",
+      "leadership_contact": "Pastores Ricardo y Ma. Patricia Rodríguez (founders and senior pastors, Centro Mundial de Avivamiento)"
+    },
+    {
+      "id": "CO-CH-000539",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Moderately Contemporary",
+      "communion_usage_evidence": "Declaration of faith: the Lord's Supper is an ordinance, a memorial administered with bread and wine; no frequency or serving method stated. Site stresses modern technology/media, worship nights and Enroca worship channel; declaration also affirms the ancient creeds.",
+      "leadership_contact": "Hernán y Claudia Estrada (Pastores Casa Roca Llanogrande)"
+    },
+    {
+      "id": "CO-CH-000215",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "Pentecostal megachurch site: Friday and Sunday services, mass events (Congreso Mundial de Avivamiento ~25,000 pastors and leaders), TV/radio, app and online sermons. No Santa Cena / communion page or mention found on the site.",
+      "leadership_contact": "Pastores Ricardo y Ma. Patricia Rodríguez (founders and senior pastors, Centro Mundial de Avivamiento)"
+    },
+    {
+      "id": "CO-CH-000216",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "Pentecostal megachurch site: Friday and Sunday services, mass events (Congreso Mundial de Avivamiento ~25,000 pastors and leaders), TV/radio, app and online sermons. No Santa Cena / communion page or mention found on the site.",
+      "leadership_contact": "Pastores Ricardo y Ma. Patricia Rodríguez (founders and senior pastors, Centro Mundial de Avivamiento)"
+    },
+    {
+      "id": "CO-CH-000217",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "Pentecostal megachurch site: Friday and Sunday services, mass events (Congreso Mundial de Avivamiento ~25,000 pastors and leaders), TV/radio, app and online sermons. No Santa Cena / communion page or mention found on the site.",
+      "leadership_contact": "Pastores Ricardo y Ma. Patricia Rodríguez (founders and senior pastors, Centro Mundial de Avivamiento)"
+    },
+    {
+      "id": "CO-CH-000548",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Moderately Contemporary",
+      "communion_usage_evidence": "Declaration of faith: the Lord's Supper is an ordinance, a memorial administered with bread and wine; no frequency or serving method stated. Site stresses modern technology/media, worship nights and Enroca worship channel; declaration also affirms the ancient creeds.",
+      "leadership_contact": "Carlos y Solmar Muñoz (Pastores Casa Roca Santa Marta)"
+    },
+    {
+      "id": "CO-CH-000621",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "MP Music, official band since 2017 (rock, pop, contemporary sounds); revival, youth and family celebrations. No Santa Cena / communion mention found on the site.",
+      "leadership_contact": "Rubén Andrey Arboleda y Angie Rivera (pastores)"
+    },
+    {
+      "id": "CO-CH-000549",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Moderately Contemporary",
+      "communion_usage_evidence": "Declaration of faith: the Lord's Supper is an ordinance, a memorial administered with bread and wine; no frequency or serving method stated. Site stresses modern technology/media, worship nights and Enroca worship channel; declaration also affirms the ancient creeds.",
+      "leadership_contact": "Juan y Jimena Paternina (Pastores Casa Roca Sincelejo)"
+    },
+    {
+      "id": "CO-CH-000550",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Moderately Contemporary",
+      "communion_usage_evidence": "Declaration of faith: the Lord's Supper is an ordinance, a memorial administered with bread and wine; no frequency or serving method stated. Site stresses modern technology/media, worship nights and Enroca worship channel; declaration also affirms the ancient creeds.",
+      "leadership_contact": "Wilson y Marta Parra (Pastores Casa Roca Sogamoso)"
+    },
+    {
+      "id": "CO-CH-000218",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "Pentecostal megachurch site: Friday and Sunday services, mass events (Congreso Mundial de Avivamiento ~25,000 pastors and leaders), TV/radio, app and online sermons. No Santa Cena / communion page or mention found on the site.",
+      "leadership_contact": "Pastores Ricardo y Ma. Patricia Rodríguez (founders and senior pastors, Centro Mundial de Avivamiento)"
+    },
+    {
+      "id": "CO-CH-000620",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "MP Music, official band since 2017 (rock, pop, contemporary sounds); revival, youth and family celebrations. No Santa Cena / communion mention found on the site.",
+      "leadership_contact": "Oscar y Nelly Mena (pastores)"
+    },
+    {
+      "id": "CO-CH-000551",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Moderately Contemporary",
+      "communion_usage_evidence": "Declaration of faith: the Lord's Supper is an ordinance, a memorial administered with bread and wine; no frequency or serving method stated. Site stresses modern technology/media, worship nights and Enroca worship channel; declaration also affirms the ancient creeds.",
+      "leadership_contact": "Carlos y Vianey Orduz (Pastores Casa Roca Tunja)"
+    },
+    {
+      "id": "CO-CH-000552",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Moderately Contemporary",
+      "communion_usage_evidence": "Declaration of faith: the Lord's Supper is an ordinance, a memorial administered with bread and wine; no frequency or serving method stated. Site stresses modern technology/media, worship nights and Enroca worship channel; declaration also affirms the ancient creeds.",
+      "leadership_contact": "Jaime y Adriana Blanco (Pastores Casa Roca Valledupar)"
+    },
+    {
+      "id": "CO-CH-000219",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "Pentecostal megachurch site: Friday and Sunday services, mass events (Congreso Mundial de Avivamiento ~25,000 pastors and leaders), TV/radio, app and online sermons. No Santa Cena / communion page or mention found on the site.",
+      "leadership_contact": "Pastores Ricardo y Ma. Patricia Rodríguez (founders and senior pastors, Centro Mundial de Avivamiento)"
+    },
+    {
+      "id": "CO-CH-000220",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "Pentecostal megachurch site: Friday and Sunday services, mass events (Congreso Mundial de Avivamiento ~25,000 pastors and leaders), TV/radio, app and online sermons. No Santa Cena / communion page or mention found on the site.",
+      "leadership_contact": "Pastores Ricardo y Ma. Patricia Rodríguez (founders and senior pastors, Centro Mundial de Avivamiento)"
+    },
+    {
+      "id": "CO-CH-000553",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Moderately Contemporary",
+      "communion_usage_evidence": "Declaration of faith: the Lord's Supper is an ordinance, a memorial administered with bread and wine; no frequency or serving method stated. Site stresses modern technology/media, worship nights and Enroca worship channel; declaration also affirms the ancient creeds.",
+      "leadership_contact": "Jorge y Aida Prieto (Pastores Casa Roca Villavicencio)"
+    },
+    {
+      "id": "CO-CH-000221",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "Pentecostal megachurch site: Friday and Sunday services, mass events (Congreso Mundial de Avivamiento ~25,000 pastors and leaders), TV/radio, app and online sermons. No Santa Cena / communion page or mention found on the site.",
+      "leadership_contact": "Pastores Ricardo y Ma. Patricia Rodríguez (founders and senior pastors, Centro Mundial de Avivamiento)"
+    },
+    {
+      "id": "CO-CH-000554",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Moderately Contemporary",
+      "communion_usage_evidence": "Declaration of faith: the Lord's Supper is an ordinance, a memorial administered with bread and wine; no frequency or serving method stated. Site stresses modern technology/media, worship nights and Enroca worship channel; declaration also affirms the ancient creeds.",
+      "leadership_contact": "Alfonso y Alba Chavarro (Pastores Casa Roca Yopal)"
+    },
+    {
+      "id": "CO-CH-000616",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "communion_cup_usage": "Potentially Compatible",
+      "ecclesiastical_style": "Contemporary",
+      "communion_usage_evidence": "MP Music, official band since 2017 (rock, pop, contemporary sounds); revival, youth and family celebrations. No Santa Cena / communion mention found on the site. Founders page: community of more than 25,000 members.",
+      "leadership_contact": "Apóstol John Milton Rodríguez y Profeta Norma Stella Ruiz (pastores fundadores)",
+      "number_of_campuses": 22,
+      "verified_attendance": 25000,
+      "general_email": "contactenos@misionpaz.org",
+      "facebook": "https://www.facebook.com/share/1J1roN6UnJ/"
+    }
+  ],
+  "churches": [],
+  "networks": [],
+  "distributors": [],
+  "excluded": []
+}

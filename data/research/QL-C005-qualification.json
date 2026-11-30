@@ -1,0 +1,702 @@
+{
+ "batch": {
+  "batch_id": "QL-C005",
+  "country": "MULTI",
+  "region": null,
+  "city_area": null,
+  "denomination_network": null,
+  "source_names": [
+   "Official church websites"
+  ],
+  "keywords": [
+   "communion",
+   "Abendmahl",
+   "nattvard",
+   "Santa Ceia",
+   "leadership",
+   "Sundays"
+  ],
+  "research_date": "2026-11-30",
+  "records_identified": 72,
+  "duplicates_removed": 0,
+  "organisations_excluded": 0,
+  "research_phase": "C - Commercial Qualification",
+  "research_status": "Completed",
+  "remaining_research": "Unreachable sites to retry from another network: PT-CH-000003, PT-CH-000004, PT-CH-000010, PT-CH-000002, PT-CH-000015, ES-CH-000443, ES-CH-000444, ES-CH-000445, CH-CH-000127, CH-CH-000126, CH-CH-000115, CH-CH-000113, GB-CH-000952, GB-CH-000889",
+  "next_action": "Retry unreachable sites (web filter / certificate / app-only pages) from a different network or via social media; contact qualified churches about communion cup format.",
+  "notes": "72 high-priority churches qualified from their own websites. No direct individual or pre-filled cup evidence found."
+ },
+ "churches": [],
+ "networks": [],
+ "distributors": [],
+ "excluded": [],
+ "updates": [
+  {
+   "id": "NO-CH-000359",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site; Sunday services 12:00, Lifegroups, Kidz and Youth ministries",
+   "leadership_contact": "Jostein Sannes (Pastor)",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "PL-CH-000415",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site; church meets in Galeria Bemowo shopping centre, history page says up to 120 people with children at peak",
+   "verified_attendance": 120,
+   "leadership_contact": "Adam Duliński (Pastor Przełożony / senior pastor); Marcin Beluch (Pastor)",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "PT-CH-000006",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Recorded services list a 'Culto Celebração Santa Ceia' (communion celebration service); frequency not stated",
+   "leadership_contact": "Pastor Maycon & Pastora Elisangela (founding pastors)",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "PT-CH-000003",
+   "data_confidence": "Low",
+   "communion_usage_evidence": "Website unreachable (domain does not resolve)"
+  },
+  {
+   "id": "PT-CH-000004",
+   "data_confidence": "Low",
+   "communion_usage_evidence": "Website unreachable (InPeace app page with no readable content)"
+  },
+  {
+   "id": "PT-CH-000007",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site; Sunday celebration services 10:00 and 19:00, Culto FÉ, SHINE and HERO youth services",
+   "leadership_contact": "Pr. João Evangelista & Pra. Gisela Evangelista (Pastors)",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "PT-CH-000010",
+   "data_confidence": "Low",
+   "communion_usage_evidence": "Website unreachable (blocked by web filter as newly registered domain; domain may have changed hands)"
+  },
+  {
+   "id": "PT-CH-000014",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Linktree page only (no full website); lists Sunday celebrations 10:00 and 19:00, Culto Hope, Culto Fé and GCs; no communion information",
+   "source_type": "Official website",
+   "data_confidence": "Medium",
+   "instagram": "https://www.instagram.com/sintralagoinha.pt"
+  },
+  {
+   "id": "PT-CH-000002",
+   "data_confidence": "Low",
+   "communion_usage_evidence": "Website unreachable (InPeace app page with no readable content)"
+  },
+  {
+   "id": "PT-CH-000015",
+   "data_confidence": "Low",
+   "communion_usage_evidence": "Website unreachable (page only redirects to an InPeace app page with no readable content)"
+  },
+  {
+   "id": "SK-CH-000007",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site; Sunday services 10:00 with kids programme and YouTube livestream; part of Apostolic Church in Slovakia (locations Bratislava, Pezinok, international branch)",
+   "number_of_campuses": 3,
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "instagram": "https://www.instagram.com/citychurch.sk/"
+  },
+  {
+   "id": "SK-CH-000008",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site; English-speaking church, Sunday services 10:30 and 13:00 with '30 minutes of uplifting worship', casual dress",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "facebook": "https://www.facebook.com/citychurchinternationalbratislava"
+  },
+  {
+   "id": "ES-CH-000443",
+   "data_confidence": "Low",
+   "communion_usage_evidence": "Website unreachable (InPeace app page with no readable content (HTTP 403))"
+  },
+  {
+   "id": "ES-CH-000444",
+   "data_confidence": "Low",
+   "communion_usage_evidence": "Website unreachable (blocked by web filter as newly registered domain; domain may have changed hands)"
+  },
+  {
+   "id": "ES-CH-000445",
+   "data_confidence": "Low",
+   "communion_usage_evidence": "Website unreachable (InPeace app page with no readable content)"
+  },
+  {
+   "id": "SE-CH-000312",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site; Sunday services 16:00 in Frihamnskyrkan with lovsång (worship), preaching and prayer",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "facebook": "https://www.facebook.com/gbgvineyard/",
+   "instagram": "https://www.instagram.com/goteborgvineyard/"
+  },
+  {
+   "id": "SE-CH-000339",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "I'm New page: services about 75 minutes with worship, preaching, prayer, and 'once a month we celebrate communion' (en gång i månaden firar nattvard)",
+   "communion_frequency": "Monthly",
+   "number_of_campuses": 3,
+   "leadership_contact": "Per-Johan & Ulrica Stenstrand (Pastors and founders)",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "CH-CH-000118",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site; Sunday service with worship band/tech team, shared lunch, Tigrinya service",
+   "leadership_contact": "Boris Eichenberger (Gemeindeleiter)",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "CH-CH-000116",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site; Sunday services 10:30 with lunch, kids & teens programme, livestream; hall for up to 500 guests",
+   "leadership_contact": "Jonathan Schneider (Leitender Pastor); Stefanie Schneider (Leitende Pastorin)",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "CH-CH-000127",
+   "data_confidence": "Low",
+   "communion_usage_evidence": "Website unreachable (certificate error; redirects to a newly registered domain blocked by web filter)"
+  },
+  {
+   "id": "CH-CH-000114",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site; livestreamed services, worship team",
+   "leadership_contact": "Daniel Rohner (Pastor); Juerg Hostettler (Pastor)",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "CH-CH-000128",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site; Sunday services 10:00 (Apotheker) and 17:00 & 19:00 (EGW), worship nights, prophetic conference",
+   "leadership_contact": "Leitungsteam: David Grebasch, Matthias Bühlmann, Andrea di Meglio, Marius Bühlmann, Elena Eskandar, Stefanie Grolimund",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "CH-CH-000123",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site; Sunday services incl. 'Gottesdienst mit amerikanischem Büffet', SOZO ministry",
+   "source_type": "Official website",
+   "data_confidence": "Medium"
+  },
+  {
+   "id": "CH-CH-000126",
+   "data_confidence": "Low",
+   "communion_usage_evidence": "Website unreachable (blocked by web filter as newly registered domain; domain may have changed hands)"
+  },
+  {
+   "id": "CH-CH-000121",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Service page: 'at least once a month there is the opportunity to celebrate communion' (mindestens einmal im Monat ... Abendmahl); contemporary worship music",
+   "communion_frequency": "Monthly",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "CH-CH-000119",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Service page: 'celebrate communion together (every 2nd Sunday of the month)' (jeden 2. Sonntag im Monat)",
+   "communion_frequency": "Monthly",
+   "leadership_contact": "Lydia & Edwin Siegenthaler (Hauptleitung / lead couple)",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "CH-CH-000130",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site; services every second Sunday at Focus Hotel Sursee with modern worship songs; about 30 adults and as many children",
+   "verified_attendance": 60,
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "CH-CH-000115",
+   "data_confidence": "Low",
+   "communion_usage_evidence": "Website unreachable (certificate does not match the domain)"
+  },
+  {
+   "id": "CH-CH-000113",
+   "data_confidence": "Low",
+   "communion_usage_evidence": "Website unreachable (script-only page with no readable content)"
+  },
+  {
+   "id": "CH-CH-000077",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site; Sunday services 10:15 in Zürich and Horgen with kids programme, livestream, English/Spanish translation",
+   "number_of_campuses": 2,
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "CH-CH-000129",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site; Sunday service 10:10 in Zürich Oerlikon, over 20 nations in the congregation",
+   "leadership_contact": "Leitungsteam: Olivier, Irene, Julia, Marlin (first names as published)",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "GB-CH-000902",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion frequency on site; annual 'Covenant Meal' event; Sunday 10:45 at Archbishop's School",
+   "leadership_contact": "Jim Denison (Team Leader, founder with Korenne)",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "general_email": "admin@canterburyvineyard.com",
+   "facebook": "https://www.facebook.com/CanterburyVineyard/",
+   "instagram": "https://www.instagram.com/canterburyvineyard/"
+  },
+  {
+   "id": "GB-CH-000905",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site; multi-site church of about 1300 people across Aberdeen City and Aberdeenshire",
+   "verified_attendance": 1300,
+   "number_of_campuses": 7,
+   "leadership_contact": "Scott & Sarah (Lead Pastors)",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "website": "https://www.catalyst.vin",
+   "facebook": "https://www.facebook.com/catalystvineyardchurchuk",
+   "instagram": "https://www.instagram.com/catalystvineyard_church_uk/"
+  },
+  {
+   "id": "GB-CH-000915",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site; Sundays page: 'sung worship led by the band', words on screens",
+   "number_of_campuses": 2,
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "facebook": "https://www.facebook.com/centralvineyard",
+   "instagram": "https://www.instagram.com/centralvineyard/"
+  },
+  {
+   "id": "GB-CH-000922",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion frequency on site; every service has 20-30 minutes of sung worship",
+   "leadership_contact": "Phil & Lisa Crosby (Senior Pastors)",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "general_email": "info@darlington.church",
+   "phone": "+44 1325 625035",
+   "facebook": "https://www.facebook.com/darlingtonvineyard"
+  },
+  {
+   "id": "GB-CH-000933",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Join-a-team page lists a 'Serving communion' team; frequency not stated",
+   "leadership_contact": "Lorna & Duncan Owen (Senior Pastors)",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "facebook": "https://www.facebook.com/epsomvineyard/",
+   "instagram": "https://www.instagram.com/epsomvineyard/"
+  },
+  {
+   "id": "GB-CH-000937",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site; Sundays 10:30 at The Stannary, Penryn Campus; worship nights",
+   "leadership_contact": "Nathan & Ruth Gilbert (Lead Pastors)",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "GB-CH-000952",
+   "data_confidence": "Low",
+   "communion_usage_evidence": "Website unreachable (blocked by web filter as newly registered domain; domain may have changed hands)"
+  },
+  {
+   "id": "GB-CH-000971",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site; about 350 adults and children, Sunday 10:30 at Wallsend and Marley Hill",
+   "verified_attendance": 350,
+   "number_of_campuses": 2,
+   "leadership_contact": "David & Nicola Bass (Senior Pastors)",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "facebook": "https://www.facebook.com/Lifevineyarduk",
+   "instagram": "https://www.instagram.com/lifevineyarduk/"
+  },
+  {
+   "id": "GB-CH-000988",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site; Sundays at Feltham, Staines and Walton",
+   "number_of_campuses": 3,
+   "leadership_contact": "Andy & Bethan Chapman (Senior Pastors)",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "facebook": "https://www.facebook.com/riversidevineyard",
+   "instagram": "https://www.instagram.com/riverside_vineyard/"
+  },
+  {
+   "id": "GB-CH-001009",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site; informal Sunday services 10:30 with worship, talk and ministry time at Wilcombe Primary School (home page intermittently unavailable)",
+   "leadership_contact": "Jodie & Joff (Interim Pastors)",
+   "source_type": "Official website",
+   "data_confidence": "Medium"
+  },
+  {
+   "id": "GB-CH-001019",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site; sites in Balham, Battersea and West Side; own worship team releases songs",
+   "number_of_campuses": 3,
+   "leadership_contact": "Steve & Viv Bateman (Lead Pastors)",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "facebook": "https://www.facebook.com/vineyard61church",
+   "instagram": "https://www.instagram.com/vineyard61church/"
+  },
+  {
+   "id": "GB-CH-000887",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site; 'informal worship, sharing, biblical teaching' Sundays 10:45 at Preston Road Community Centre",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "GB-CH-000968",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site; two Sunday family gatherings 9:30 and 11:30 with livestream",
+   "leadership_contact": "Andrew Masters (Senior Pastor); Chris McNaught (Lead Pastor)",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "instagram": "https://www.instagram.com/lvvchurch/"
+  },
+  {
+   "id": "GB-CH-000889",
+   "data_confidence": "Low",
+   "communion_usage_evidence": "Website unreachable (HTTP 500 server error)"
+  },
+  {
+   "id": "GB-CH-000939",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site",
+   "leadership_contact": "Caleb Pedersen (Senior Leader)",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "GB-CH-000890",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site",
+   "leadership_contact": "James Tweats (Senior Pastor)",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "facebook": "https://www.facebook.com/aylesburyvineyard",
+   "instagram": "https://www.instagram.com/aylesburyvineyard/"
+  },
+  {
+   "id": "GB-CH-000891",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site",
+   "leadership_contact": "Ben & Rebecca Cupples (lead the team)",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "general_email": "hello@bangorvineyard.co.uk",
+   "facebook": "https://www.facebook.com/bangorvineyard",
+   "instagram": "https://www.instagram.com/bangorvineyard/"
+  },
+  {
+   "id": "GB-CH-000892",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Services page: Sunday 09:30 and 11:30 'relaxed family environment with sung worship, talk, prayer, monthly communion'",
+   "communion_frequency": "Monthly",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "facebook": "https://www.facebook.com/belfastcityvineyard/",
+   "instagram": "https://www.instagram.com/bcvchurch/"
+  },
+  {
+   "id": "GB-CH-001014",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site; sites Crowthorne, Sandhurst and monthly Lates in Wokingham",
+   "number_of_campuses": 3,
+   "leadership_contact": "Nino & Debbie Moscardini (Senior Pastors)",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "facebook": "https://www.facebook.com/vineyard25",
+   "instagram": "https://www.instagram.com/vineyard25church/"
+  },
+  {
+   "id": "GB-CH-001015",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site",
+   "leadership_contact": "Nino & Debbie Moscardini (Senior Pastors, based at Crowthorne); Emily & Nick (Assistant Pastors - Crowthorne)",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "facebook": "https://www.facebook.com/vineyard25",
+   "instagram": "https://www.instagram.com/vineyard25church/"
+  },
+  {
+   "id": "GB-CH-001016",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site; Lates gathering monthly 6:30pm at Pinewood Theatre, Wokingham",
+   "leadership_contact": "Helen & Steve (Site Pastors - Lates)",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "facebook": "https://www.facebook.com/vineyard25",
+   "instagram": "https://www.instagram.com/vineyard25church/"
+  },
+  {
+   "id": "GB-CH-000751",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion frequency on site; beliefs mention 'breaking of bread'; Sunday service 11am",
+   "leadership_contact": "Tim & Nicola Douglass (Lead Pastors, Hillsong UK)",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "GB-CH-000893",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site; City Centre site 10:30am and 5pm",
+   "number_of_campuses": 4,
+   "leadership_contact": "Andrew & Rosie McNeil (Senior Pastors); Jon Solway (Associate Pastor, City Centre PM site)",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "facebook": "https://www.facebook.com/vineyardbham",
+   "instagram": "https://www.instagram.com/vineyardbham/"
+  },
+  {
+   "id": "GB-CH-000894",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site; East site 3:30pm at St Michael's Church Centre",
+   "number_of_campuses": 4,
+   "leadership_contact": "Andrew & Rosie McNeil (Senior Pastors)",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "GB-CH-000895",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site; North site 10:30am at Heart of England YMCA",
+   "number_of_campuses": 4,
+   "leadership_contact": "Andrew & Rosie McNeil (Senior Pastors); Cap & Jo Ramdas-Harsia (Site Pastors, North)",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "GB-CH-000896",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site; South site 10:30am at UoB School",
+   "number_of_campuses": 4,
+   "leadership_contact": "Andrew & Rosie McNeil (Senior Pastors)",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "GB-CH-001036",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site",
+   "leadership_contact": "Bethany Burrage (Senior Pastor)",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "facebook": "https://www.facebook.com/TheWAVC",
+   "instagram": "https://www.instagram.com/westwavc"
+  },
+  {
+   "id": "GB-CH-001037",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Teams page: 'The Communion team is responsible for setting up our communion tables with bread and wine on the Sundays when we share communion'; frequency and cup type not stated",
+   "number_of_campuses": 2,
+   "leadership_contact": "Mark & Louise Williams (Senior Pastors)",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "facebook": "https://www.facebook.com/westsuffolkvineyard",
+   "instagram": "https://www.instagram.com/westsuffolkvineyard"
+  },
+  {
+   "id": "GB-CH-000901",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site",
+   "leadership_contact": "Mark & Jude Harbour (Senior Pastors)",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "facebook": "https://www.facebook.com/CambridgeVineyardChurch",
+   "instagram": "https://www.instagram.com/cambridge_vineyard_church/"
+  },
+  {
+   "id": "GB-CH-000904",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site; informal Sunday service 10:30",
+   "leadership_contact": "Paul & Chantel Daniels (Senior Pastors)",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "facebook": "https://www.facebook.com/carrickvineyard/",
+   "instagram": "https://www.instagram.com/carrickfergusvineyard/"
+  },
+  {
+   "id": "GB-CH-000978",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site",
+   "leadership_contact": "Andy & Sharon Millar (Pastors)",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "facebook": "https://www.facebook.com/medwayvineyard"
+  },
+  {
+   "id": "GB-CH-000916",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site",
+   "leadership_contact": "Libby & Graham Woodward (Senior Pastors)",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "facebook": "https://www.facebook.com/chelmsfordvineyard/",
+   "instagram": "https://www.instagram.com/chelmsfordvineyard/"
+  },
+  {
+   "id": "GB-CH-000931",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "Home page: meets every Sunday 10am, 'informal, welcoming and involves a mix of spirit-filled worship, relevant and real Bible teaching, communion and prayer ministry'",
+   "communion_frequency": "Weekly",
+   "leadership_contact": "Mark Bailey (Pastor, Chair); Karen Bailey (Pastor)",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "facebook": "https://www.facebook.com/EncounterVineyardWinchcombe"
+  },
+  {
+   "id": "GB-CH-001018",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site; Sunday 10:30 at University of Chester Exton Park",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "facebook": "https://www.facebook.com/vineyard53/",
+   "instagram": "https://www.instagram.com/vineyard53/"
+  },
+  {
+   "id": "GB-CH-000913",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site; Sunday 10:30, auditorium for up to 900",
+   "leadership_contact": "Laura Bell (Senior Pastor)",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "GB-CH-000919",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion frequency on site; Sunday morning, afternoon and neighbourhood gatherings",
+   "leadership_contact": "Nick & Vicki Sutton (Senior Leaders)",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "facebook": "https://www.facebook.com/coventryvineyard/",
+   "instagram": "https://www.instagram.com/coventryvineyard/"
+  },
+  {
+   "id": "GB-CH-000753",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion frequency on site; beliefs mention 'breaking of bread'",
+   "leadership_contact": "Dez & Terry Da Silva (Croydon team, as published); Tim & Nicola Douglass (Lead Pastors, Hillsong UK)",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "GB-CH-000903",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site",
+   "leadership_contact": "Andy Fearon (Senior Leader & Director)",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "facebook": "https://www.facebook.com/carlislevineyardchurch",
+   "instagram": "https://www.instagram.com/welovecarlisle"
+  },
+  {
+   "id": "GB-CH-000941",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site; Dartford 1st, 2nd, 3rd & 5th Sundays 10:30; New Ash Green 2nd & 4th Sundays",
+   "number_of_campuses": 2,
+   "leadership_contact": "Glen & Amanda Blow (Senior Pastors)",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "facebook": "https://www.facebook.com/freedomvineyard",
+   "instagram": "https://www.instagram.com/freedomvineyard"
+  },
+  {
+   "id": "GB-CH-000943",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site",
+   "number_of_campuses": 2,
+   "leadership_contact": "Glen & Amanda Blow (Senior Pastors)",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "facebook": "https://www.facebook.com/freedomvineyard",
+   "instagram": "https://www.instagram.com/freedomvineyard"
+  },
+  {
+   "id": "GB-CH-001029",
+   "ecclesiastical_style": "Contemporary",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_usage_evidence": "No communion information on site; Sunday 10:30 at The Abbey CE Academy",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "facebook": "https://www.facebook.com/daventryvineyard"
+  }
+ ]
+}

@@ -1,0 +1,666 @@
+{
+  "batch": {
+    "batch_id": "QL-C006",
+    "country": "MULTI",
+    "region": null,
+    "city_area": null,
+    "denomination_network": "Vineyard Churches UK & Ireland; Hillsong Church UK",
+    "source_names": [
+      "Official church websites"
+    ],
+    "keywords": [
+      "communion",
+      "Sundays",
+      "meet the team",
+      "senior pastors",
+      "sites"
+    ],
+    "research_date": "2026-11-30",
+    "records_identified": 72,
+    "duplicates_removed": 0,
+    "organisations_excluded": 0,
+    "research_phase": "C - Commercial Qualification",
+    "research_status": "Completed",
+    "remaining_research": [],
+    "next_action": "Retry the 10 unreachable sites (Brentwood, Winchester, Hackney, SW London, Community Vineyard Manchester, Network Reading, Weardale, Wells, St Paul's, Worcester) from another network; confirm communion cup practice by phone/email outreach.",
+    "notes": "72 UK Vineyard/Hillsong records qualified from their own websites. No individual or pre-filled cup evidence published; communion frequency stated only by Garden City MK (most weeks) and Exeter (sometimes)."
+  },
+  "churches": [],
+  "networks": [],
+  "distributors": [],
+  "excluded": [],
+  "updates": [
+    {
+      "id": "GB-CH-000923",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Sundays page: 'sung worship led by the band', words on screen; no communion details published",
+      "leadership_contact": "Andrew & Jane (founding church leaders, previously Assistant Pastors at South Birmingham Vineyard)",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000940",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Official site read (home, Sundays/visit and team pages); no communion details published",
+      "leadership_contact": "Ben and Sian-Lee Ewan - Senior Pastors",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000985",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Official site read (home, Sundays/visit and team pages); no communion details published",
+      "leadership_contact": "Arthur and Sarah Goode - Lead Pastors",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-001027",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Sundays page: gathering at 11am for worship, prayer and teaching; no communion details published",
+      "leadership_contact": "Senior Leadership Team: Ally Moore, Sharon Moore, David Moore, Jonny Birnie, Paula Kelly, Steven Kelly (founded by Jason and Michelle Scott)",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000963",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Official site read (home, Sundays/visit and team pages); no communion details published",
+      "leadership_contact": "John & Joni Clarke - Senior Pastors",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000754",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Hillsong location page read (service details, kids, youth, team); no communion details published",
+      "leadership_contact": "Grant & Helene Erskine - Hillsong Edinburgh team",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000899",
+      "communion_usage_evidence": "Website unreachable",
+      "data_confidence": "Low",
+      "source_type": "Official website"
+    },
+    {
+      "id": "GB-CH-000987",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Official site read (home, Sundays/visit and team pages); no communion details published",
+      "leadership_contact": "Dave and Laura Smith - founders and Senior Pastors (also Essex & Kent Vineyard Area Leaders)",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000997",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Official site read (home, Sundays/visit and team pages); no communion details published",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000934",
+      "ecclesiastical_style": "Contemporary",
+      "communion_frequency": "Occasional",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Sunday Services page: band-led sung worship; 'Sometimes we share communion during this time'",
+      "leadership_contact": "Dave & Sarah - Senior Pastors",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000938",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "What-to-expect page: first Sunday all-age service with youth band; no communion details published",
+      "leadership_contact": "Guy & Esther Pritchard - Senior Pastors",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-001031",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Official site read (home, Sundays/visit and team pages); no communion details published",
+      "number_of_campuses": 2,
+      "leadership_contact": "Mark and Meg Searle - Senior Pastors; Marco & Felicity Carpagnano - Site Pastors, Frome",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000977",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Official site read (home, Sundays/visit and team pages); no communion details published",
+      "leadership_contact": "Paul & Steph Lowe - Church Leaders",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000755",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Hillsong location page read (service details, kids, youth, team); no communion details published",
+      "leadership_contact": "Delfin & Angela Posada - Location Pastors, Hillsong Guildford",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-001039",
+      "communion_usage_evidence": "Website unreachable",
+      "data_confidence": "Low",
+      "source_type": "Official website"
+    },
+    {
+      "id": "GB-CH-000954",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Official site read (home, Sundays/visit and team pages); no communion details published",
+      "leadership_contact": "Nik & Maggie Gee - Senior Pastors",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000886",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Official site read (home, Sundays/visit and team pages); no communion details published",
+      "leadership_contact": "Dave Wright - Senior Leader (with Rowena Wright)",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-001012",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Official site read (home, Sundays/visit and team pages); no communion details published",
+      "number_of_campuses": 2,
+      "leadership_contact": "Chuck and Taryn Freeland - Senior Pastors; AJ and Jenna - Site Pastors, Verso Hatfield",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000897",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Worship page: 'contemporary worship' led by a live music group or video, about 25 minutes; no communion details published",
+      "leadership_contact": "Andrew & Michelle - Senior Pastors",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000969",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Official site read (home, Sundays/visit and team pages); no communion details published",
+      "leadership_contact": "Tomas & Hetal Knowlson - Senior Pastors",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000979",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Official site read (home, Sundays/visit and team pages); no communion details published",
+      "leadership_contact": "Caroline & George Stannard - Senior Pastors",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000757",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Hillsong location page read (service details, kids, youth, team); no communion details published",
+      "leadership_contact": "Michael and Amy McGlynn - lead Hillsong Liverpool",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000752",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Hillsong location page read (service details, kids, youth, team); no communion details published",
+      "leadership_contact": "Benitho Onyemba - leads the Central London location",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000759",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Hillsong location page read (service details, kids, youth, team); no communion details published",
+      "leadership_contact": "Jerry Brown - Hillsong North London team",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000762",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Hillsong location page read (service details, kids, youth, team); no communion details published",
+      "leadership_contact": "Mary Abiola - Hillsong Southeast London team",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000763",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Hillsong location page read (service details, kids, youth, team); no communion details published",
+      "leadership_contact": "Jorden & Esther Bicknell - Hillsong Southwest London team",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000953",
+      "communion_usage_evidence": "Website unreachable",
+      "data_confidence": "Low",
+      "source_type": "Official website"
+    },
+    {
+      "id": "GB-CH-000955",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Official site read (home, Sundays/visit and team pages); no communion details published",
+      "number_of_campuses": 2,
+      "leadership_contact": "Simon Clinton - Senior Pastor; Alison Klufio - Site Pastor E15",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000956",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Official site read (home, Sundays/visit and team pages); no communion details published",
+      "number_of_campuses": 2,
+      "leadership_contact": "Simon Clinton - Senior Pastor; Yaw Sarpong - Site Pastor E12 (Manor Park)",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000957",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Official site read (home, Sundays/visit and team pages); no communion details published",
+      "number_of_campuses": 2,
+      "leadership_contact": "Simon Clinton - Senior Pastor; Alison Klufio - Site Pastor E15 (Stratford)",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000975",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Official site read (home, Sundays/visit and team pages); no communion details published",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000989",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Official site read (home, Sundays/visit and team pages); no communion details published",
+      "number_of_campuses": 3,
+      "leadership_contact": "Andy & Bethan Chapman - Senior Pastors; Emilio & Tatiane Belo - Feltham Site Pastors",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-001002",
+      "communion_usage_evidence": "Website unreachable",
+      "data_confidence": "Low",
+      "source_type": "Official website"
+    },
+    {
+      "id": "GB-CH-001011",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Sundays page: worship and Bible teaching, 'We also often have a time of communion'",
+      "leadership_contact": "Becca and Paul Bickley - Senior Pastors",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-001020",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Official site read (home, Sundays/visit and team pages); no communion details published",
+      "number_of_campuses": 3,
+      "leadership_contact": "Steve & Viv Bateman - Lead Pastors; Isaac & Kimbrah Hiorns - Balham Site Pastors",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-001021",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Official site read (home, Sundays/visit and team pages); no communion details published",
+      "number_of_campuses": 3,
+      "leadership_contact": "Steve & Viv Bateman - Lead Pastors",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-001022",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Official site read (home, Sundays/visit and team pages); no communion details published",
+      "number_of_campuses": 3,
+      "leadership_contact": "Steve & Viv Bateman - Lead Pastors; Kelsey Thornton - Associate & West Side Site Pastor",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000918",
+      "communion_usage_evidence": "Website unreachable",
+      "data_confidence": "Low",
+      "source_type": "Official website"
+    },
+    {
+      "id": "GB-CH-000944",
+      "ecclesiastical_style": "Contemporary",
+      "communion_frequency": "Weekly",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Sundays page: informal gatherings, 25 minutes of band-led worship, 'most weeks we share communion towards the end of this time'",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000951",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Official site read (home, Sundays/visit and team pages); no communion details published",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000942",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Official site read (home, Sundays/visit and team pages); no communion details published",
+      "leadership_contact": "Glen & Amanda Blow - Senior Pastors",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000758",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Hillsong location page read (service details, kids, youth, team); no communion details published",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000972",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Official site read (home, Sundays/visit and team pages); no communion details published",
+      "verified_attendance": 350,
+      "number_of_campuses": 2,
+      "leadership_contact": "David and Nicola Bass - Senior Pastors; Geoff Dawson - Assistant Senior Pastor and Marley Hill site pastor",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000914",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Sundays page: sung worship led by the band, words on screens; no communion details published",
+      "number_of_campuses": 2,
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000947",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Home page read (three Sunday locations listed); no communion details published",
+      "number_of_campuses": 3,
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000962",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Home and Sundays pages read (Sundays 10:30am at Alderman White School, Bramcote); no communion details published",
+      "general_email": "hopevineyard@icloud.com",
+      "phone": "+44 7849 608756",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-001010",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Official site read (home, Sundays/visit and team pages); no communion details published",
+      "leadership_contact": "John Bodily - Senior Pastor",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-001017",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Official site read (home, Sundays/visit and team pages); no communion details published",
+      "leadership_contact": "Nino & Debbie Moscardini - Senior Pastors",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000760",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Hillsong location page read (service details, kids, youth, team); no communion details published",
+      "leadership_contact": "Simon & Sabine - Hillsong Oxford team",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000959",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Official site read (home, Sundays/visit and team pages); no communion details published",
+      "leadership_contact": "Josh & Katie Kay - Lead Pastors",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000761",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Hillsong location page read (service details, kids, youth, team); no communion details published",
+      "leadership_contact": "James Mowle - Hillsong Reading team (pastor)",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000981",
+      "communion_usage_evidence": "Website unreachable",
+      "data_confidence": "Low",
+      "source_type": "Official website"
+    },
+    {
+      "id": "GB-CH-000994",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Official site read (home, Sundays/visit and team pages); no communion details published",
+      "leadership_contact": "Alex & Karen Griffin - Senior Pastors",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-001013",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Official site read (home, Sundays/visit and team pages); no communion details published",
+      "number_of_campuses": 2,
+      "leadership_contact": "Chuck and Taryn Freeland - Senior Pastors",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000966",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Official site read (home, Sundays/visit and team pages); no communion details published",
+      "verified_attendance": 140,
+      "leadership_contact": "Jim & Rachel Cronin - Senior Pastors",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-001033",
+      "communion_usage_evidence": "Website unreachable",
+      "data_confidence": "Low",
+      "source_type": "Official website"
+    },
+    {
+      "id": "GB-CH-000999",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Official site read (home, Sundays/visit and team pages); no communion details published",
+      "leadership_contact": "Daniel Barnes - Lead Pastor",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-001004",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Sundays page: two Sunday services (9.30 & 11.15am), live streamed; no communion details published",
+      "leadership_contact": "Ross & Miriam - Senior Pastors",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000960",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Official site read (home, Sundays/visit and team pages); no communion details published",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-001001",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Home and About pages read (Sunday 10.30am at Overton Grange School, new 6pm evening service); no communion details published",
+      "leadership_contact": "Julian and Libby Arnold - Senior Pastors",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000990",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Official site read (home, Sundays/visit and team pages); no communion details published",
+      "number_of_campuses": 3,
+      "leadership_contact": "Andy & Bethan Chapman - Senior Pastors; Dave & Beth Heskin - Staines Site Pastors",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000756",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Hillsong location page read (service details, kids, youth, team); no communion details published",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-001030",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "About page: services 'relaxed and informal'; no communion details published",
+      "number_of_campuses": 2,
+      "leadership_contact": "Mark and Meg Searle - Senior Pastors",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-001032",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "About page: services 'relaxed and informal'; no communion details published",
+      "number_of_campuses": 2,
+      "leadership_contact": "Mark and Meg Searle - Senior Pastors",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-000973",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Official site read (home, Sundays/visit and team pages); no communion details published",
+      "verified_attendance": 350,
+      "number_of_campuses": 2,
+      "leadership_contact": "David and Nicola Bass - Senior Pastors",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-001034",
+      "communion_usage_evidence": "Website unreachable",
+      "data_confidence": "Low",
+      "source_type": "Official website"
+    },
+    {
+      "id": "GB-CH-000998",
+      "communion_usage_evidence": "Website unreachable",
+      "data_confidence": "Low",
+      "source_type": "Official website"
+    },
+    {
+      "id": "GB-CH-001006",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Official site read (home, Sundays/visit and team pages); no communion details published",
+      "leadership_contact": "Henry Cross - Senior Pastor & Trustee",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-001040",
+      "communion_usage_evidence": "Website unreachable",
+      "data_confidence": "Low",
+      "source_type": "Official website"
+    },
+    {
+      "id": "GB-CH-001041",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Official site read (home, Sundays/visit and team pages); no communion details published",
+      "leadership_contact": "Tim and Nicola Baker - Senior Pastors",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-001043",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Sundays page: about 30 minutes of worship led by a band; no communion details published",
+      "leadership_contact": "Jonathan & Nicki Abbey - Senior Pastors",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    },
+    {
+      "id": "GB-CH-001005",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Official site read (home, Sundays/visit and team pages); no communion details published",
+      "leadership_contact": "Mike and Jo Sutton - Pastors",
+      "source_type": "Official website",
+      "data_confidence": "High"
+    }
+  ]
+}

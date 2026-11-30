@@ -1,0 +1,189 @@
+{
+  "batch": {
+    "batch_id": "QL-C002",
+    "country": "MULTI",
+    "region": null,
+    "city_area": null,
+    "denomination_network": "Lagoinha, Igreja Onda, PAZ Church, MEVAM, Cidade Viva, Igreja do Amor, Centro Mundial de Avivamiento, Casa Sobre la Roca",
+    "source_names": [
+      "Official church websites",
+      "Official church link pages",
+      "Google search"
+    ],
+    "keywords": [
+      "Santa Ceia",
+      "Santa Cena",
+      "cultos",
+      "pastores",
+      "sedes"
+    ],
+    "research_date": "2026-11-30",
+    "records_identified": 21,
+    "duplicates_removed": 0,
+    "organisations_excluded": 0,
+    "research_phase": "C - Commercial Qualification",
+    "research_status": "Partially Completed",
+    "remaining_research": "Not read - site blocked by the corporate web filter (Forcepoint): BR-CH-000778, BR-CH-000779, BR-CH-000781, BR-CH-000782, BR-CH-000783, BR-CH-000784, BR-CH-000786, BR-CH-000787, BR-CH-000777, BR-CH-000769, BR-CH-000785, BR-CH-000210, BR-CH-000140, BR-CH-000227, BR-CH-000273, BR-CH-000231, BR-CH-000384. Not read - JavaScript-only app site (InPeace) with no readable content: BR-CH-000666, BR-CH-000418, BR-CH-000287, BR-CH-000334. Not read - listed site is the Lagoinha network site, which returned server error 500: BR-CH-000314, BR-CH-000380, BR-CH-000372, BR-CH-000338. No own website (listed site is Instagram, YouTube, Linktree, Google share link or malformed): BR-CH-000128, BR-CH-000156, BR-CH-000158, BR-CH-000170, BR-CH-000176, BR-CH-000177, BR-CH-000300, BR-CH-000124, BR-CH-000179, BR-CH-000180, BR-CH-000193, BR-CH-000215, BR-CH-000219, BR-CH-000248, BR-CH-000254, BR-CH-000065, BR-CH-000283, BR-CH-000312, BR-CH-000055, BR-CH-000369, BR-CH-000044, BR-CH-000330, BR-CH-000356, BR-CH-000336, BR-CH-000345, BR-CH-000393",
+    "next_action": "Retry filter-blocked sites (Igreja Onda network site and Lagoinha Maceió, Francês, Mauá, Paulínia, Mipibu, Três Corações) from an unfiltered network; read InPeace sites in a JS-capable browser; qualify Instagram-only Lagoinha churches through social media review; ask sales to confirm communion cup practice by contact.",
+    "notes": "No church on any site read mentioned communion frequency or cup type. 11 sites unreachable (DNS failure, suspended hosting, placeholder or expired certificate)."
+  },
+  "updates": [
+    {
+      "id": "BR-CH-004673",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Home, Quem Somos, campus and pastors pages read; communion not mentioned. Site shows PAZ Worship, life groups, 'alegre e intenso louvor', youth worship nights (contemporary)",
+      "leadership_contact": "Abe & Andréa Huber - Pastores titulares (PAZ Church Fortaleza; leaders of PAZ São Paulo regional base)",
+      "number_of_campuses": 6,
+      "facebook": "https://www.facebook.com/PazFortalezaCE",
+      "instagram": "https://www.instagram.com/pazfortaleza/"
+    },
+    {
+      "id": "BR-CH-000139",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Home, Quem Somos and contact pages read; communion not mentioned. Modern branding ('Bem-vindo ao novo'), celebration services Sunday 09:30 and 18:30, Culto Fé Wednesday, growth groups",
+      "general_email": "pastor@lagoinhafranca.com",
+      "facebook": "https://www.facebook.com/lagoinhafranca",
+      "instagram": "https://www.instagram.com/lagoinhafranca/"
+    },
+    {
+      "id": "BR-CH-000711",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Home, history, churches and schedule pages read; communion not mentioned. Site promotes Cidade Viva Music, Banda Rede Nuvem, Conferência Nuvem and Godstock festival",
+      "facebook": "https://facebook.com/cidade.viva",
+      "instagram": "https://instagram.com/cidadeviva"
+    },
+    {
+      "id": "BR-CH-000245",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Home/Sobre/Cultos/FAQ page read; communion not mentioned. Services Sunday 10h, 17h, 19h30; Culto Rocket for youth 'com linguagem contemporânea'",
+      "leadership_contact": "Pastor Paulo Rafael and Pastora Heloíse Barreto - Pastores Seniores",
+      "general_email": "contato@lagoinhanatal.com",
+      "instagram": "https://www.instagram.com/lagoinhanatal"
+    },
+    {
+      "id": "BR-CH-000346",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Home and gallery pages read; communion not mentioned. Site describes the church as 'intensa, alegre, cheia do Espírito Santo', with conferences and growth groups"
+    },
+    {
+      "id": "BR-CH-000354",
+      "source_type": "Official link page",
+      "data_confidence": "Medium",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Official link page read; communion not mentioned. Services Sunday 19h and Wednesday 20h",
+      "general_email": "igrejalagoinhasaovicente@gmail.com",
+      "facebook": "https://www.facebook.com/IgrejaBatistadaLagoinhaS%C3%A3oVicente",
+      "instagram": "https://www.instagram.com/lagoinhasaovicente"
+    },
+    {
+      "id": "CO-CH-000528",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "ecclesiastical_style": "Moderately Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Sede page and network history/pastors pages read; Santa Cena not mentioned. Sunday 8:30 and 11:00, Wednesday 19:00; network runs Enroca Worship channel and youth (tMt) ministries",
+      "leadership_contact": "Pst. Jorge y Lina Zuluaga (sede pastors); Darío Silva-Silva - Fundador y Presidente, Casa Sobre la Roca"
+    },
+    {
+      "id": "CO-CH-000529",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "ecclesiastical_style": "Moderately Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Sede page and network pages read; Santa Cena not mentioned. Sunday 7:30, 9:30, 11:30; Wednesday 'Café con el Pastor'; network runs Enroca Worship channel",
+      "leadership_contact": "Pst. Guillermo y Adriana Roa (sede pastors); Darío Silva-Silva - Fundador y Presidente, Casa Sobre la Roca"
+    },
+    {
+      "id": "CO-CH-000195",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Home, sedes, biography and contact pages read; Santa Cena not mentioned. Pentecostal network with large conferences (Congreso Mundial de Avivamiento ~25,000), own TV/radio and worship music; sede services Friday 19:00 to Sunday 10:30",
+      "leadership_contact": "Pastores Ricardo y Ma. Patricia Rodríguez - founding pastors, Centro Mundial de Avivamiento"
+    },
+    {
+      "id": "CO-CH-000196",
+      "source_type": "Official website",
+      "data_confidence": "High",
+      "ecclesiastical_style": "Contemporary",
+      "communion_cup_usage": "Potentially Compatible",
+      "communion_usage_evidence": "Home, sedes, biography and contact pages read; Santa Cena not mentioned. Pentecostal network with large conferences (Congreso Mundial de Avivamiento ~25,000), own TV/radio and worship music; sede services Friday 19:00 to Sunday 10:30",
+      "leadership_contact": "Pastores Ricardo y Ma. Patricia Rodríguez - founding pastors, Centro Mundial de Avivamiento"
+    },
+    {
+      "id": "BR-CH-000206",
+      "data_confidence": "Low",
+      "communion_usage_evidence": "Website unreachable (domain does not resolve)"
+    },
+    {
+      "id": "BR-CH-000211",
+      "data_confidence": "Low",
+      "communion_usage_evidence": "Website unreachable (domain does not resolve)"
+    },
+    {
+      "id": "BR-CH-000266",
+      "data_confidence": "Low",
+      "communion_usage_evidence": "Website unreachable (domain does not resolve)"
+    },
+    {
+      "id": "BR-CH-000296",
+      "data_confidence": "Low",
+      "communion_usage_evidence": "Website unreachable (domain does not resolve)"
+    },
+    {
+      "id": "BR-CH-000333",
+      "data_confidence": "Low",
+      "communion_usage_evidence": "Website unreachable (domain does not resolve)"
+    },
+    {
+      "id": "BR-CH-000342",
+      "data_confidence": "Low",
+      "communion_usage_evidence": "Website unreachable (domain does not resolve)"
+    },
+    {
+      "id": "BR-CH-000374",
+      "data_confidence": "Low",
+      "communion_usage_evidence": "Website unreachable (domain does not resolve)"
+    },
+    {
+      "id": "BR-CH-000378",
+      "data_confidence": "Low",
+      "communion_usage_evidence": "Website unreachable (domain does not resolve)"
+    },
+    {
+      "id": "BR-CH-000316",
+      "data_confidence": "Low",
+      "communion_usage_evidence": "Website unreachable (domain shows hosting placeholder page)"
+    },
+    {
+      "id": "BR-CH-000327",
+      "data_confidence": "Low",
+      "communion_usage_evidence": "Website unreachable (hosting account suspended)"
+    },
+    {
+      "id": "BR-CH-000305",
+      "data_confidence": "Low",
+      "communion_usage_evidence": "Website unreachable (SSL certificate expired)"
+    }
+  ],
+  "churches": [],
+  "networks": [],
+  "distributors": [],
+  "excluded": []
+}

@@ -1,0 +1,18 @@
+{
+ "batch": {
+  "batch_id": "QL-M001", "country": "MULTI", "region": null, "city_area": null,
+  "denomination_network": "Manual review of qualification batches",
+  "source_names": ["Review of qualification agent reports"], "keywords": [],
+  "research_date": "2026-11-30", "records_identified": 3, "duplicates_removed": 0, "organisations_excluded": 0,
+  "research_phase": "C - Commercial Qualification", "research_status": "Completed",
+  "remaining_research": "GB-CH-001005: re-enter the real city and street from the church's site or by contact.",
+  "next_action": null,
+  "notes": "Corrections applied after all qualification batches. Delete an entry to reverse it."
+ },
+ "churches": [], "networks": [], "distributors": [], "excluded": [],
+ "updates": [
+  {"id": "GB-CH-000962", "clear": ["instagram"], "data_confidence": "High"},
+  {"id": "GB-CH-001005", "clear": ["city", "street_address"]},
+  {"id": "CO-CH-000616", "clear": ["verified_attendance"]}
+ ]
+}
