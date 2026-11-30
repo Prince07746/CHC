@@ -1,0 +1,30 @@
+{
+ "batch": {
+  "batch_id": "CO-B002",
+  "country": "CO",
+  "region": "Nationwide",
+  "city_area": "Multiple",
+  "denomination_network": "Evangelical, Pentecostal, charismatic and contemporary churches (deep pass)",
+  "source_names": [],
+  "keywords": [
+   "Misión Carismática Internacional sedes",
+   "Asambleas de Dios Colombia iglesias",
+   "iglesia cristiana",
+   "entidades religiosas datos abiertos"
+  ],
+  "research_date": "2026-11-30",
+  "records_identified": 0,
+  "duplicates_removed": 0,
+  "organisations_excluded": 0,
+  "research_phase": "A - Mass Discovery",
+  "research_status": "In Progress",
+  "remaining_research": "Deep pass in progress",
+  "next_action": "Continue deep pass",
+  "notes": "Deep pass for Colombia in progress."
+ },
+ "churches": [],
+ "networks": [],
+ "distributors": [],
+ "excluded": [],
+ "updates": []
+}

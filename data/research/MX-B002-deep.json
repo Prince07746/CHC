@@ -1,0 +1,32 @@
+{
+ "batch": {
+  "batch_id": "MX-B002",
+  "country": "MX",
+  "region": null,
+  "city_area": null,
+  "denomination_network": "Contemporary/charismatic churches; Asambleas de Dios; IAFCJ; Iglesia de Dios Evangelio Completo; Cuadrangular",
+  "source_names": [],
+  "keywords": [
+   "iglesia cristiana",
+   "iglesia evangélica",
+   "comunidad cristiana",
+   "sedes",
+   "campus",
+   "México"
+  ],
+  "research_date": "2026-11-30",
+  "records_identified": 0,
+  "duplicates_removed": 0,
+  "organisations_excluded": 0,
+  "research_phase": "A - Mass Discovery",
+  "research_status": "In Progress",
+  "remaining_research": null,
+  "next_action": null,
+  "notes": "Deep pass for Mexico. In progress."
+ },
+ "churches": [],
+ "networks": [],
+ "distributors": [],
+ "excluded": [],
+ "updates": []
+}
