@@ -1,0 +1,541 @@
+{
+ "batch": {
+  "batch_id": "QL-C001",
+  "country": "MULTI",
+  "region": null,
+  "city_area": null,
+  "denomination_network": "High-priority leads (qualify_1)",
+  "source_names": [
+   "Churches' own official websites (home, about, services, beliefs, team, contact pages)"
+  ],
+  "keywords": [
+   "communion",
+   "Lord's Supper",
+   "Abendmahl",
+   "Santa Ceia",
+   "Santa Cena",
+   "cups",
+   "lead pastor",
+   "attendance"
+  ],
+  "research_date": "2026-11-30",
+  "records_identified": 72,
+  "duplicates_removed": 0,
+  "organisations_excluded": 0,
+  "research_phase": "C - Commercial Qualification",
+  "research_status": "Partially Completed",
+  "remaining_research": "AU-CH-000421, AU-CH-000413, AU-CH-000422, BE-CH-000234, BR-CH-000009, BR-CH-000005, BR-CH-000016, BR-CH-000020, BR-CH-000021, BR-CH-000023, BR-CH-000040, BR-CH-000770, BR-CH-000154, BR-CH-000335, BR-CH-000347, BR-CH-000771, BR-CH-000042, BR-CH-000772, BR-CH-000050, BR-CH-000054, BR-CH-000095, BR-CH-000366, BR-CH-000189, BR-CH-000064, BR-CH-000774, BR-CH-000087, BR-CH-000003, BR-CH-000111, BR-CH-000776, BR-CH-000116, BR-CH-000118",
+  "next_action": "Re-check filter-blocked sites (newly registered domains) from an unfiltered network, find real websites for Brazilian Lagoinha churches that only list Instagram/Linktree, and confirm communion cup practice by direct contact",
+  "notes": "41 churches qualified from their own websites. No new public evidence of individual or pre-filled cups was found. Attendance figures seen were network-wide only (Kingdomcity over 70,000 weekly across 46 locations; Futures about 20,000 weekend across 25 campuses), so verified_attendance was not set on campus records."
+ },
+ "churches": [],
+ "networks": [],
+ "distributors": [],
+ "excluded": [],
+ "updates": [
+  {
+   "id": "AR-CH-006729",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "Site (Unión de las Asambleas de Dios church) shows RdR Worship, radio station, eight weekend meetings and livestreams; communion not mentioned",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible",
+   "number_of_campuses": 2
+  },
+  {
+   "id": "AU-CH-000325",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "Network beliefs page: 'We celebrate Communion regularly'; no frequency or cup details on the site",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible",
+   "leadership_contact": "Ryan and Eunice, Campus Pastors (as published)"
+  },
+  {
+   "id": "AU-CH-000341",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "Cinema/modern venue services with worship, kids program and eGroups; communion not mentioned on the campus page",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible",
+   "leadership_contact": "Ps Danny & Sharonne Guglielmucci, Campus Pastors (founders of Edge Church International)"
+  },
+  {
+   "id": "AU-CH-000359",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "Relaxed Sunday services with worship and Bible teaching; communion not mentioned on the pages read",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible",
+   "leadership_contact": "Pastor Jason & Hannah Aitchison, Barmera Location Pastors"
+  },
+  {
+   "id": "AU-CH-000314",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "Beliefs page lists the Lord's Table ('Communion') for believers; no frequency or cup details on the site",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible",
+   "leadership_contact": "Ben Warwick, Lead Pastor - Beveridge; Godwin Shim, Senior Minister"
+  },
+  {
+   "id": "AU-CH-000415",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "Home page: 'a contemporary christian church'; weekly Sunday service 10am; communion not mentioned",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible",
+   "leadership_contact": "Pastor Tim Wheeldon (Pastor and Chairperson)"
+  },
+  {
+   "id": "AU-CH-000344",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "Cinema/modern venue services with worship, kids program and eGroups; communion not mentioned on the campus page",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible",
+   "leadership_contact": "Ps Tony & Kath Rainbow, Campus Pastors"
+  },
+  {
+   "id": "AU-CH-000704",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "Services 'include contemporary worship'; beliefs page: 'The Lord's Supper (also known as Communion) is celebrated'; no frequency or cup details. Baptist-origin church with clearly contemporary style",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible",
+   "leadership_contact": "Dale Stephenson, Senior Pastor"
+  },
+  {
+   "id": "AU-CH-000725",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "FAQ: services begin 'with the band and singers leading the congregation'; beliefs page: 'We practise ... the Lord's Supper'; no frequency or cup details",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible",
+   "leadership_contact": "Rob Buckingham, Senior Minister"
+  },
+  {
+   "id": "AU-CH-000340",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "About page: 'energetic praise and intimate worship', café after the service; communion not mentioned",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible",
+   "leadership_contact": "Pastors Andrew & Karen Magrath, Senior Pastors"
+  },
+  {
+   "id": "AU-CH-000358",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "Relaxed Sunday services with worship and Bible teaching; communion not mentioned on the pages read",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible",
+   "leadership_contact": "Ben & Danielle Teefy, Senior Pastors"
+  },
+  {
+   "id": "AU-CH-000342",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "Cinema/modern venue services with worship, kids program and eGroups; communion not mentioned on the campus page",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible",
+   "leadership_contact": "Ps James & Kathryn Whitmoor-Pryer, Campus Pastors"
+  },
+  {
+   "id": "AU-CH-000317",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "Band on lit stage, Planetshakers worship music; communion not mentioned on the pages read",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible",
+   "leadership_contact": "Marty R, Campus Pastor (as published); Russell & Sam Evans, Senior Pastors"
+  },
+  {
+   "id": "AU-CH-000421",
+   "communion_usage_evidence": "Website could not be read (blocked by network web filter as newly registered); communion not verified"
+  },
+  {
+   "id": "AU-CH-000327",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "Network beliefs page: 'We celebrate Communion regularly'; no frequency or cup details on the site",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible"
+  },
+  {
+   "id": "AU-CH-000727",
+   "ecclesiastical_style": "Moderately Contemporary",
+   "communion_frequency": "Weekly",
+   "communion_usage_evidence": "Sunday Services page: 'We worship God through singing, praying, remembering Jesus through communion' at each Sunday gathering. Cup status kept from earlier research (individual glass cups plus sealed elements in church documents)",
+   "leadership_contact": "Paul Beard, Chairman of Elders",
+   "phone": "+61 8 9309 3155",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "AU-CH-000313",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "Beliefs page lists the Lord's Table ('Communion') for believers; no frequency or cup details on the site",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible",
+   "leadership_contact": "Sam Grimshaw, Lead Pastor - Whittlesea; Godwin Shim, Senior Minister"
+  },
+  {
+   "id": "AU-CH-000423",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "Sundays page: 'contemporary in its style', casual; beliefs list the Lord's Supper as an ordinance; Holy Spirit nights last Sunday of the month; no communion frequency stated",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible",
+   "leadership_contact": "Kirk & Nichole Delaney, Senior Pastors"
+  },
+  {
+   "id": "AU-CH-000713",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "Services start with worship, 70-90 minutes; beliefs page affirms the Lord's Supper; online campus page says 'we also share communion once a month' (not stated for Mackenzie). Baptist-origin church with clearly contemporary style",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible",
+   "leadership_contact": "Tim and Lauren Lucas, Campus Pastors - Mackenzie"
+  },
+  {
+   "id": "AU-CH-000413",
+   "communion_usage_evidence": "Website could not be read (blocked by network web filter as newly registered); communion not verified"
+  },
+  {
+   "id": "AU-CH-000312",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "Beliefs page lists the Lord's Table ('Communion') for believers; no frequency or cup details on the site",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible",
+   "leadership_contact": "Amanda Saenz, Lead Pastor; Godwin Shim, Senior Minister"
+  },
+  {
+   "id": "AU-CH-000328",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "Network beliefs page: 'We celebrate Communion regularly'; no frequency or cup details on the site",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible"
+  },
+  {
+   "id": "AU-CH-000420",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "Site: music 'new and fresh (and sometimes loud!)', relaxed style; communion not mentioned",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible",
+   "leadership_contact": "Di Hocking, Lead Pastor"
+  },
+  {
+   "id": "AU-CH-000360",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "Relaxed Sunday services with worship and Bible teaching; communion not mentioned on the pages read",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible",
+   "leadership_contact": "Pastors Alisa and Peter Bryan, Launch and Location Pastors"
+  },
+  {
+   "id": "AU-CH-000330",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "Network beliefs page: 'We celebrate Communion regularly'; no frequency or cup details on the site",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible"
+  },
+  {
+   "id": "AU-CH-000343",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "Cinema/modern venue services with worship, kids program and eGroups; communion not mentioned on the campus page",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible",
+   "leadership_contact": "Ps Mat & Dee Stevenson, Campus Pastors"
+  },
+  {
+   "id": "AU-CH-000324",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "Network beliefs page: 'We celebrate Communion regularly'; no frequency or cup details on the site",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible",
+   "leadership_contact": "Josh & Sjhana Greenwood, Australia Lead Pastors (based at Paradise)"
+  },
+  {
+   "id": "AU-CH-000354",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "Services described as relaxed, 75 minutes, starting with contemporary praise and worship; communion not mentioned on the pages read",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible",
+   "leadership_contact": "Pastors Geoff and Lee Blight, Lead & Brisbane South Location Pastors"
+  },
+  {
+   "id": "AU-CH-000329",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "Network beliefs page: 'We celebrate Communion regularly'; no frequency or cup details on the site",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible",
+   "leadership_contact": "Janine and Steven, Campus Pastors (as published)"
+  },
+  {
+   "id": "AU-CH-000422",
+   "communion_usage_evidence": "Website could not be read (blocked by network web filter as newly registered); communion not verified"
+  },
+  {
+   "id": "AU-CH-000355",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "Services described as relaxed, 75 minutes, starting with contemporary praise and worship; communion not mentioned on the pages read; services 'energetic, life-giving, fun and empowering'",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible",
+   "leadership_contact": "Jamie and Saskia Hill, Location Pastors; Geoff and Lee Blight, Lead Pastors"
+  },
+  {
+   "id": "AU-CH-000408",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "Marion Vineyard initiative: relaxed fortnightly 3pm Sunday gatherings in Strathalbyn, informal 'come as you are'; communion not mentioned",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible",
+   "leadership_contact": "Pastors Maria and Toh Ng (Marion Vineyard)"
+  },
+  {
+   "id": "AU-CH-000424",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "I'm New page: church is 'pretty casual'; creative worship; communion not mentioned",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible",
+   "leadership_contact": "Rob & Bonnie Giles, Senior Pastors"
+  },
+  {
+   "id": "AU-CH-001140",
+   "website": "https://wec.church/",
+   "ecclesiastical_style": "Moderately Contemporary",
+   "communion_usage_evidence": "Earlier church document: individual disposable plastic cups filled on site. Website (Visit Us) describes services with Bible teaching, prayer and singing in a college hall; communion not mentioned",
+   "leadership_contact": "Tim Flint, Senior Pastor",
+   "source_type": "Official website",
+   "data_confidence": "High"
+  },
+  {
+   "id": "AU-CH-000304",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "Kingdomcity network (46 locations); communion not described on the campus page (sermon titled 'The One Hour Communion Challenge')",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible"
+  },
+  {
+   "id": "AU-CH-000307",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "Campus page: 'contemporary music which inspires worship'; beliefs list the Lord's Table; no frequency or cup details",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible",
+   "leadership_contact": "Michael Grechko, Lead Pastor - Knox; Godwin Shim, Senior Minister"
+  },
+  {
+   "id": "AU-CH-000308",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "Beliefs page lists the Lord's Table ('Communion') for believers; no frequency or cup details on the site",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible",
+   "leadership_contact": "Virginia Wong, Lead Pastor - Chinese Church; Godwin Shim, Senior Pastor"
+  },
+  {
+   "id": "AU-CH-000209",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "Christmas schedule lists a 'Communion Service' on Sunday 13 Dec; no regular frequency or cup details",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible",
+   "leadership_contact": "Josh & Ryan Rockhoff, Wollongong Campus Pastors"
+  },
+  {
+   "id": "AT-CH-000080",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "'eine moderne, überkonfessionelle Freikirche'; ICF beliefs: salvation celebrated 'im Abendmahl'; no frequency or cup details",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible",
+   "leadership_contact": "Johannes & Mirjam Schmid, Lead Pastors"
+  },
+  {
+   "id": "AT-CH-000122",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "Vineyard church, Saturday 16:30 services, worship (Anbetung) ministry; communion not mentioned",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible",
+   "leadership_contact": "Toni Schrei (Predigtdienst, Pastorale Leitung)"
+  },
+  {
+   "id": "AT-CH-000123",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "Home page: every Sunday evening service includes 'Worship - Abendmahl - Erlebnisberichte - Predigt - Gebet'; service page: 'Anbetungszeit mit modernen Liedern ... indem wir zusammen das Abendmahl feiern'",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible",
+   "leadership_contact": "Annette & Gernot R. Kahofer, Hauptleitung (founders)",
+   "communion_frequency": "Weekly"
+  },
+  {
+   "id": "AT-CH-000124",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "Home page: worship evenings (Anbetungsabende) every second Thursday (12.11, 26.11, 10.12) 'mit Liedern, Abendmahl und Gebet'; weekly Saturday 18:00 services",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible",
+   "communion_frequency": "Bi-weekly"
+  },
+  {
+   "id": "BE-CH-000234",
+   "communion_usage_evidence": "Website unreachable (campus page returns not found; Belgian campus not listed on the readable part of the network site)",
+   "data_confidence": "Low"
+  },
+  {
+   "id": "BR-CH-000009",
+   "communion_usage_evidence": "Website unreachable (Linktree only; linked church app shows no readable content); communion not verified"
+  },
+  {
+   "id": "BR-CH-000005",
+   "communion_usage_evidence": "Website could not be read (blocked by network web filter as newly registered); communion not verified"
+  },
+  {
+   "id": "BR-CH-000016",
+   "communion_usage_evidence": "Website unreachable (Linktree only; linked church app shows no readable content); communion not verified"
+  },
+  {
+   "id": "BR-CH-000020",
+   "communion_usage_evidence": "Website unreachable (domain does not resolve)",
+   "data_confidence": "Low"
+  },
+  {
+   "id": "BR-CH-000021",
+   "communion_usage_evidence": "Website unreachable (domain does not resolve)",
+   "data_confidence": "Low"
+  },
+  {
+   "id": "BR-CH-000023",
+   "communion_usage_evidence": "Website unreachable (domain does not resolve)",
+   "data_confidence": "Low"
+  },
+  {
+   "id": "BR-CH-000040",
+   "communion_usage_evidence": "Website could not be read (blocked by network web filter as newly registered); communion not verified"
+  },
+  {
+   "id": "BR-CH-000770",
+   "communion_usage_evidence": "Website could not be read (blocked by network web filter as newly registered); communion not verified"
+  },
+  {
+   "id": "BR-CH-000154",
+   "communion_usage_evidence": "Website unreachable (listed page returns not found)",
+   "data_confidence": "Low"
+  },
+  {
+   "id": "BR-CH-000335",
+   "communion_usage_evidence": "Website unreachable (free-host domain not found)",
+   "data_confidence": "Low"
+  },
+  {
+   "id": "BR-CH-000347",
+   "communion_usage_evidence": "Website unreachable (no church website listed, only a social media handle or link page); communion not verified",
+   "data_confidence": "Low"
+  },
+  {
+   "id": "BR-CH-000771",
+   "communion_usage_evidence": "Website could not be read (blocked by network web filter as newly registered); communion not verified"
+  },
+  {
+   "id": "BR-CH-000042",
+   "communion_usage_evidence": "Website could not be read (blocked by network web filter as newly registered); communion not verified"
+  },
+  {
+   "id": "BR-CH-000772",
+   "communion_usage_evidence": "Website could not be read (blocked by network web filter as newly registered); communion not verified"
+  },
+  {
+   "id": "BR-CH-003693",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "Bola de Neve church page (network origin in youth/surf culture); communion not mentioned",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible"
+  },
+  {
+   "id": "BR-CH-000050",
+   "communion_usage_evidence": "Website unreachable (no church website listed, only a social media handle or link page); communion not verified",
+   "data_confidence": "Low"
+  },
+  {
+   "id": "BR-CH-000054",
+   "communion_usage_evidence": "Website unreachable (no church website listed, only a social media handle or link page); communion not verified",
+   "data_confidence": "Low"
+  },
+  {
+   "id": "BR-CH-000095",
+   "communion_usage_evidence": "Website could not be read (blocked by network web filter as newly registered); communion not verified"
+  },
+  {
+   "id": "BR-CH-000366",
+   "communion_usage_evidence": "Website unreachable (no church website listed, only a social media handle or link page); communion not verified",
+   "data_confidence": "Low"
+  },
+  {
+   "id": "BR-CH-000189",
+   "communion_usage_evidence": "Website unreachable (listed network domain fails certificate check); communion not verified"
+  },
+  {
+   "id": "BR-CH-000064",
+   "communion_usage_evidence": "Website unreachable (no church website listed, only a social media handle or link page); communion not verified",
+   "data_confidence": "Low"
+  },
+  {
+   "id": "BR-CH-000774",
+   "communion_usage_evidence": "Website could not be read (blocked by network web filter as newly registered); communion not verified"
+  },
+  {
+   "id": "BR-CH-000087",
+   "communion_usage_evidence": "Website unreachable (no church website listed, only a social media handle or link page); communion not verified",
+   "data_confidence": "Low"
+  },
+  {
+   "id": "BR-CH-000003",
+   "communion_usage_evidence": "Website unreachable (no church website listed, only a social media handle or link page); communion not verified",
+   "data_confidence": "Low"
+  },
+  {
+   "id": "BR-CH-000111",
+   "communion_usage_evidence": "Website could not be read (blocked by network web filter policy); communion not verified"
+  },
+  {
+   "id": "BR-CH-000112",
+   "ecclesiastical_style": "Contemporary",
+   "communion_usage_evidence": "Lagoinha Global church (Igreja Batista da Lagoinha, Baptist-origin, clearly contemporary): Sunday celebrations 10h and 19h, youth 'Legacy', growth groups; Santa Ceia not mentioned",
+   "source_type": "Official website",
+   "data_confidence": "High",
+   "communion_cup_usage": "Potentially Compatible"
+  },
+  {
+   "id": "BR-CH-000776",
+   "communion_usage_evidence": "Website could not be read (blocked by network web filter as newly registered); communion not verified"
+  },
+  {
+   "id": "BR-CH-000116",
+   "communion_usage_evidence": "Website unreachable (no church website listed, only a social media handle or link page); communion not verified",
+   "data_confidence": "Low"
+  },
+  {
+   "id": "BR-CH-000118",
+   "communion_usage_evidence": "Website unreachable (no church website listed, only a social media handle or link page); communion not verified",
+   "data_confidence": "Low"
+  }
+ ]
+}
