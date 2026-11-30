@@ -206,6 +206,11 @@ CO-B001,Researcher exclusion,Pentecostal,Medellín,Unclear map entry (generic or
 CO-B001,Researcher exclusion,Centro Administrativo Nacional de la IPUC,Medellín,"Administrative office, not a congregation (captured in networks)"
 CO-B001,Researcher exclusion,Iglesia cristina evangélica presbiteriana C: Senda de libertad,Medellín,Presbyterian (historic Reformed)
 CO-B001,Researcher exclusion,Iglesia La Luz del Mundo,Medellín,"La Luz del Mundo (non-trinitarian restorationist church, outside evangelical scope)"
+CO-B002,Researcher exclusion,Iglesia Adventista del Septimo Día Garagoa,Garagoa,Adventist
+CO-B002,Researcher exclusion,Salon del Reino de los Testigos de Jehova,Garagoa,Jehovah's Witnesses
+CO-B002,Researcher exclusion,Iglesia Testigos de Jehova,Belalcázar,Jehovah's Witnesses
+CO-B002,Researcher exclusion,"Catholic parishes, cathedral, curia and convents (6 entries)",Garagoa,Catholic
+CO-B002,Researcher exclusion,Iglesia La Inmaculada,Belalcázar,Catholic
 DK-B001-frikirker,Researcher exclusion,Baptistkirken i Odense,Odense C,Baptistkirken i Danmark congregation (traditional Baptist per brief §7 unless a contemporary style is verified).
 DK-B001-frikirker,Researcher exclusion,Bethelkirken,Aalborg,Baptistkirken i Danmark congregation (traditional Baptist per brief §7 unless a contemporary style is verified).
 DK-B001-frikirker,Researcher exclusion,City Kirken Taastrup,Taastrup,Baptistkirken i Danmark congregation (traditional Baptist per brief §7 unless a contemporary style is verified).
@@ -2603,6 +2608,7 @@ MX-B001,Researcher exclusion,Parroquia Sn Juan Evangelista Monterrey A R D,Monte
 MX-B001,Researcher exclusion,Parroquia Sn Lucas Evangelista,Monterrey,Catholic church (Sección Amarilla listing)
 MX-B001,Researcher exclusion,Parroquia Sn Marcos Evangelista,,Catholic church (Sección Amarilla listing)
 MX-B001,Researcher exclusion,Rectoria De Sn Marcos Evangelista,San Marcos,Catholic church (Sección Amarilla listing)
+MX-B002,Researcher exclusion,Iglesia Bautista Cristo Vive,Naucalpan de Juárez,"Traditional Baptist church (Sunday school, choir, closed monthly Lord's Supper for baptized members of same doctrine) - brief section 7"
 PL-B002,Researcher exclusion,Kościół Wolnych Chrześcijan congregations,various,Free Brethren (traditional Brethren assemblies).
 PL-B002,Researcher exclusion,Kościół Chrześcijan Dnia Sobotniego congregations,various,Sabbatarian (Adventist-type).
 PL-B002,Researcher exclusion,Świecki Ruch Misyjny 'Epifania',Poznań / Dąbrowa Chełmińska,Bible Student movement (not evangelical/Pentecostal).
